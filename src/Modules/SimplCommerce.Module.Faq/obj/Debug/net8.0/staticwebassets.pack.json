@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-categories\\faq-category-form.html",
+      "PackagePath": "staticwebassets\\admin\\faq-categories\\faq-category-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-categories\\faq-category-form.js",
+      "PackagePath": "staticwebassets\\admin\\faq-categories\\faq-category-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-categories\\faq-category-list.html",
+      "PackagePath": "staticwebassets\\admin\\faq-categories\\faq-category-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-categories\\faq-category-list.js",
+      "PackagePath": "staticwebassets\\admin\\faq-categories\\faq-category-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-categories\\faq-category-service.js",
+      "PackagePath": "staticwebassets\\admin\\faq-categories\\faq-category-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-items\\faq-item-form.html",
+      "PackagePath": "staticwebassets\\admin\\faq-items\\faq-item-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-items\\faq-item-form.js",
+      "PackagePath": "staticwebassets\\admin\\faq-items\\faq-item-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-items\\faq-item-list.html",
+      "PackagePath": "staticwebassets\\admin\\faq-items\\faq-item-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-items\\faq-item-list.js",
+      "PackagePath": "staticwebassets\\admin\\faq-items\\faq-item-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq-items\\faq-item-service.js",
+      "PackagePath": "staticwebassets\\admin\\faq-items\\faq-item-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Faq\\wwwroot\\admin\\faq.module.js",
+      "PackagePath": "staticwebassets\\admin\\faq.module.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SimplCommerce.Module.Faq.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SimplCommerce.Module.Faq.props",
+      "PackagePath": "build\\SimplCommerce.Module.Faq.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SimplCommerce.Module.Faq.props",
+      "PackagePath": "buildMultiTargeting\\SimplCommerce.Module.Faq.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SimplCommerce.Module.Faq.props",
+      "PackagePath": "buildTransitive\\SimplCommerce.Module.Faq.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

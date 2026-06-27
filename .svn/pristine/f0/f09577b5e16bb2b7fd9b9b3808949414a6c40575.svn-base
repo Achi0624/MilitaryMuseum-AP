@@ -1,0 +1,488 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h3>
+                <b>建立推播/簡訊/Email紀錄</b>
+            </h3>
+        </div>
+    </div>
+</div>
+
+<!-- 查詢條件 -->
+<div class="panel panel-default">
+    <div class="panel-body bg-gray">
+        <div class="card card-header ">
+            <div class="form-group row">
+                <label for="Keyword" class="col-form-label col-md-1 text-left" style="margin-top: 7px;">標題/內容</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="Keyword" class="form-control" placeholder="模糊查詢" />
+                </div>
+
+                <label for="Type" class="col-form-label col-md-1 col-3" style="margin-top: 7px;">訊息類別</label>
+                <div class="col-md-2 col-9">
+                    <select id="Type" class="form-control">
+                        <option value="0">全部</option>
+                        <option value="1">系統公告/活動通知</option>
+                        <option value="2">個人通知</option>
+                        <option value="3">訂單通知</option>
+                    </select>
+                </div>
+
+                <label for="SendStatus" class="col-form-label col-md-1 col-3" style="margin-top: 7px;">發送狀態</label>
+                <div class="col-md-2 col-9">
+                    <select id="SendStatus" class="form-control">
+                        <option value="0">全部</option>
+                        <option value="1">未發送</option>
+                        <option value="2">已發送</option>
+                        <option value="3">取消發送</option>
+                    </select>
+                </div>
+
+                <label for="SendClass" class="col-form-label col-md-1 col-3" style="margin-top: 7px;">發送對象類別</label>
+                <div class="col-md-2 col-9">
+                    <select id="SendClass" class="form-control">
+                        <option value="0">全部</option>
+                        <option ng-repeat="item in vm.memberTypeList" value="{{item.key}}">{{item.value}}</option>
+                        <option value="101">個人代碼</option>
+                        <option value="102">手機號碼</option>
+
+                    </select>
+                </div>
+            </div>
+            <div class="row">
+                <label for="CreatedOn" class="col-form-label col-md-1 col-3" style="margin-top: 7px;">建立日期</label>
+                <div class="col-md-3 col-lg-3" style="width: 18%;">
+                    <input type="date" id="CreatedOnStart">
+                    <input type="date" id="CreatedOnEnd">
+                </div>
+                <div class="col-md-2 col-lg-2 text-left">
+                    <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.get()">查詢</button>
+                    <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.openAdd()">建立</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 清單表格 -->
+<table class="table table-striped table-hover">
+    <thead>
+        <tr>
+            <th class="text-center col-md">No</th>
+            <th class="text-center col-md-2">標題</th>
+            <th class="text-center col-md">是否推播</th>
+            <th class="text-center col-md">是否發送簡訊</th>
+            <th class="text-center col-md">是否發送Email</th>
+            <th class="text-center col-md">通知類別</th>
+            <th class="text-center col-md">發送對象</th>
+            <th class="text-center col-md">發送狀態</th>
+            <th class="text-center col-md">預訂發送</th>
+            <th class="text-center col-md">建立資訊</th>
+            <th class="text-center col-md">最後修改時間</th>
+            <th class="text-center col-md">明細</th>
+        </tr>
+    </thead>
+
+    <tbody ng-show="vm.isLoading">
+        <tr>
+            <td colspan="20" class="text-center">載入中 ... </td>
+        </tr>
+    </tbody>
+
+    <tbody ng-show="!vm.isLoading">
+        <tr ng-if="vm.MessageSendBatchList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+        <tr ng-repeat="message in vm.MessageSendBatchList">
+            <td class="text-center col-md middle">{{$index + 1}}</td>
+            <td class="text-center col-md-2 middle">{{message.title}}</td>
+            <td class="text-center col-md middle">{{message.isPush ? '是' : '否'}}</td>
+            <td class="text-center col-md middle">{{message.isSms ? '是' : '否'}}</td>
+            <td class="text-center col-md middle">{{message.isEmail ? '是' : '否'}}</td>
+            <td class="text-center col-md middle">{{vm.mapType(message.type)}}</td>
+            <td class="text-center col-md middle">{{vm.mapSendClass(message.sendClass)}}</td>
+            <td class="text-center col-md middle">{{vm.mapSendStatus(message.sendStatus)}}</td>
+            <td class="text-center col-md middle">{{(message.scheduledDate | toRocTimeFormat: 'Date') || '(無)'}}<br>{{ message.scheduledDate | date:'HH:mm:ss' || '' }}</td>
+            <td class="text-center col-md middle">
+                {{message.createdName}}<br>
+                {{(message.createdOn | toRocTimeFormat: 'Date') || '(無)'}}<br>{{ message.createdOn | date:'HH:mm:ss' || '' }}
+            </td>
+            <td class="text-center col-md middle">
+                {{message.latestUpdatedName}}<br>
+                {{(message.latestUpdatedOn | toRocTimeFormat: 'Date') || '(無)'}}<br>{{ message.latestUpdatedOn | date:'HH:mm:ss' || '' }}
+            </td>
+            <td class="text-center col-md middle">
+                <button ng-click="vm.openEdit(message.id)" title="Edit" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-pencil"></span></button>
+            </td>
+        </tr>
+    </tbody>
+    <tfoot ng-show="vm.MessageSendBatchList.length > 0">
+        <tr>
+            <!--顯示分頁控制按鈕-->
+            <td class="text-center" colspan="20">
+                <nav>
+                    查詢結果共 {{vm.totalRecords}} 筆，共 {{vm.totalPages}} 頁 &nbsp;&nbsp;&nbsp;
+                    <ul uib-pagination
+                        boundary-links="true"
+                        boundary-link-numbers="true"
+                        total-items="vm.totalRecords"
+                        max-size="10"
+                        ng-model="vm.page"
+                        items-per-page="vm.itemsPerPage"
+                        class="pagination-m"
+                        previous-text="&lsaquo;"
+                        next-text="&rsaquo;"
+                        first-text="&laquo;"
+                        last-text="&raquo;"
+                        ng-change="vm.pageChanged()">
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+    </tfoot>
+</table>
+
+<!-- 建立系統通知 -->
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="messageModalLabel"><b>新增</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group-message row">
+                        <label class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" style="margin-top: 7px;">
+                            通知項目
+                        </label>
+                        <div class="col-md-2 col-lg-2 col-xs-2">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isPush" id="isPush"/>
+                            <label for="isPush" class="col-form-label text-center" style="margin-top: 7px;">
+                                推播
+                            </label>
+                        </div>
+                        <div class="col-md-2 col-lg-2 col-xs-2">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isSms" id="isSms"/>
+                            <label for="isSms" class="col-form-label text-center" style="margin-top: 7px;">
+                                簡訊
+                            </label>
+                        </div>
+                        <div class="col-md-3 col-lg-3 col-xs-3">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isEmail" id="isEmail"/>
+                            <label for="isEmail" class="col-form-label text-center" style="margin-top: 7px;">
+                                電子信箱
+                            </label>
+                        </div>
+
+                    </div>
+                    <div class="row">
+                        <div class="col-md-2 col-lg-2 col-xs-2 text-right"" style="font-weight: bold; margin-top:7px">
+                            發送對象
+                        </div>
+                        <div class="col-md-10 col-lg-10 col-xs-10">
+                            <div class="form-group row vertical-center">
+                                <input class="form-check-input col-md-1 custom-radio-input" type="radio" name="createSelectionRadio" id="selectionRadio2" value="customerIdentity" checked>
+                                <label for="Identity" class="col-form-label col-md-3 col-lg-3 col-xs-3" style="margin-top: 7px; width: 18%;">客戶身分</label>
+                                <div class="col-md-4 col-lg-4 col-xs-4">
+                                    <select class="form-control" id="Identity">
+                                        <option value="0">全部</option>
+                                        <option ng-repeat="item in vm.memberTypeList" value="{{item.key}}">{{item.value}}</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group row vertical-center">
+                                <input class="form-check-input col-md-1 custom-radio-input" type="radio" name="createSelectionRadio" id="selectionRadio1" value="personalCode">
+                                <label for="militaryNumber" class="col-form-label col-md-3 col-lg-3 col-xs-3" style="margin-top: 7px; width: 18%;">個人代碼</label>
+                                <div class="col-md-8 col-lg-8 col-xs-8">
+                                    <textarea id="militaryNumber" class="form-control" placeholder="多筆資料請以半形逗點區隔" />
+                                </div>
+                            </div>
+                            <div class="form-group row vertical-center">
+                                <input class="form-check-input col-md-1 custom-radio-input" type="radio" name="createSelectionRadio" id="selectionRadio3" value="phoneNumber">
+                                <label for="phoneNumber" class="col-form-label col-md-3 col-lg-3 col-xs-3" style="margin-top: 7px; width: 18%;">手機號碼</label>
+                                <div class="col-md-8 col-lg-8 col-xs-8">
+                                    <textarea id="phoneNumber" class="form-control" placeholder="多筆資料請以半形逗點區隔" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <label for="MessageType" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right"" style="margin-top: 7px;">通知類別</label>
+                        <div class="col-md-5 col-lg-4 col-xs-4">
+                            <select class="form-control" id="MessageType">
+                                <option value="0">請選擇</option>
+                                <option value="1">系統公告/活動通知</option>
+                                <option value="2">個人通知</option>
+                                <option value="3">訂單通知</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <label for="title" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right"" style="margin-top: 7px;">標題</label>
+                        <div class="col-md-10 col-lg-10 col-xs-10">
+                            <input type="text" id="title" class="form-control" />
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <label for="Content" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right"" style="margin-top: 7px;">內容</label>
+                        <div class="col-md-10 col-lg-10 col-xs-10">
+                            <textarea id="Content" class="form-control" rows="3" style="resize: none;" />
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <div class="col-md-2 col-lg-2 col-xs-2"></div>
+                        <div class="col-md-8 col-lg-8 col-xs-8">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.IsRightNow" id="IsRightNow" />
+                            <label for="IsRightNow" class="col-form-label text-center" style="margin-top: 7px;">
+                                是否立即發送
+                            </label>
+                        </div>
+                    </div>
+                    <div class="row" ng-if="!vm.IsRightNow">
+                        <label class="col-md-2 col-lg-2 col-xs-2 control-label text-right"">預定發送時間</label>
+                        <div class="col-md-5 col-lg-5 col-xs-4">
+                            <p class="input-group">
+                                <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm:ss" ng-model="vm.publishStart" is-open="vm.pickPublishStart.open" datepicker-options="vm.pickPublishStart.datepickerOptions" />
+                                <span class="input-group-btn">
+                                    <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'pickPublishStart')"><i class="fa fa-calendar"></i></button>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary " data-dismiss="modal">關閉</button>
+                <button ng-click="vm.create()" type="button" class="btn btn-primary" ng-disabled="vm.loading">建立推播</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 編輯系統通知 -->
+<div class="modal fade" id="messageEditModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="messageModalLabel"><b>編輯</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group-message row">
+                        <label class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" style="margin-top: 7px;">
+                            通知項目
+                        </label>
+                        <div class="col-md-2 col-lg-2 col-xs-2">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isPush" id="isPush" ng-disabled="vm.detail.sendStatus == 2"/>
+                            <label for="isPush" class="col-form-label text-center" style="margin-top: 7px;">
+                                推播
+                            </label>
+                        </div>
+                        <div class="col-md-2 col-lg-2 col-xs-2">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isSms" id="isSms" ng-disabled="vm.detail.sendStatus == 2"/>
+                            <label for="isSms" class="col-form-label text-center" style="margin-top: 7px;">
+                                簡訊
+                            </label>
+                        </div>
+                        <div class="col-md-3 col-lg-3 col-xs-3">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isEmail" id="isEmail" ng-disabled="vm.detail.sendStatus == 2"/>
+                            <label for="isEmail" class="col-form-label text-center" style="margin-top: 7px;">
+                                電子信箱
+                            </label>
+                        </div>
+
+                    </div>
+                    <div class="row">
+                        <div class="col-md-2 col-lg-2 col-xs-2 text-right" style="font-weight: bold; margin-top:7px">
+                            發送對象
+                        </div>
+                        <div class="col-md-10 col-lg-10 col-xs-10">
+                            <div class="form-group row vertical-center">
+                                <input class="form-check-input col-md-1 custom-radio-input" type="radio" name="selectionRadioEdit" id="selectionRadio4" value="customerIdentity" ng-checked="vm.detail.sendClass != 101 && vm.detail.sendClass != 102" ng-disabled="vm.detail.sendStatus == 2">
+                                <label for="Identity" class="col-form-label col-md-3 col-lg-3 col-xs-3" style="margin-top: 7px; width: 18%;">客戶身分</label>
+                                <div class="col-md-4 col-lg-4 col-xs-4">
+                                    <select class="form-control" id="IdentityEdit" ng-disabled="vm.detail.sendStatus == 2">
+                                        <option value="0">全部</option>
+                                        <option ng-repeat="item in vm.memberTypeList" value="{{item.key}}">{{item.value}}</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group-message row vertical-center">
+                                <input class="form-check-input col-md-1 custom-radio-input" type="radio" name="selectionRadioEdit" id="selectionRadio5" value="personalCode" ng-checked="vm.detail.sendClass == 101" ng-disabled="vm.detail.sendStatus == 2">
+                                <label for="militaryNumberEdit" class="col-form-label col-md-3 col-lg-3 col-xs-3" style="margin-top: 7px; width: 18%;">個人代碼</label>
+                                <div class="col-md-8 col-lg-8 col-xs-8">
+                                    <textarea id="militaryNumberEdit" class="form-control" placeholder="多筆資料請以半形逗點區隔" ng-disabled="vm.detail.sendStatus == 2" />
+                                </div>
+                            </div>
+                            <div class="form-group-message row vertical-center">
+                                <input class="form-check-input col-md-1 custom-radio-input" type="radio" name="selectionRadioEdit" id="selectionRadio6" value="phoneNumber" ng-checked="vm.detail.sendClass == 102" ng-disabled="vm.detail.sendStatus == 2">
+                                <label for="phoneNumberEdit" class="col-form-label col-md-3 col-lg-3 col-xs-3" style="margin-top: 7px; width: 18%;">手機號碼</label>
+                                <div class="col-md-8 col-lg-8 col-xs-8">
+                                    <textarea id="phoneNumberEdit" class="form-control" placeholder="多筆資料請以半形逗點區隔" ng-disabled="vm.detail.sendStatus == 2" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <label for="MessageTypeEdit" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" style="margin-top: 7px;">通知類別</label>
+                        <div class="col-md-5 col-lg-4 col-xs-4">
+                            <select class="form-control" id="MessageTypeEdit" ng-disabled="vm.detail.sendStatus == 2">
+                                <option value="0">請選擇</option>
+                                <option value="1">系統公告/活動通知</option>
+                                <option value="2">個人通知</option>
+                                <option value="3">訂單通知</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <label for="titleEdit" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" style="margin-top: 7px;">標題</label>
+                        <div class="col-md-10 col-lg-10 col-xs-8">
+                            <input type="text" id="titleEdit" class="form-control" ng-disabled="vm.detail.sendStatus == 2"/>
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <label for="ContentEdit" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" style="margin-top: 7px;">內容</label>
+                        <div class="col-md-10 col-lg-10 col-xs-10">
+                            <textarea id="ContentEdit" class="form-control" rows="3" style="resize: none;" ng-disabled="vm.detail.sendStatus == 2"/>
+                        </div>
+                    </div>
+                    <div class="form-group-message row">
+                        <div class="col-md-2 col-lg-2 col-xs-2"></div>
+                        <div class="col-md-8 col-lg-8 col-xs-8">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.IsRightNow" id="IsRightNow" ng-disabled="vm.detail.sendStatus == 2" />
+                            <label for="IsRightNow" class="col-form-label text-center" style="margin-top: 7px;">
+                                是否立即發送
+                            </label>
+                        </div>
+                    </div>
+                    <div class=" row" ng-if="!vm.IsRightNow">
+                        <label class="col-md-2 col-lg-2 col-xs-2 control-label text-right" style="margin-top: 7px;">預定發送時間</label>
+                        <div class="col-md-5 col-lg-5 col-xs-5">
+                            <p class="input-group">
+                                <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm:ss" ng-model="vm.publishStart" is-open="vm.pickPublishStart.open" datepicker-options="vm.pickPublishStart.datepickerOptions" ng-disabled="vm.detail.sendStatus == 2"/>
+                                <span class="input-group-btn">
+                                    <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'pickPublishStart')" ng-disabled="vm.detail.sendStatus == 2"><i class="fa fa-calendar"></i></button>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <hr style="margin-top: 10px; margin-bottom: 10px">
+
+                    <div class="row">
+                        <div class="col-lg-1 col-md-1 col-xs-1"></div>
+                        <div class="col-md-8 col-lg-8 col-xs-8">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.IsCancel" id="IsCancel" ng-disabled="vm.detail.sendStatus == 2" />
+                            <label for="IsCancel" class="col-form-label text-center" style="margin-top: 7px;">
+                                是否取消
+                            </label>
+                        </div>
+                    </div>
+                    <div class="row" style="background-color: #f9f9f9;">
+                        <div class="col-lg-1 col-md-1 col-xs-1"></div>
+                        <div class="col-lg-5 col-md-5 col-xs-5">
+                            <div class="row">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    發送狀態
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ vm.mapSendStatus(vm.detail.sendStatus) }}
+                                </label>
+                            </div>
+                            <div class="row" ng-if="vm.isPush">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    推播發送時間
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ (vm.detail.pushSendTime | toRocTimeFormat: 'DateTime') || '(無)' }}
+                                </label>
+                            </div>
+                            <div class="row" ng-if="vm.isSms">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    簡訊發送時間
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ (vm.detail.smsSendTime | toRocTimeFormat: 'DateTime') || '(無)' }}
+                                </label>
+                            </div>
+                            <div class="row" ng-if="vm.isEmail">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    電子信箱發送時間
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ (vm.detail.emailSendTime | toRocTimeFormat: 'DateTime') || '(無)' }}
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-5 col-xs-5">
+                            <div class="row">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    建立人員
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ vm.detail.createdBy.fullName }}
+                                </label>
+                            </div>
+                            <div class="row">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    建立時間
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ (vm.detail.createdOn | toRocTimeFormat: 'DateTime') || '(無)' }}
+                                </label>
+                            </div>
+                            <div class="row">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    最後修改人員
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ vm.detail.latestUpdatedBy.fullName }}
+                                </label>
+                            </div>
+                            <div class="row">
+                                <label class="col-form-label col-md-5 col-lg-5 col-xs-5" style="margin-top: 7px;">
+                                    最後修改時間
+                                </label>
+                                <label class="col-form-label col-md-7 col-lg-7 col-xs-7" style="margin-top: 7px;">
+                                    {{ (vm.detail.latestUpdatedOn | toRocTimeFormat: 'DateTime') || '(無)' }}
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-lg-1 col-md-1 col-xs-1"></div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary " data-dismiss="modal">關閉</button>
+                <button ng-click="vm.edit()" type="button" class="btn btn-primary" ng-disabled="vm.loading || vm.detail.sendStatus == 2">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /**垂直置中*/
+    .vertical-center {
+        display: flex;
+        align-items: center;
+    }
+
+    .custom-radio-input {
+        width: 2rem;
+    }
+
+    .middle {
+        vertical-align: middle !important;
+    }
+    .form-group-message {
+        margin-bottom: 7px;
+    }
+</style>
+
+
+
+

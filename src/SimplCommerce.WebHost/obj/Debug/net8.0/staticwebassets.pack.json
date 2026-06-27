@@ -1,0 +1,3013 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-animate\\angular-animate.js",
+      "PackagePath": "staticwebassets\\lib\\angular-animate\\angular-animate.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-animate\\angular-animate.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-animate\\angular-animate.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-animate\\angular-animate.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\angular-animate\\angular-animate.min.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-aria\\angular-aria.js",
+      "PackagePath": "staticwebassets\\lib\\angular-aria\\angular-aria.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-aria\\angular-aria.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-aria\\angular-aria.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-aria\\angular-aria.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\angular-aria\\angular-aria.min.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap-colorpicker\\css\\colorpicker.css",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap-colorpicker\\css\\colorpicker.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap-colorpicker\\css\\colorpicker.min.css",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap-colorpicker\\css\\colorpicker.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap-colorpicker\\img\\alpha.png",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap-colorpicker\\img\\alpha.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap-colorpicker\\img\\hue.png",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap-colorpicker\\img\\hue.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap-colorpicker\\img\\saturation.png",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap-colorpicker\\img\\saturation.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap-colorpicker\\js\\bootstrap-colorpicker-module.js",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap-colorpicker\\js\\bootstrap-colorpicker-module.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap-colorpicker\\js\\bootstrap-colorpicker-module.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap-colorpicker\\js\\bootstrap-colorpicker-module.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap\\ui-bootstrap-csp.css",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap\\ui-bootstrap-csp.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap\\ui-bootstrap-tpls.js",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap\\ui-bootstrap-tpls.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap\\ui-bootstrap-tpls.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap\\ui-bootstrap-tpls.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap\\ui-bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap\\ui-bootstrap.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-bootstrap\\ui-bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-bootstrap\\ui-bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-material\\angular-material-mocks.js",
+      "PackagePath": "staticwebassets\\lib\\angular-material\\angular-material-mocks.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-material\\angular-material.css",
+      "PackagePath": "staticwebassets\\lib\\angular-material\\angular-material.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-material\\angular-material.js",
+      "PackagePath": "staticwebassets\\lib\\angular-material\\angular-material.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-material\\angular-material.min.css",
+      "PackagePath": "staticwebassets\\lib\\angular-material\\angular-material.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-material\\angular-material.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-material\\angular-material.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-messages\\angular-messages.js",
+      "PackagePath": "staticwebassets\\lib\\angular-messages\\angular-messages.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-messages\\angular-messages.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-messages\\angular-messages.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-messages\\angular-messages.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\angular-messages\\angular-messages.min.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-smart-table\\dist\\smart-table.js",
+      "PackagePath": "staticwebassets\\lib\\angular-smart-table\\dist\\smart-table.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-smart-table\\dist\\smart-table.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-smart-table\\dist\\smart-table.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-smart-table\\dist\\smart-table.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\angular-smart-table\\dist\\smart-table.min.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-smart-table\\smart-table.js",
+      "PackagePath": "staticwebassets\\lib\\angular-smart-table\\smart-table.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-smart-table\\smart-table.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-smart-table\\smart-table.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-summernote\\angular-summernote.js",
+      "PackagePath": "staticwebassets\\lib\\angular-summernote\\angular-summernote.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-summernote\\angular-summernote.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-summernote\\angular-summernote.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-ui-router\\angular-ui-router.js",
+      "PackagePath": "staticwebassets\\lib\\angular-ui-router\\angular-ui-router.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-ui-router\\angular-ui-router.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-ui-router\\angular-ui-router.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-ui-tree\\angular-ui-tree.css",
+      "PackagePath": "staticwebassets\\lib\\angular-ui-tree\\angular-ui-tree.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-ui-tree\\angular-ui-tree.js",
+      "PackagePath": "staticwebassets\\lib\\angular-ui-tree\\angular-ui-tree.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-ui-tree\\angular-ui-tree.min.css",
+      "PackagePath": "staticwebassets\\lib\\angular-ui-tree\\angular-ui-tree.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular-ui-tree\\angular-ui-tree.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular-ui-tree\\angular-ui-tree.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular\\angular.js",
+      "PackagePath": "staticwebassets\\lib\\angular\\angular.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\angular\\angular.min.js",
+      "PackagePath": "staticwebassets\\lib\\angular\\angular.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootbox\\bootbox.js",
+      "PackagePath": "staticwebassets\\lib\\bootbox\\bootbox.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootbox\\bootbox.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootbox\\bootbox.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\css\\star-rating.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\css\\star-rating.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\css\\star-rating.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\css\\star-rating.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\img\\loading.gif",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\img\\loading.gif"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\LANG.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\LANG.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\ar.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\ar.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\de.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\de.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\es.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\es.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\fa.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\fa.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\fr.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\fr.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\it.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\it.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\ko.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\ko.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\pl.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\pl.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\pt-BR.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\pt-BR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\ro.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\ro.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\ru.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\ru.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\tr.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\tr.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\ua.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\ua.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\vi-vn.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\vi-vn.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\locales\\zh.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\locales\\zh.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\star-rating.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\star-rating.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-star-rating\\js\\star-rating.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-star-rating\\js\\star-rating.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-ui-datetime-picker\\datetime-picker.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-ui-datetime-picker\\datetime-picker.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-ui-datetime-picker\\datetime-picker.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-ui-datetime-picker\\datetime-picker.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap-ui-datetime-picker\\datetime-picker.tpls.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-ui-datetime-picker\\datetime-picker.tpls.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap4\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap4\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.eot",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.svg",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.ttf",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.woff",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.woff2",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\fonts\\glyphicons-halflings-regular.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\flags\\blank.gif",
+      "PackagePath": "staticwebassets\\lib\\flags\\blank.gif"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\flags\\flags.css",
+      "PackagePath": "staticwebassets\\lib\\flags\\flags.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\flags\\flags.min.css",
+      "PackagePath": "staticwebassets\\lib\\flags\\flags.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\flags\\flags.png",
+      "PackagePath": "staticwebassets\\lib\\flags\\flags.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\css\\font-awesome.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\font-awesome.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\font-awesome\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\README.md",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\README.md"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\dist\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\dist\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\dist\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\dist\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\bootstrap4\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\bootstrap4\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\bootstrap4\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\bootstrap4\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\bootstrap5\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\bootstrap5\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\bootstrap5\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\bootstrap5\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales-all.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales-all.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales-all.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales-all.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\af.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\af.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\af.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\af.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-dz.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-dz.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-dz.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-dz.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-kw.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-kw.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-kw.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-kw.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ly.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ly.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ly.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ly.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ma.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ma.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ma.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-ma.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-sa.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-sa.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-sa.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-sa.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-tn.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-tn.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar-tn.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar-tn.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ar.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ar.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\az.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\az.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\az.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\az.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\bg.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\bg.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\bg.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\bg.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\bn.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\bn.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\bn.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\bn.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\bs.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\bs.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\bs.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\bs.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ca.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ca.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ca.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ca.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\cs.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\cs.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\cs.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\cs.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\cy.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\cy.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\cy.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\cy.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\da.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\da.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\da.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\da.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\de-at.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\de-at.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\de-at.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\de-at.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\de.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\de.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\de.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\de.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\el.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\el.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\el.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\el.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\en-au.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\en-au.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\en-au.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\en-au.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\en-gb.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\en-gb.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\en-gb.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\en-gb.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\en-nz.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\en-nz.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\en-nz.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\en-nz.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\eo.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\eo.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\eo.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\eo.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\es-us.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\es-us.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\es-us.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\es-us.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\es.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\es.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\es.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\es.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\et.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\et.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\et.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\et.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\eu.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\eu.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\eu.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\eu.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fa.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fa.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fa.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fa.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fi.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fi.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fi.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fi.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ca.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ca.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ca.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ca.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ch.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ch.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ch.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fr-ch.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fr.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fr.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\fr.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\fr.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\gl.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\gl.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\gl.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\gl.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\he.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\he.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\he.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\he.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hi.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hi.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hi.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hi.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hr.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hr.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hr.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hr.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hu.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hu.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hu.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hu.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hy-am.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hy-am.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\hy-am.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\hy-am.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\id.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\id.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\id.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\id.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\is.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\is.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\is.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\is.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\it.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\it.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\it.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\it.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ja.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ja.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ja.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ja.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ka.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ka.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ka.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ka.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\kk.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\kk.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\kk.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\kk.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\km.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\km.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\km.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\km.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ko.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ko.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ko.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ko.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ku.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ku.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ku.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ku.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\lb.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\lb.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\lb.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\lb.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\lt.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\lt.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\lt.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\lt.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\lv.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\lv.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\lv.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\lv.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\mk.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\mk.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\mk.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\mk.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ms.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ms.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ms.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ms.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\nb.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\nb.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\nb.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\nb.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ne.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ne.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ne.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ne.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\nl.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\nl.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\nl.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\nl.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\nn.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\nn.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\nn.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\nn.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\pl.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\pl.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\pl.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\pl.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\pt-br.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\pt-br.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\pt-br.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\pt-br.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\pt.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\pt.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\pt.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\pt.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ro.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ro.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ro.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ro.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ru.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ru.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ru.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ru.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\si-lk.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\si-lk.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\si-lk.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\si-lk.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sk.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sk.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sk.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sk.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sl.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sl.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sl.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sl.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sm.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sm.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sm.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sm.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sq.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sq.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sq.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sq.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sr-cyrl.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sr-cyrl.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sr-cyrl.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sr-cyrl.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sr.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sr.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sr.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sr.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sv.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sv.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\sv.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\sv.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ta-in.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ta-in.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ta-in.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ta-in.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\th.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\th.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\th.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\th.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\tr.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\tr.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\tr.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\tr.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ug.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ug.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\ug.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\ug.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\uk.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\uk.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\uk.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\uk.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\uz-cy.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\uz-cy.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\uz-cy.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\uz-cy.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\uz.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\uz.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\uz.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\uz.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\vi.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\vi.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\vi.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\vi.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\zh-cn.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\zh-cn.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\zh-cn.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\zh-cn.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\zh-tw.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\zh-tw.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\core\\locales\\zh-tw.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\core\\locales\\zh-tw.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\daygrid\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\daygrid\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\daygrid\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\daygrid\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\google-calendar\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\google-calendar\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\google-calendar\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\google-calendar\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\icalendar\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\icalendar\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\icalendar\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\icalendar\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\interaction\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\interaction\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\interaction\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\interaction\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\list\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\list\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\list\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\list\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\luxon1\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\luxon1\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\luxon1\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\luxon1\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\luxon2\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\luxon2\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\luxon2\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\luxon2\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\luxon3\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\luxon3\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\luxon3\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\luxon3\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\moment-timezone\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\moment-timezone\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\moment-timezone\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\moment-timezone\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\moment\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\moment\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\moment\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\moment\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\multimonth\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\multimonth\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\multimonth\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\multimonth\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\rrule\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\rrule\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\rrule\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\rrule\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\timegrid\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\timegrid\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\timegrid\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\timegrid\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\web-component\\index.global.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\web-component\\index.global.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\fullcalendar6\\packages\\web-component\\index.global.min.js",
+      "PackagePath": "staticwebassets\\lib\\fullcalendar6\\packages\\web-component\\index.global.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_ar-tn.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_ar-tn.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_ar.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_ar.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_en-us.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_en-us.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_en.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_en.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_fr-fr.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_fr-fr.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_fr.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_fr.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_ko-kr.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_ko-kr.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_ko.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_ko.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_pt-br.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_pt-br.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_pt.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_pt.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_ru-ru.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_ru-ru.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_ru.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_ru.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_uk-ua.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_uk-ua.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_uk.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_uk.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_vi-vn.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_vi-vn.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\i18n\\angular-locale_vi.js",
+      "PackagePath": "staticwebassets\\lib\\i18n\\angular-locale_vi.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery-ui\\jquery-ui.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-ui\\jquery-ui.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery-validation\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery-validation\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery-validation\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery-validation\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\jquery.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\jquery.slim.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\jquery.slim.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\jquery\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\jquery.slim.min.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\matchheight\\jquery.matchHeight-min.js",
+      "PackagePath": "staticwebassets\\lib\\matchheight\\jquery.matchHeight-min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\matchheight\\jquery.matchHeight.js",
+      "PackagePath": "staticwebassets\\lib\\matchheight\\jquery.matchHeight.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\multi-dropdown-menu\\css\\bootstrap-4-navbar.css",
+      "PackagePath": "staticwebassets\\lib\\multi-dropdown-menu\\css\\bootstrap-4-navbar.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\multi-dropdown-menu\\js\\bootstrap-4-navbar.js",
+      "PackagePath": "staticwebassets\\lib\\multi-dropdown-menu\\js\\bootstrap-4-navbar.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\ng-file-upload\\dist\\ng-file-upload.js",
+      "PackagePath": "staticwebassets\\lib\\ng-file-upload\\dist\\ng-file-upload.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\ng-file-upload\\dist\\ng-file-upload.min.js",
+      "PackagePath": "staticwebassets\\lib\\ng-file-upload\\dist\\ng-file-upload.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\nouislider\\distribute\\nouislider.js",
+      "PackagePath": "staticwebassets\\lib\\nouislider\\distribute\\nouislider.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\nouislider\\distribute\\nouislider.min.css",
+      "PackagePath": "staticwebassets\\lib\\nouislider\\distribute\\nouislider.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\nouislider\\distribute\\nouislider.min.js",
+      "PackagePath": "staticwebassets\\lib\\nouislider\\distribute\\nouislider.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\pagination\\README.md",
+      "PackagePath": "staticwebassets\\lib\\pagination\\README.md"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\pagination\\dirPagination.js",
+      "PackagePath": "staticwebassets\\lib\\pagination\\dirPagination.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\pagination\\dirPagination.spec.js",
+      "PackagePath": "staticwebassets\\lib\\pagination\\dirPagination.spec.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\pagination\\dirPagination.tpl.html",
+      "PackagePath": "staticwebassets\\lib\\pagination\\dirPagination.tpl.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\pagination\\testTemplate.tpl.html",
+      "PackagePath": "staticwebassets\\lib\\pagination\\testTemplate.tpl.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\signalr\\dist\\browser\\signalr.js",
+      "PackagePath": "staticwebassets\\lib\\signalr\\dist\\browser\\signalr.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\signalr\\dist\\browser\\signalr.min.js",
+      "PackagePath": "staticwebassets\\lib\\signalr\\dist\\browser\\signalr.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\smoothproducts\\css\\smoothproducts.css",
+      "PackagePath": "staticwebassets\\lib\\smoothproducts\\css\\smoothproducts.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\smoothproducts\\js\\smoothproducts.js",
+      "PackagePath": "staticwebassets\\lib\\smoothproducts\\js\\smoothproducts.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\smoothproducts\\js\\smoothproducts.min.js",
+      "PackagePath": "staticwebassets\\lib\\smoothproducts\\js\\smoothproducts.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\font\\summernote.eot",
+      "PackagePath": "staticwebassets\\lib\\summernote\\font\\summernote.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\font\\summernote.ttf",
+      "PackagePath": "staticwebassets\\lib\\summernote\\font\\summernote.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\font\\summernote.woff",
+      "PackagePath": "staticwebassets\\lib\\summernote\\font\\summernote.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ar-AR.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ar-AR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ar-AR.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ar-AR.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-bg-BG.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-bg-BG.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-bg-BG.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-bg-BG.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ca-ES.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ca-ES.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ca-ES.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ca-ES.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-cs-CZ.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-cs-CZ.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-cs-CZ.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-cs-CZ.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-da-DK.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-da-DK.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-da-DK.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-da-DK.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-de-DE.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-de-DE.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-de-DE.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-de-DE.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-es-ES.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-es-ES.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-es-ES.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-es-ES.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-es-EU.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-es-EU.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-es-EU.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-es-EU.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-fa-IR.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-fa-IR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-fa-IR.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-fa-IR.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-fi-FI.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-fi-FI.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-fi-FI.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-fi-FI.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-fr-FR.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-fr-FR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-fr-FR.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-fr-FR.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-gl-ES.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-gl-ES.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-gl-ES.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-gl-ES.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-he-IL.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-he-IL.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-he-IL.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-he-IL.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-hr-HR.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-hr-HR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-hr-HR.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-hr-HR.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-hu-HU.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-hu-HU.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-hu-HU.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-hu-HU.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-id-ID.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-id-ID.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-id-ID.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-id-ID.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-it-IT.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-it-IT.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-it-IT.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-it-IT.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ja-JP.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ja-JP.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ja-JP.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ja-JP.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ko-KR.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ko-KR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ko-KR.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ko-KR.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-lt-LT.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-lt-LT.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-lt-LT.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-lt-LT.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-lt-LV.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-lt-LV.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-lt-LV.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-lt-LV.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-nb-NO.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-nb-NO.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-nb-NO.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-nb-NO.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-nl-NL.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-nl-NL.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-nl-NL.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-nl-NL.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-pl-PL.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-pl-PL.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-pl-PL.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-pl-PL.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-pt-BR.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-pt-BR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-pt-BR.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-pt-BR.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-pt-PT.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-pt-PT.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-pt-PT.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-pt-PT.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ro-RO.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ro-RO.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ro-RO.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ro-RO.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ru-RU.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ru-RU.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-ru-RU.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-ru-RU.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sk-SK.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sk-SK.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sk-SK.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sk-SK.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sl-SI.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sl-SI.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sl-SI.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sl-SI.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sr-RS-Latin.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sr-RS-Latin.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sr-RS-Latin.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sr-RS-Latin.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sr-RS.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sr-RS.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sr-RS.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sr-RS.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sv-SE.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sv-SE.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-sv-SE.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-sv-SE.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-th-TH.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-th-TH.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-th-TH.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-th-TH.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-tr-TR.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-tr-TR.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-tr-TR.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-tr-TR.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-uk-UA.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-uk-UA.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-uk-UA.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-uk-UA.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-vi-VN.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-vi-VN.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-vi-VN.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-vi-VN.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-zh-CN.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-zh-CN.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-zh-CN.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-zh-CN.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-zh-TW.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-zh-TW.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\lang\\summernote-zh-TW.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\lang\\summernote-zh-TW.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.css",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.min.css",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\databasic\\summernote-ext-databasic.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\hello\\summernote-ext-hello.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\hello\\summernote-ext-hello.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\hello\\summernote-ext-hello.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\hello\\summernote-ext-hello.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\specialchars\\summernote-ext-specialchars.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\specialchars\\summernote-ext-specialchars.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\plugin\\specialchars\\summernote-ext-specialchars.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\plugin\\specialchars\\summernote-ext-specialchars.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\summernote.css",
+      "PackagePath": "staticwebassets\\lib\\summernote\\summernote.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\summernote.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\summernote.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\summernote\\summernote.min.js",
+      "PackagePath": "staticwebassets\\lib\\summernote\\summernote.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\toastr\\build\\toastr.css",
+      "PackagePath": "staticwebassets\\lib\\toastr\\build\\toastr.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\toastr\\build\\toastr.js.map",
+      "PackagePath": "staticwebassets\\lib\\toastr\\build\\toastr.js.map"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\toastr\\build\\toastr.min.css",
+      "PackagePath": "staticwebassets\\lib\\toastr\\build\\toastr.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\toastr\\build\\toastr.min.js",
+      "PackagePath": "staticwebassets\\lib\\toastr\\build\\toastr.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\lib\\wnumb\\wNumb.js",
+      "PackagePath": "staticwebassets\\lib\\wnumb\\wNumb.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\libs.min.css",
+      "PackagePath": "staticwebassets\\libs.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\robots.txt",
+      "PackagePath": "staticwebassets\\robots.txt"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\CozaStore.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\CozaStore.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\css\\flags.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\css\\flags.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\css\\flags.min.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\css\\flags.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\css\\main.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\css\\main.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\css\\simpl.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\css\\simpl.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\css\\util.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\css\\util.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Black.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Black.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-BlackItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Bold.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Bold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraLight.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Italic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Italic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Light.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Light.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-LightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Medium.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Medium.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-MediumItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Regular.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Regular.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-SemiBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Thin.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-Thin.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\Montserrat-ThinItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Montserrat\\OFL.txt",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Montserrat\\OFL.txt"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\PlayfairDisplay\\OFL.txt",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\PlayfairDisplay\\OFL.txt"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Black.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Black.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-BlackItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Bold.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Bold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Italic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Italic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Regular.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\PlayfairDisplay\\PlayfairDisplay-Regular.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Black.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Black.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-BlackItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Bold.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Bold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraLight.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Italic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Italic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Light.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Light.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-LightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Medium.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Medium.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-MediumItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Regular.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Regular.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-SemiBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Thin.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-Thin.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\Poppins\\Poppins-ThinItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\animated.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\animated.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\core.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\core.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\icons.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\icons.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\larger.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\larger.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\list.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\list.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\mixins.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\mixins.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\path.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\path.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\stacked.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\stacked.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\variables.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\less\\variables.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_core.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_core.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_list.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_list.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_path.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_path.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\iconic\\css\\material-design-iconic-font.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\iconic\\css\\material-design-iconic-font.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\iconic\\css\\material-design-iconic-font.min.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\iconic\\css\\material-design-iconic-font.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.eot",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.svg",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff2",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\icon-font.min.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\fonts\\linearicons-v1.0.0\\icon-font.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\blank.gif",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\blank.gif"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\favicon.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\favicon.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\flags.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\flags.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-close.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-close.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-close2.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-close2.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-email.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-email.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-heart-01.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-heart-01.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-heart-02.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-heart-02.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-next.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-next.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-pay-01.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-pay-01.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-pay-02.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-pay-02.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-pay-03.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-pay-03.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-pay-04.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-pay-04.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-pay-05.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-pay-05.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\icon-prev.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\icon-prev.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\logo-01.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\logo-01.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\logo-02.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\logo-02.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\images\\icons\\pin.png",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\images\\icons\\pin.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\js\\cozastore.js",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\js\\cozastore.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\js\\slick-custom.js",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\js\\slick-custom.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\site.min.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\site.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\animate\\animate.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\animsition\\css\\animsition.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\animsition\\css\\animsition.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\animsition\\css\\animsition.min.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\animsition\\css\\animsition.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\animsition\\js\\animsition.js",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\animsition\\js\\animsition.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\animsition\\js\\animsition.min.js",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\animsition\\js\\animsition.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\css-hamburgers\\hamburgers.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\css-hamburgers\\hamburgers.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\css-hamburgers\\hamburgers.min.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\css-hamburgers\\hamburgers.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\ajax-loader.gif"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\config.rb",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\config.rb"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\fonts\\slick.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick-theme.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick-theme.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick-theme.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick-theme.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick-theme.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick-theme.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick.css",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick.js",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick.less",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick.min.js",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\CozaStore\\vendor\\slick\\slick.scss",
+      "PackagePath": "staticwebassets\\themes\\CozaStore\\vendor\\slick\\slick.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\CozaStore.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\CozaStore.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\css\\flags.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\css\\flags.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\css\\flags.min.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\css\\flags.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\css\\main.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\css\\main.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\css\\simpl.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\css\\simpl.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\css\\util.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\css\\util.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Black.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Black.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-BlackItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Bold.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Bold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraLight.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Italic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Italic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Light.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Light.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-LightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Medium.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Medium.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-MediumItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Regular.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Regular.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-SemiBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Thin.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-Thin.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\Montserrat-ThinItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Montserrat\\OFL.txt",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Montserrat\\OFL.txt"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\OFL.txt",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\OFL.txt"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Black.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Black.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-BlackItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Bold.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Bold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Italic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Italic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Regular.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\PlayfairDisplay\\PlayfairDisplay-Regular.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Black.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Black.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-BlackItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Bold.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Bold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraLight.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Italic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Italic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Light.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Light.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-LightItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Medium.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Medium.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-MediumItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Regular.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Regular.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-SemiBold.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Thin.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-Thin.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\Poppins\\Poppins-ThinItalic.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\animated.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\animated.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\core.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\core.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\icons.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\icons.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\larger.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\larger.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\list.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\list.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\mixins.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\mixins.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\path.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\path.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\stacked.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\stacked.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\variables.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\less\\variables.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_core.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_core.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_list.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_list.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_path.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_path.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\iconic\\css\\material-design-iconic-font.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\iconic\\css\\material-design-iconic-font.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\iconic\\css\\material-design-iconic-font.min.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\iconic\\css\\material-design-iconic-font.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.eot",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.svg",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff2",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff2"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\icon-font.min.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\fonts\\linearicons-v1.0.0\\icon-font.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\blank.gif",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\blank.gif"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\favicon.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\favicon.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\flags.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\flags.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-close.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-close.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-close2.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-close2.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-email.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-email.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-heart-01.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-heart-01.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-heart-02.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-heart-02.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-next.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-next.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-pay-01.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-pay-01.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-pay-02.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-pay-02.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-pay-03.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-pay-03.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-pay-04.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-pay-04.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-pay-05.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-pay-05.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\icon-prev.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\icon-prev.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\logo-01.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\logo-01.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\logo-02.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\logo-02.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\images\\icons\\pin.png",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\images\\icons\\pin.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\js\\cozastore.js",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\js\\cozastore.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\js\\slick-custom.js",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\js\\slick-custom.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\site.min.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\site.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\animate\\animate.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\animsition\\css\\animsition.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\animsition\\css\\animsition.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\animsition\\css\\animsition.min.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\animsition\\css\\animsition.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\animsition\\js\\animsition.js",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\animsition\\js\\animsition.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\animsition\\js\\animsition.min.js",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\animsition\\js\\animsition.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\css-hamburgers\\hamburgers.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\css-hamburgers\\hamburgers.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\css-hamburgers\\hamburgers.min.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\css-hamburgers\\hamburgers.min.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\ajax-loader.gif"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\config.rb",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\config.rb"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.eot"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.svg"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\fonts\\slick.woff"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick-theme.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick-theme.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick-theme.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick-theme.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick-theme.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick-theme.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick.css",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick.js",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick.less",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick.less"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick.min.js",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick.min.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\MilitaryTheme\\vendor\\slick\\slick.scss",
+      "PackagePath": "staticwebassets\\themes\\MilitaryTheme\\vendor\\slick\\slick.scss"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\SampleTheme\\SampleTheme.png",
+      "PackagePath": "staticwebassets\\themes\\SampleTheme\\SampleTheme.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\SampleTheme\\site.css",
+      "PackagePath": "staticwebassets\\themes\\SampleTheme\\site.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\themes\\generic-theme.png",
+      "PackagePath": "staticwebassets\\themes\\generic-theme.png"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\SimplCommerce.WebHost\\wwwroot\\user-content\\no-image.png",
+      "PackagePath": "staticwebassets\\user-content\\no-image.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SimplCommerce.WebHost.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SimplCommerce.WebHost.props",
+      "PackagePath": "build\\SimplCommerce.WebHost.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SimplCommerce.WebHost.props",
+      "PackagePath": "buildMultiTargeting\\SimplCommerce.WebHost.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SimplCommerce.WebHost.props",
+      "PackagePath": "buildTransitive\\SimplCommerce.WebHost.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

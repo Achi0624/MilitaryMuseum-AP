@@ -1,0 +1,272 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8 ">
+            <h2>客服案件: #{{vm.caseItem.csNo}}</h2>
+        </div>
+        <div class="col-md-4 text-right">
+            <button ui-sref="case-list" class="btn btn-default">返回</button>
+        </div>
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <div class="panel-heading">
+        <h3 class="panel-title">客戶資料與案件回覆訊息</h3>
+    </div>
+    <div class="panel-body">
+        <div class="form-group row">
+            <label for="caseTime" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">案件成立時間</label>
+            <div class="col-md-2 col-9">
+                <input for="caseTime" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.caseTime | date:'yyyy-MM-dd HH:mm:ss'}}" disabled></>
+            </div>
+            <label for="cS_CCId" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">問題類別</label>
+            <div class="col-md-2 col-9">
+                <input for="cS_CCId" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.CC_Name}}" disabled></>
+            </div>
+            <label for="relatedOrderNo" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">關聯訂單號碼	</label>
+            <div class="col-md-2 col-9">
+                <input for="relatedOrderNo" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.relatedOrderNo}}" disabled></>
+            </div>
+            <label for="customerId" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">會員編號</label>
+            <div class="col-md-2 col-9">
+                <input for="customerId" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.customerId}}" disabled></>
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="customer" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">客戶姓名</label>
+            <div class="col-md-2 col-9">
+                <input for="customer" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.customer}}" disabled></>
+            </div>
+            <label for="identity" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">客戶身分	</label>
+            <div class="col-md-2 col-9">
+                <input for="identity" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.identity}}" disabled></>
+            </div>
+            <label for="sex" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">客戶性別</label>
+            <div class="col-md-2 col-9">
+                <input for="sex" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.sex}}" disabled></>
+            </div>
+            <label for="cellPhone" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">客戶手機</label>
+            <div class="col-md-2 col-9">
+                <input for="cellPhone" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.cellPhone}}" disabled></>
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="email" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">客戶Email</label>
+            <div class="col-md-2 col-9">
+                <input for="email" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.email}}" disabled></>
+            </div>
+            <label for="status" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">狀態</label>
+            <div class="col-md-2 col-9">
+                <div ng-If="vm.caseItem.status == 1">
+                    <input for="status" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="等待客服回覆" disabled></>
+                </div>
+                <div ng-If="vm.caseItem.status == 2">
+                    <input for="status" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="客服已回覆" disabled></>
+                </div>
+                <div ng-If="vm.caseItem.status == 9">
+                    <input for="status" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="案件結案" disabled></>
+                </div>
+                <div ng-If="vm.caseItem.status != 1 && vm.caseItem.status != 2 &&vm.caseItem.status != 9">
+                    <input for="status" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="其他" disabled></>
+                </div>
+            </div>
+            <label for="email" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">是否為VIP</label>
+            <div class="col-md-2 col-9">
+                <input for="email" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.isVip}}" disabled></>
+            </div>
+            <label for="email" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">是否為教育部教官</label>
+            <div class="col-md-2 col-9">
+                <input for="email" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.isInstructor}}" disabled></>
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="latestUpdatedById" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">最後修改人</label>
+            <div class="col-md-2 col-9">
+                <input for="latestUpdatedById" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.latestUpdatedByName}}" disabled></>
+            </div>
+            <label for="latestUpdatedOn" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">最後修改時間</label>
+            <div class="col-md-2 col-9">
+                <input for="latestUpdatedOn" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.latestUpdatedOn | date:'yyyy-MM-dd HH:mm:ss'}}" disabled></>
+            </div>
+            <label for="closedById" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">結案人</label>
+            <div class="col-md-2 col-9">
+                <input for="closedById" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.closedByName }}" disabled></>
+            </div>
+            <label for="closedOn" class="ccol-form-label col-md-1 col-3 " style="margin-top: 7px;">結案時間</label>
+            <div class="col-md-2 col-9">
+                <input for="closedOn" class="ccol-form-label col-md-9 col-9 " style="margin-top: 7px;" value="{{vm.caseItem.closedOn | date:'yyyy-MM-dd HH:mm:ss'}}" disabled></>
+            </div>
+            <div class="col-md-11" style="margin-top: 7px;"></div>
+            <div class="col-md-1" style="margin-top: 7px;" ng-if="vm.caseItem.status != 9 && vm.isShowFunction">
+                <button ng-click="vm.close()" type="button" class="btn btn-primary">結案</button>
+            </div>
+        </div>
+        <!--<div class="panel-body">
+        <div class="row">
+            <div class="col-md-6">
+                <table class="table table-striped">
+                    <tr>
+                        <td>案件成立時間</td>
+                        <td class="text-right">{{vm.caseItem.caseTime | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                    </tr>
+                    <tr>-->
+        <!--考慮用 ng-if -->
+        <!--<td>非EC來源管道</td>
+                    <td class="text-right">{{vm.caseItem.cS_NonEcSource}}</td>
+                </tr>
+                <tr>
+                    <td>問題類別</td>
+                    <td class="text-right">{{vm.caseItem.cS_CCId}}</td>
+                </tr>
+                <tr>
+                    <td>關聯訂單號碼</td>
+                    <td class="text-right">{{vm.caseItem.relatedOrderNo}}</td>
+                </tr>
+                <tr>
+                    <td>會員編號</td>
+                    <td class="text-right">{{vm.caseItem.customerId}}</td>
+                </tr>
+                <tr>
+                    <td>客戶姓名</td>
+                    <td class="text-right">{{vm.caseItem.customer}}</td>
+                </tr>
+                <tr>
+                    <td>客戶身分</td>
+                    <td class="text-right">{{vm.caseItem.identity}}</td>
+                </tr>
+                <tr>
+                    <td>客戶性別</td>
+                    <td class="text-right">{{vm.caseItem.sex}}</td>
+                </tr>
+                <tr>
+                    <td>客戶手機</td>
+                    <td class="text-right">{{vm.caseItem.cellPhone}}</td>
+                </tr>
+                <tr>
+                    <td>客戶Email</td>
+                    <td class="text-right">{{vm.caseItem.email}}</td>
+                </tr>
+                <tr>
+                    <td>客戶所在縣市</td>
+                    <td class="text-right">{{vm.caseItem.country}}</td>
+                </tr>
+                <tr>
+                    <td>狀態</td>
+                    <td class="text-right">{{vm.caseItem.status}}</td>
+                </tr>
+                <tr>
+                    <td>客服開始處理時間</td>
+                    <td class="text-right">{{vm.caseItem.dealTime | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                </tr>
+                <tr>
+                    <td>客服回覆時間</td>
+                    <td class="text-right">{{vm.caseItem.repliedTime | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                </tr>
+                <tr>
+                    <td>建立人</td>
+                    <td class="text-right">{{vm.caseItem.createdById}}</td>
+                </tr>
+                <tr>
+                    <td>建立時間</td>
+                    <td class="text-right">{{vm.caseItem.createdOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                </tr>
+                <tr>
+                    <td>最後修改人</td>
+                    <td class="text-right">{{vm.caseItem.latestUpdatedById}}</td>
+                </tr>
+                <tr>
+                    <td>最後修改時間</td>
+                    <td class="text-right">{{vm.caseItem.latestUpdatedOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                </tr>
+                <tr>
+                    <td>結案人</td>
+                    <td class="text-right">{{vm.caseItem.closedById}}</td>
+                </tr>
+                <tr>
+                    <td>結案時間</td>
+                    <td class="text-right">{{vm.caseItem.closedOn | date:'yyyy-MM-dd HH:mm:ss' }}</td>
+                </tr>
+                <tr>
+                    <td>結案備註</td>
+                    <td class="text-right">{{vm.caseItem.closedNote}}</td>
+                </tr>
+            </table>
+        </div>-->
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <div class="panel-heading">
+        <h3 class="panel-title">案件回覆訊息</h3>
+    </div>
+
+    <div class="panel-body">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th class="col-md-2">發信人</th>
+                    <th class="col-md-8">訊息內容</th>
+                    <th class="col-md-2">回覆時間</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ng-repeat="reply in vm.caseReplies">
+                    <td ng-if="reply.reply.role === 1">客戶</td>
+                    <td ng-if="reply.reply.role === 2">客服</td>
+                    <td>
+                        <p style="white-space: pre-line;">{{reply.reply.content}}</p>
+                        <p ng-repeat="attach in reply.attachList">
+                            <a ng-href="{{attach.fileUrl}}">{{attach.attach.fileName}}</a>
+                        </p>
+                    </td>
+                    <td>{{ reply.reply.createdOn | date : 'yyyy-MM-dd HH:mm:ss' }}</td>
+                </tr>
+                <tr ng-if="vm.caseItem.status != 9 && vm.isShowFunction">
+                    <td>客服</td>
+                    <td><textarea name="Content" ng-model="vm.Contetnt" rows="3" class="form-control" style="resize: none;" /></td>
+                    <td>
+                        <button class="btn btn-primary" ng-click="vm.sendCaseReply()"><!--<span class="glyphicon glyphicon-ok"></span>--> 送出</button>
+                        <button class="btn btn-primary" ng-click="vm.close()" type="button">結案</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <!--<form name="orderReplyForm" class="form-horizontal" ng-if="vm.caseItem.status !== 9 && ">
+        <div class="col-sm-offset-2 bg-danger" ng-show="vm.validationErrors">
+            <ul>
+                <li ng-repeat="error in vm.validationErrors">{{error}}</li>
+            </ul>
+        </div>-->
+        <!--<div class="form-group">
+            <label class="col-sm-2 control-label">罐頭訊息類別</label>
+            <div class="col-sm-10">
+                <select class="form-control" ng-model="vm.caseCategory" ng-change="vm.getPreMessages()" ng-options="c.name for c in vm.caseCategories"></select>
+            </div>
+        </div>
+        <div class="form-group" ng-if="vm.pMessages.length">
+            <label class="col-sm-2 control-label">罐頭訊息名稱</label>
+            <div class="col-sm-10">
+                <select class="form-control" ng-model="vm.pMessage" ng-change="vm.getContent()" ng-options="m.name for m in vm.pMessages"></select>
+            </div>
+        </div>-->
+        <!--<div class="form-group">
+            <label class="col-sm-2 control-label">訊息</label>
+            <div class="col-sm-10">
+                <textarea name="Content" ng-model="vm.Contetnt" rows="3" class="form-control" />
+            </div>
+        </div>
+        <div class="form-group">
+            <label class="col-sm-2 control-label">附加檔案</label>
+            <div class="col-sm-10">
+                <input class="form-control" type="file" ngf-select ng-model="vm.AttachFiles" ngf-multiple="true" name="AttachFiles" ngf-accept="'.pdf'">
+                如需移除檔案，另外找時間研究 catalog
+            </div>
+        </div>
+        <div class="form-group">
+            <div class="col-sm-offset-2 col-sm-10">
+                <button class="btn btn-primary" ng-click="vm.sendCaseReply()"><span class="glyphicon glyphicon-ok"></span> 送出</button>
+            </div>
+        </div>
+        </form>-->
+    </div>
+</div>

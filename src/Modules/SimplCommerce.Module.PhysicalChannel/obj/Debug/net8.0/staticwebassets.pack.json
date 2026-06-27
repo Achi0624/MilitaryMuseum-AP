@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.PhysicalChannel\\wwwroot\\admin\\channel.module.js",
+      "PackagePath": "staticwebassets\\admin\\channel.module.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.PhysicalChannel\\wwwroot\\admin\\channel\\channel-form.html",
+      "PackagePath": "staticwebassets\\admin\\channel\\channel-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.PhysicalChannel\\wwwroot\\admin\\channel\\channel-form.js",
+      "PackagePath": "staticwebassets\\admin\\channel\\channel-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.PhysicalChannel\\wwwroot\\admin\\channel\\channel-list.html",
+      "PackagePath": "staticwebassets\\admin\\channel\\channel-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.PhysicalChannel\\wwwroot\\admin\\channel\\channel-list.js",
+      "PackagePath": "staticwebassets\\admin\\channel\\channel-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.PhysicalChannel\\wwwroot\\admin\\channel\\channel-service.js",
+      "PackagePath": "staticwebassets\\admin\\channel\\channel-service.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SimplCommerce.Module.PhysicalChannel.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SimplCommerce.Module.PhysicalChannel.props",
+      "PackagePath": "build\\SimplCommerce.Module.PhysicalChannel.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SimplCommerce.Module.PhysicalChannel.props",
+      "PackagePath": "buildMultiTargeting\\SimplCommerce.Module.PhysicalChannel.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SimplCommerce.Module.PhysicalChannel.props",
+      "PackagePath": "buildTransitive\\SimplCommerce.Module.PhysicalChannel.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

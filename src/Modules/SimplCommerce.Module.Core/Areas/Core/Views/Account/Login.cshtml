@@ -1,0 +1,85 @@
+﻿@model LoginViewModel
+@inject SignInManager<User> SignInManager
+@using Microsoft.AspNetCore.Authentication
+@using Microsoft.AspNetCore.Authentication.OpenIdConnect
+
+@{
+    ViewData["Title"] = Localizer["Log in"];
+}
+
+@* <h2>@Localizer["Log in"]</h2> *@
+<div class="row justify-content-center">
+    <div class="col-12">
+        <section>
+            <form asp-area="Core" asp-controller="Account" asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post">
+                <br />
+                <h4>@Localizer["Use a local account to log in."]</h4>
+                <hr />
+                <div asp-validation-summary="All" class="text-danger"></div>
+                <div class="form-group row">
+                    <label asp-for="Account" class="col-4 col-form-label">帳號</label>
+                    <div class="col-8">
+                        <input asp-for="Account" class="form-control" />
+                        <span asp-validation-for="Account" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="Hash" class="col-4 col-form-label">密碼</label>
+                    <div class="col-8">
+                        <input asp-for="Hash" class="form-control" />
+                        <span asp-validation-for="Hash" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <div class="offset-md-4 col-8">
+                        <div class="checkbox">
+                            <label asp-for="RememberMe">
+                                <input asp-for="RememberMe" />
+                                記住我
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="CheckCode" class="col-4 col-form-label">驗證碼</label>
+                    <div class="col-8">
+                        <input asp-for="CheckCode" class="form-control" />
+                        <img id="captchaImage" style=" width: 100%;" src="/captcha/img/@Model.SessId" alt="Captcha" />
+                        <a onclick="refreshCaptcha()" style="cursor: pointer; color: blue">換一張</a>
+                        <span asp-validation-for="CheckCode" class="text-danger"></span>
+                    </div>
+                </div>
+                <input type="hidden" asp-for="SessId" value="@Model.SessId" id="SessId" />
+                <div class="form-group row">
+                    <div class="offset-md-4 col-md-8">
+                        <button type="submit" class="btn btn-primary">@Localizer["Log in"]</button>
+                    </div>
+                </div>
+               
+               @*  <p>
+                    <a asp-action="ForgotPassword">@Localizer["忘記密碼"]</a>
+                </p> *@
+            </form>
+        </section>
+    </div>
+</div>
+
+@section scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script type="text/javascript">
+        function refreshCaptcha() {
+            fetch('/captcha/gen/login')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        console.log(data);
+                        document.getElementById('captchaImage').src = '/captcha/img/' + data.sessId;
+                        document.getElementById('SessId').value = data.sessId;
+                    } else {
+                        alert('無法生成新的驗證碼，請稍後再試。');
+                    }
+                })
+                .catch(error => console.error('Error:', error));
+        }
+    </script>
+}

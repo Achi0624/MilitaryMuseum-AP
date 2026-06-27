@@ -1,0 +1,105 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>滿意度統計報表</h2>
+        </div>
+    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-body bg-gray">
+        <div class="card card-header ">
+            <div class="form-group row">
+                <label for="Name" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">商品名稱</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="Name" class="form-control" placeholder="(模糊搜尋)" />
+                </div>
+                <label for="BarCode" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">貨號</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="BarCode" class="form-control" placeholder="(模糊搜尋)" />
+                </div>
+                <label for="SnCode" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">SN編號</label>
+                <div class="col-md-1 col-9">
+                    <input type="text" id="SnCode" class="form-control" placeholder="(模糊搜尋)" />
+                </div>
+                <label for="AvgScore" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">平均分數</label>
+                <div class="col-md-1 col-9">
+                    <select class="form-control" id="AvgScore">
+                        <option value="0">全部</option>
+                        <option value="1">1~2</option>
+                        <option value="2">2~3</option>
+                        <option value="3">3~4</option>
+                        <option value="4">4~5</option>
+                    </select>
+                </div>
+                <div class="col-md-1 text-center">
+                    <button id="queryBtn" class="btn btn-info" ng-click="vm.productScoreReportList()">查詢</button>
+                    <button ng-if="vm.isShowExport" class="btn btn-info" ng-click="vm.exportReportList()">匯出</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<p>※僅顯示父層商品滿意度統計</p>
+<table class="table table-striped table-hover">
+    <thead>
+        <tr>
+            <th class="text-center col-md-1">商品名稱</th>
+            <th class="text-center col-md-1">貨號</th>
+            <th class="text-center col-md-1">SN編號</th>
+            <th class="text-center col-md-1">評分次數</th>
+            <th class="text-center col-md-1">平均分數</th>
+            <th class="text-center col-md-1">1分總次數</th>
+            <th class="text-center col-md-1">2分總次數</th>
+            <th class="text-center col-md-1">3分總次數</th>
+            <th class="text-center col-md-1">4分總次數</th>
+            <th class="text-center col-md-1">5分總次數</th>
+        </tr>
+    </thead>
+
+    <tbody ng-show="vm.isLoading">
+        <tr>
+            <td colspan="20" class="text-center">載入中 ... </td>
+        </tr>
+    </tbody>
+
+    <tbody ng-show="!vm.isLoading">
+        <tr ng-if="vm.products.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+        <tr ng-repeat="product in vm.products">
+            <td class="text-center col-md-2">{{product.productName}}</td>
+            <td class="text-center col-md-1">{{product.barCode}}</td>
+            <td class="text-center col-md-1">{{product.snCode}}</td>
+            <td class="text-center col-md-1">{{product.scoreCount}}</td>
+            <td class="text-center col-md-1">{{product.avgScore}}</td>
+            <td class="text-center col-md-1">{{product.oneCount}}</td>
+            <td class="text-center col-md-1">{{product.twoCount}}</td>
+            <td class="text-center col-md-1">{{product.threeCount}}</td>
+            <td class="text-center col-md-1">{{product.fourCount}}</td>
+            <td class="text-center col-md-1">{{product.fiveCount}}</td>
+        </tr>
+    </tbody>
+
+    <tfoot ng-show="vm.products.length > 0">
+        <tr>
+            <!-- 顯示分頁控制按鈕 -->
+            <td class="text-center" colspan="20">
+                <nav>
+                    查詢結果共 {{vm.totalRecords}} 筆，共 {{vm.totalPages}} 頁 &nbsp;&nbsp;&nbsp;
+                    <ul uib-pagination
+                        boundary-links="true"
+                        boundary-link-numbers="true"
+                        total-items="vm.totalRecords"
+                        max-size="10"
+                        ng-model="vm.currentPage"
+                        items-per-page="vm.itemsPerPage"
+                        class="pagination-m"
+                        previous-text="&lsaquo;"
+                        next-text="&rsaquo;"
+                        first-text="&laquo;"
+                        last-text="&raquo;"
+                        ng-change="vm.pageChanged()">
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+    </tfoot>
+</table>

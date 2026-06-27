@@ -1,0 +1,389 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\EC-stock-dailyClose.html",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\EC-stock-dailyClose.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\EC-stock-dailyClose.js",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\EC-stock-dailyClose.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\EC-stock-movement.html",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\EC-stock-movement.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\EC-stock-movement.js",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\EC-stock-movement.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\EC-stock-service.js",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\EC-stock-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\EC-stock.html",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\EC-stock.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\EC-stock.js",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\EC-stock.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\PC-stock.html",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\PC-stock.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\EC-stock\\PC-stock.js",
+      "PackagePath": "staticwebassets\\admin\\EC-stock\\PC-stock.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\brand\\brand-form.html",
+      "PackagePath": "staticwebassets\\admin\\brand\\brand-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\brand\\brand-form.js",
+      "PackagePath": "staticwebassets\\admin\\brand\\brand-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\brand\\brand-list.html",
+      "PackagePath": "staticwebassets\\admin\\brand\\brand-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\brand\\brand-list.js",
+      "PackagePath": "staticwebassets\\admin\\brand\\brand-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\brand\\brand-service.js",
+      "PackagePath": "staticwebassets\\admin\\brand\\brand-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\Catalog-menu.js",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\Catalog-menu.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-form.html",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-form.js",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-list.html",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-list.js",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-menu-notice.html",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-menu-notice.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-menu-notice.js",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-menu-notice.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-menu-service.js",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-menu-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-menu.html",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-menu.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog-menu\\catalog-service.js",
+      "PackagePath": "staticwebassets\\admin\\catalog-menu\\catalog-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\catalog.module.js",
+      "PackagePath": "staticwebassets\\admin\\catalog.module.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category-widget\\category-widget-form.html",
+      "PackagePath": "staticwebassets\\admin\\category-widget\\category-widget-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category-widget\\category-widget-form.js",
+      "PackagePath": "staticwebassets\\admin\\category-widget\\category-widget-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category-widget\\category-widget-service.js",
+      "PackagePath": "staticwebassets\\admin\\category-widget\\category-widget-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category\\category-form.html",
+      "PackagePath": "staticwebassets\\admin\\category\\category-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category\\category-form.js",
+      "PackagePath": "staticwebassets\\admin\\category\\category-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category\\category-list.html",
+      "PackagePath": "staticwebassets\\admin\\category\\category-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category\\category-list.js",
+      "PackagePath": "staticwebassets\\admin\\category\\category-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category\\category-service.js",
+      "PackagePath": "staticwebassets\\admin\\category\\category-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category\\category-translation-form.html",
+      "PackagePath": "staticwebassets\\admin\\category\\category-translation-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\category\\category-translation-form.js",
+      "PackagePath": "staticwebassets\\admin\\category\\category-translation-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute-group\\product-attribute-group-form.html",
+      "PackagePath": "staticwebassets\\admin\\product-attribute-group\\product-attribute-group-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute-group\\product-attribute-group-form.js",
+      "PackagePath": "staticwebassets\\admin\\product-attribute-group\\product-attribute-group-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute-group\\product-attribute-group-list.html",
+      "PackagePath": "staticwebassets\\admin\\product-attribute-group\\product-attribute-group-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute-group\\product-attribute-group-list.js",
+      "PackagePath": "staticwebassets\\admin\\product-attribute-group\\product-attribute-group-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute-group\\product-attribute-group-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-attribute-group\\product-attribute-group-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute\\product-attribute-form.html",
+      "PackagePath": "staticwebassets\\admin\\product-attribute\\product-attribute-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute\\product-attribute-form.js",
+      "PackagePath": "staticwebassets\\admin\\product-attribute\\product-attribute-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute\\product-attribute-list.html",
+      "PackagePath": "staticwebassets\\admin\\product-attribute\\product-attribute-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute\\product-attribute-list.js",
+      "PackagePath": "staticwebassets\\admin\\product-attribute\\product-attribute-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-attribute\\product-attribute-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-attribute\\product-attribute-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-clone\\product-clone-form.html",
+      "PackagePath": "staticwebassets\\admin\\product-clone\\product-clone-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-clone\\product-clone-form.js",
+      "PackagePath": "staticwebassets\\admin\\product-clone\\product-clone-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-clone\\product-clone-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-clone\\product-clone-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-option\\product-option-form.html",
+      "PackagePath": "staticwebassets\\admin\\product-option\\product-option-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-option\\product-option-form.js",
+      "PackagePath": "staticwebassets\\admin\\product-option\\product-option-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-option\\product-option-list.html",
+      "PackagePath": "staticwebassets\\admin\\product-option\\product-option-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-option\\product-option-list.js",
+      "PackagePath": "staticwebassets\\admin\\product-option\\product-option-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-option\\product-option-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-option\\product-option-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-preorder\\product-preorder-list.html",
+      "PackagePath": "staticwebassets\\admin\\product-preorder\\product-preorder-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-preorder\\product-preorder-list.js",
+      "PackagePath": "staticwebassets\\admin\\product-preorder\\product-preorder-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-preorder\\product-preorder-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-preorder\\product-preorder-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-preorder\\product-preorder.html",
+      "PackagePath": "staticwebassets\\admin\\product-preorder\\product-preorder.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-preorder\\product-preorder.js",
+      "PackagePath": "staticwebassets\\admin\\product-preorder\\product-preorder.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-price\\product-price-form.html",
+      "PackagePath": "staticwebassets\\admin\\product-price\\product-price-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-price\\product-price-form.js",
+      "PackagePath": "staticwebassets\\admin\\product-price\\product-price-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-price\\product-price-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-price\\product-price-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-score\\product-score-report.html",
+      "PackagePath": "staticwebassets\\admin\\product-score\\product-score-report.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-score\\product-score-report.js",
+      "PackagePath": "staticwebassets\\admin\\product-score\\product-score-report.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-score\\product-score-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-score\\product-score-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-score\\product-score.html",
+      "PackagePath": "staticwebassets\\admin\\product-score\\product-score.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-score\\product-score.js",
+      "PackagePath": "staticwebassets\\admin\\product-score\\product-score.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-template\\product-template-form.html",
+      "PackagePath": "staticwebassets\\admin\\product-template\\product-template-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-template\\product-template-form.js",
+      "PackagePath": "staticwebassets\\admin\\product-template\\product-template-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-template\\product-template-list.html",
+      "PackagePath": "staticwebassets\\admin\\product-template\\product-template-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-template\\product-template-list.js",
+      "PackagePath": "staticwebassets\\admin\\product-template\\product-template-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-template\\product-template-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-template\\product-template-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-widget\\product-widget-form.html",
+      "PackagePath": "staticwebassets\\admin\\product-widget\\product-widget-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-widget\\product-widget-form.js",
+      "PackagePath": "staticwebassets\\admin\\product-widget\\product-widget-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product-widget\\product-widget-service.js",
+      "PackagePath": "staticwebassets\\admin\\product-widget\\product-widget-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-form.html",
+      "PackagePath": "staticwebassets\\admin\\product\\product-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-form.js",
+      "PackagePath": "staticwebassets\\admin\\product\\product-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-list.html",
+      "PackagePath": "staticwebassets\\admin\\product\\product-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-list.js",
+      "PackagePath": "staticwebassets\\admin\\product\\product-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-option-display-directive.html",
+      "PackagePath": "staticwebassets\\admin\\product\\product-option-display-directive.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-option-display-directive.js",
+      "PackagePath": "staticwebassets\\admin\\product\\product-option-display-directive.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-selection-directive.html",
+      "PackagePath": "staticwebassets\\admin\\product\\product-selection-directive.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-selection-directive.js",
+      "PackagePath": "staticwebassets\\admin\\product\\product-selection-directive.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-service.js",
+      "PackagePath": "staticwebassets\\admin\\product\\product-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-translation-form.html",
+      "PackagePath": "staticwebassets\\admin\\product\\product-translation-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\product\\product-translation-form.js",
+      "PackagePath": "staticwebassets\\admin\\product\\product-translation-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\simple-product-widget\\simple-product-widget-form.html",
+      "PackagePath": "staticwebassets\\admin\\simple-product-widget\\simple-product-widget-form.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\simple-product-widget\\simple-product-widget-form.js",
+      "PackagePath": "staticwebassets\\admin\\simple-product-widget\\simple-product-widget-form.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\admin\\simple-product-widget\\simple-product-widget-service.js",
+      "PackagePath": "staticwebassets\\admin\\simple-product-widget\\simple-product-widget-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\product-detail.css",
+      "PackagePath": "staticwebassets\\product-detail.css"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\product-detail.js",
+      "PackagePath": "staticwebassets\\product-detail.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\product-filter.js",
+      "PackagePath": "staticwebassets\\product-filter.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Catalog\\wwwroot\\product-overview.js",
+      "PackagePath": "staticwebassets\\product-overview.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SimplCommerce.Module.Catalog.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SimplCommerce.Module.Catalog.props",
+      "PackagePath": "build\\SimplCommerce.Module.Catalog.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SimplCommerce.Module.Catalog.props",
+      "PackagePath": "buildMultiTargeting\\SimplCommerce.Module.Catalog.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SimplCommerce.Module.Catalog.props",
+      "PackagePath": "buildTransitive\\SimplCommerce.Module.Catalog.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

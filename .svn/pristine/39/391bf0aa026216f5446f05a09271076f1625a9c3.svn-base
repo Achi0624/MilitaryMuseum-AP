@@ -1,0 +1,68 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>館別資料維護</h2>
+        </div>
+        <div class="col-md-4 text-right">
+            <a  ui-sref="physical-channel-create" title="Edit" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span>新增</a>
+        </div>
+    </div>
+</div>
+<div class="card card-header bg-white">
+    <fieldset>
+        <div class="form-group row">
+            <label for="pcType" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;">通路類型</label>
+            <div class="col-md-2 col-9">
+                <select class="form-control" id="pcType" >
+                    <option value="">全部</option>
+                    <option ng-repeat="item in vm.pcTypes" value="{{item.value}}">{{item.name}}</option>
+                </select>
+            </div>
+            <label for="pcName" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;">通路名稱</label>
+            <div class="col-md-2 col-9">
+                <input type="text" id="pcName" class="form-control" />
+            </div>
+            <label for="area" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;">地區</label>
+            <div class="col-md-2 col-9">
+                <select class="form-control" id="area">
+                    <option value="">全部</option>
+                    <option ng-repeat="item in vm.areas" value="{{item.value}}">{{item.name}}</option>
+                </select>
+            </div>
+            <div class="col d-flex justify-content-end">
+                <button id="queryBtn" class="btn btn-info mr-2"  ng-click="vm.query()">查詢</button>
+            </div>
+        </div>
+    </fieldset>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center">#</th>
+            <th class="text-center">通路名稱</th>
+            <th class="text-center">通路類型</th>
+            <th class="text-center">地區</th>
+            <th class="text-center">建立人</th>
+            <th class="text-center">建立時間</th>
+            <th class="text-center">狀態</th>
+            <th class="text-center">功能</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-if=" vm.dataList.length == 0"><td class="text-center" colspan="8">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="(key, item) in vm.dataList">
+            <td class="text-center">{{key+1}}</td>
+            <td class="text-center">{{item.pC_Name}}</td>
+            <td class="text-center">{{item.pC_Type}}</td>
+            <td class="text-center">{{item.area}}</td>
+            <td class="text-center">{{item.createdBy.fullName}}</td>
+            <td class="text-center">{{item.createdOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+            <td class="text-center">{{item.status == true?'啟用':'停用'}}</td>
+            <td class="text-center">
+                <a ui-sref="physical-channel-edit({id:item.id})" title="Edit" class="btn btn-primary btn-xs">編輯</a>
+                <button ng-click="vm.deleteCasePredefinedMessage(item)" class="btn btn-danger btn-xs delete">刪除</button>
+            </td>
+        </tr>
+    </tbody>
+</table>

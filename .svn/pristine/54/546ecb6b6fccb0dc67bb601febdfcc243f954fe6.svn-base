@@ -1,0 +1,15 @@
+[
+  {
+    "outputFileName": "wwwroot/admin/casecategory.min.js",
+    "inputFiles": [
+      "wwwroot/admin/casecategory.module.js",
+      "wwwroot/admin/case-category/case-category-service.js",
+      "wwwroot/admin/case-category/case-category-list.js"
+    ],
+    "minify": {
+      "enabled": true,
+      "renameLocals": true
+    },
+    "sourceMap": false
+  }
+]

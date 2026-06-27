@@ -1,0 +1,84 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h3><b>常見問題內容設定</b></h3>
+        </div>
+        <div class="col-md-4 text-right" style="margin-top: 0px">
+            <a ui-sref="faq-items-create" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span>新增常見問題</a>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped" st-pipe="vm.getFaqItems" st-table="vm.Items" id="query-list">
+    <thead>
+        <tr>
+            <th style="display:none">ID</th>
+            <th class="text-center">排序</th>
+            <th class="text-center">類別</th>
+            <th class="text-center">問題</th>
+            <th class="text-center">是否發布</th>
+            <th class="text-center">建立日期</th>
+            <th class="text-center">
+                功能
+                <button class="btn btn-success fa fa-sort" ng-click="vm.sortable()" title="排序">&nbsp;排序</button>
+                <div class="sort-button-group" style="display:none">
+                    <button type="button" class="btn btn-success" ng-click="vm.saveSortable()">儲存</button>
+                    <button type="button" class="btn btn-danger" ng-click="vm.cancelSortable()">取消</button>
+                </div>
+            </th>
+        </tr>
+        <!--<tr>
+            <th style="display:none"></th>
+            <th></th>
+            <th></th>
+            <th>
+                <div class="form-group">
+                    <input class="form-control" st-search="Name" />
+                </div>
+            </th>
+            <th></th>
+            <th></th>
+            <th class="text-center">
+                <div class="sort-button-group" style="display:none">
+                    <button type="button" class="btn btn-outline-success" ng-click="vm.saveSortable()">儲存</button>
+                    <button ui-sref="faq-items" type="button" class="btn  btn-outline-secondary" ng-click="vm.cancelSortable()">取消</button>
+                </div>
+            </th>
+        </tr>-->
+        <!--<tr>
+            <th ng-show="!vm.isLoading" colspan="5">{{vm.tableStateRef.pagination.totalItemCount | number:0}} 筆資料</th>
+        </tr>-->
+    </thead>
+    <tbody ng-show="!vm.isLoading">
+        <tr ng-repeat="faqItem in vm.faqItems">
+            <td style="display:none">{{faqItem.id}}</td>
+            <td id="sort" class="text-center">{{faqItem.sort}}</td>
+            <td class="text-center">{{faqItem.categoryName}}</td>
+            <td>{{faqItem.name}}</td>
+            <td class="text-center" ng-style="{'color': (faqItem.isPublished ? 'black' : 'red')}">{{faqItem.isPublished ? '是' : '否'}}</td>
+            <td class="text-center">{{faqItem.createdOn | date:'yyyy-MM-dd HH:mm'}}</td>
+            <td class="text-center">
+                <div class="function-button-group text-center">
+                    <a ui-sref="faq-items-edit({id: faqItem.id})" title="編輯" class="btn btn-primary btn-xs edit"> <span class="glyphicon glyphicon-pencil"></span></a>
+                    <button ng-click="vm.deleteFaqItem(faqItem)" class="btn btn-danger btn-xs delete"> <span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+                <div class="sort-button-group" style="display:none">
+                    <i class="fa fa-bars"></i>
+                </div>
+            </td>
+            <td class="text-center"  style="display:none">
+                {{faqItem.sort}}
+            </td>
+        </tr>
+    </tbody>
+    <tbody ng-show="vm.isLoading">
+        <tr>
+            <td colspan="7" class="text-center">Loading ... </td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td class="text-center" st-pagination="" st-items-by-page="50" st-displayed-pages="10" colspan="5"></td>
+        </tr>
+    </tfoot>
+</table>

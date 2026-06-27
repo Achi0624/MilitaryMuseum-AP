@@ -1,0 +1,139 @@
+﻿<div>
+    <div class="row" style=" align-items: center; display: flex;">
+        <div class="col-md-8">
+            <h2>商品預購庫存</h2>
+        </div>
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <div class="panel-body bg-gray">
+        <div class="card card-header ">
+            <div class="form-group row vertical-center">
+                <label for="Barcode" class="col-form-label col-md-1 col-3 text-center">貨號</label>
+                <div class="col-md-2 col-3">
+                    <input type="text" id="Barcode" class="form-control" />
+                </div>
+                <label for="searchTime" class="col-form-label col-md-1 col-3 text-center" >預計出貨日期</label>
+                <div class="col-md-1 col-6">
+                    <input type="date" id="StartTime" class="form-control"> 
+                </div>
+                <p class="text-center vertical-center" style="margin: 0" >至</p>
+                <div class="col-md-1 col-6">
+                     <input type="date" id="EndTime" class="form-control">
+                </div>
+                <div class="col-md-1 col-12 text-center">
+                    <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.get()">查詢</button>
+                </div>
+                <div class="col-md-1 col-12 text-center">
+                    <button id="queryBtn" class="btn btn-info mr-2" ui-sref="product-preOrder">匯入</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped table-hover">
+    <thead>
+        <tr>
+            <th class="text-center col-md-1">貨號</th>
+            <th class="text-center col-md-1">商品名稱</th>
+            <th class="text-center col-md-1">預計出貨日期</th>
+            <th class="text-center col-md-1">數量</th>
+            <th class="text-center col-md-1">操作</th>
+        </tr>
+    </thead>
+
+    <tbody ng-show="vm.isLoading">
+        <tr>
+            <td colspan="20" class="text-center">載入中 ... </td>
+        </tr>
+    </tbody>
+
+    <tbody ng-show="!vm.isLoading">
+        <tr ng-if="vm.preOrderList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+        <tr ng-repeat="product in vm.preOrderList">
+            <td class="text-center col-md-1">{{product.barCode}}</td>
+            <td class="text-center col-md-1">{{product.productName}}</td>
+            <td class="text-center col-md-1">{{(product.preOrderShippingDate | toRocTimeFormat: 'Date') || '(無)'}}</td>
+            <td class="text-center col-md-1">{{product.preOrderQuantity}}</td>
+            <td class="text-center col-md-1"><button ng-click="vm.queryPreOrder(product.id)" title="Edit" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-pencil"></span></button></td>
+
+        </tr>
+    </tbody>
+    <tfoot ng-show="vm.preOrderList.length > 0">
+        <tr>
+            <!--顯示分頁控制按鈕-->
+            <td class="text-center" colspan="20">
+                <nav>
+                    查詢結果共 {{vm.totalRecords}} 筆，共 {{vm.totalPages}} 頁 &nbsp;&nbsp;&nbsp;
+                    <ul uib-pagination
+                        boundary-links="true"
+                        boundary-link-numbers="true"
+                        total-items="vm.totalRecords"
+                        max-size="10"
+                        ng-model="vm.page"
+                        items-per-page="vm.itemsPerPage"
+                        class="pagination-m"
+                        previous-text="&lsaquo;"
+                        next-text="&rsaquo;"
+                        first-text="&laquo;"
+                        last-text="&raquo;"
+                        ng-change="vm.pageChanged()">
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+    </tfoot>
+</table>
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">編輯</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <div class="row">
+                            <label for="productBarcode" class="col-lg-3 col-xs-4">貨號</label>
+                            <p id="productBarcode" class="col-lg-6 col-xs-4">{{vm.preOrderDate.barcode}}</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="row">
+                            <label for="productName" class="col-lg-3 col-xs-4">商品名稱</label>
+                            <p id="productName" class="col-lg-6 col-xs-4">{{vm.preOrderDate.productName}}</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="row">
+                            <label for="preOrderShippingDate" class="col-lg-3 col-xs-4">預計出貨日期</label>
+                            <p id="preOrderShippingDate" class="col-lg-6 col-xs-4">{{(vm.preOrderDate.preOrderShippingDate | toRocTimeFormat: 'Date') || '無'}}</p>                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="row">
+                            <label for="quantity" class="col-lg-3 col-xs-4 ">數量</label>
+                            <div class="col-lg-6 col-xs-4">
+                                <input type="number" class=" form-control" id="quantity" value="{{vm.preOrderDate.quantity}}" oninput="if (value > 1000000) value = 1000000; if (value < 0) value = 0;">
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary " data-dismiss="modal">關閉</button>
+                <button ng-click="vm.edit(vm.preOrderDate.id)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .vertical-center {
+        display: flex;
+        align-items: center;
+    }
+</style>

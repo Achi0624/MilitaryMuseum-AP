@@ -1,0 +1,106 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>{{vm.title}}</h2>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-6">
+        <div class="form-group row">
+            <label for="storeNo" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>門市編號</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="storeNo" class="form-control" ng-model="vm.data.storeNo" ng-disabled="vm.id != null" />
+            </div>
+
+            <label for="pcType" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>門市名稱</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="pcName" class="form-control" ng-model="vm.data.pC_Name" />
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="city" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>縣市</label>
+            <div class="col-md-4 col-9">
+                <!--<select class="form-control" id="city" ng-model="vm.data.cityId">
+                    <option ng-repeat="item in vm.cityList" value="{{item.id}}">{{item.name}}</option>
+                </select>-->
+                <select class="form-control" id="city" ng-model="vm.data.cityId"
+                        ng-options="item.id as item.name for item in vm.cityList">
+                    <option value="" ng-if="!vm.id">請選擇縣市</option>
+                </select>
+            </div>
+            <label for="address" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">地址</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="address" class="form-control" ng-model="vm.data.address" />
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="link" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">地址URL</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="link" class="form-control" ng-model="vm.data.link" />
+            </div>
+            <label for="phone" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">電話</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="phone" class="form-control" ng-model="vm.data.phone" />
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="pcType" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>通路類型</label>
+            <div class="col-md-4 col-9">
+                <select class="form-control" id="pcType" ng-model="vm.data.pC_Type">
+                    <option ng-repeat="item in vm.pcTypes" value="{{item.value}}">{{item.name}}</option>
+                </select>
+            </div>
+            <label for="phone" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>狀態</label>
+            <div class="col-md-4 col-9" style="margin-top: 5px;">
+                <label><input type="radio" ng-model="vm.data.status" ng-value="true">啟用</label>
+                <label style="margin-left: 10px;"><input type="radio" ng-model="vm.data.status" ng-value="false">停用</label>
+            </div>
+        </div>
+        <fieldset>
+            <legend>門市備註</legend>
+            <div class="form-group row">
+                <div class="col-md-12">
+                    <summernote editor="vm.specEditor" ng-model="vm.data.displayMemo"></summernote>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>服務項目</legend>
+            <div class="form-group row" id="serviceItems">
+                <div class="col-md-2" ng-repeat="(key, item) in vm.serviceItems">
+                    <input type="checkbox" id="{{item.value}}" ng-model="item.id" ng-checked="vm.data[item.value]" ng-change="vm.showMeasureData(item)" />
+                    <label for="{{item.value}}">{{item.name}}</label>
+                </div>
+            </div>
+        </fieldset>
+    </div>
+    <div class="col-md-6">
+        <fieldset id="openingSetting">
+            <legend>營業時間</legend>
+            <div class="form-group row" ng-repeat="(key, item) in vm.opens">
+                <label for="openWeek" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;">星期</label>
+                <div class="col-md-1">
+                    <input type="text" id="openWeek" class="form-control" ng-model="item.openWeek" readonly="readonly" />
+                </div>
+                <label for="openingTime" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">開始時間</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="openingTime" class="form-control" ng-model="item.openingTime" />
+                </div>
+                <label for="closingTime" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">結束時間</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="closingTime" class="form-control" ng-model="item.closingTime" />
+                </div>
+                <!--<div class="col-md-2">
+                    <input type="checkbox" id="{{'weekStatus_'+key}}" ng-model="item.status" ng-checked="item.status" />
+                    <label for="{{'weekStatus_'+key}}">是否啟用</label>
+                </div>-->
+            </div>
+        </fieldset>
+    </div>
+    <div class="text-center col-md-12">
+        <button ng-click="vm.goBack()" class="btn btn-info"><span class="glyphicon glyphicon-backward"></span>返回</button>
+        <button ng-click="vm.save()" class="btn btn-primary"><span class="glyphicon glyphicon-save"></span>儲存</button>
+    </div>
+</div>
+

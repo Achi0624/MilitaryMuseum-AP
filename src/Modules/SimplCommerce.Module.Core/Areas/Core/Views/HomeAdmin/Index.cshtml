@@ -1,0 +1,228 @@
+﻿@using System.Globalization
+@using System.IO
+@using Microsoft.Extensions.Configuration
+@using Newtonsoft.Json
+@using SimplCommerce.Infrastructure
+@using SimplCommerce.Infrastructure.Data
+@using SimplCommerce.Infrastructure.Localization
+@using SimplCommerce.Module.Core.Extensions
+
+@inject IWorkContext WorkContext
+@inject IConfiguration Config
+@inject IRepositoryWithTypedId<Culture, string> CultureRepository
+
+@{
+    Layout = null;
+
+    var assetBundling = Config.GetValue<bool>("Global.AssetBundling");
+    var defaultCulture = Config.GetValue<string>("Global.DefaultCultureAdminUI") ?? Config.GetValue<string>("Global.DefaultCultureUI");
+    var cultures = CultureRepository.Query().Where(x => x.Id != defaultCulture).Select(x => $"\"{x.Id}\"").ToArray();
+
+    var currentUser = await WorkContext.GetCurrentUser();
+    var functions = WorkContext.GetFunctions();
+
+    if (currentUser.UserType == 0)
+    {
+        Console.WriteLine("User is null");
+        Context.Response.Redirect(Url.Action("Index", "Home"));
+        //Context.Response.Redirect(Url.Action("login", "Account"));
+    }
+}
+
+<!DOCTYPE html>
+<html ng-app="simplAdmin">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>陸軍服裝供售站管理平台</title>
+
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/font-awesome/css/font-awesome.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/angular-material/angular-material.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/angular-bootstrap/ui-bootstrap-csp.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/toastr/build/toastr.min.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/summernote/summernote.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/angular-ui-tree/angular-ui-tree.min.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/angular-bootstrap-colorpicker/css/colorpicker.min.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/lib/flags/flags.min.css" />
+    <link simpl-append-version="true" rel="stylesheet" href="~/_content/SimplCommerce.Module.Core/admin/admin-core.css" />
+
+    <script>
+        window.Global_AssetVersion = "@Config["Global.AssetVersion"]";
+        window.Global_EnableCultures = [@Html.Raw(string.Join(",", cultures))];
+    </script>
+    <script simpl-append-version="true" src="~/lib/jquery/jquery.js"></script>
+    <script simpl-append-version="true" src="~/lib/jquery-ui/jquery-ui.js"></script>
+    <script simpl-append-version="true" src="~/lib/bootstrap/dist/js/bootstrap.js"></script>
+    <script simpl-append-version="true" src="~/lib/summernote/summernote.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular/angular.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-ui-router/angular-ui-router.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-animate/angular-animate.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-aria/angular-aria.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-messages/angular-messages.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-material/angular-material.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-smart-table/dist/smart-table.js"></script>
+    <script simpl-append-version="true" src="~/lib/ng-file-upload/dist/ng-file-upload.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-bootstrap/ui-bootstrap.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-bootstrap/ui-bootstrap-tpls.js"></script>
+    <script simpl-append-version="true" src="~/lib/bootstrap-ui-datetime-picker/datetime-picker.js"></script>
+    <script simpl-append-version="true" src="~/lib/bootstrap-ui-datetime-picker/datetime-picker.tpls.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-summernote/angular-summernote.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-ui-tree/angular-ui-tree.js"></script>
+    <script simpl-append-version="true" src="~/lib/angular-bootstrap-colorpicker/js/bootstrap-colorpicker-module.js"></script>
+    <script simpl-append-version="true" src="~/lib/toastr/build/toastr.min.js"></script>
+    <script simpl-append-version="true" src="~/lib/bootbox/bootbox.js"></script>
+    <script simpl-append-version="true" src="~/lib/i18n/angular-locale_@(CultureInfo.CurrentCulture.Name.ToLower()).js"></script>
+    <script simpl-append-version="true" src="~/lib/fullcalendar6/dist/index.global.js"></script>
+    <script simpl-append-version="true" src="~/lib/fullcalendar6/packages/core/index.global.js"></script>
+    <script simpl-append-version="true" src="~/lib/fullcalendar6/packages/daygrid/index.global.js"></script>
+    <script simpl-append-version="true" src="~/lib/fullcalendar6/packages/moment/index.global.js"></script>
+    <script simpl-append-version="true" src="~/lib/fullcalendar6/packages/moment-timezone/index.global.js"></script>
+    <script simpl-append-version="true" src="~/lib/fullcalendar6/packages/timegrid/index.global.js"></script>
+
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/common/slugify.js"></script>
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/common/simplUtil.js"></script>
+    <script>
+        angular.module('simplAdmin', [
+            'ui.router',
+            'ngMaterial',
+            'ngMessages',
+            'smart-table',
+            'ngFileUpload',
+            'ui.bootstrap',
+            'ui.bootstrap.datetimepicker',
+            'ui.tree',
+            'summernote',
+            'colorpicker.module',
+            'simplAdmin.common',
+
+            @foreach(var angularModule in GlobalConfiguration.AngularModules)
+            {
+                <text>'@angularModule',</text>
+            }
+            'simplAdmin.dashboard'
+        ]);
+        
+    </script>
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/admin-app-config.js"></script>
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/common/common.js"></script>
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/common/summernote-service.js"></script>
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/common/st-date-range.js"></script>
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/common/translation-service.js"></script>
+
+    <script simpl-append-version="true" src="~/_content/SimplCommerce.Module.Core/admin/dashboard/dashboard.module.js"></script>
+
+    <script>
+        function reloadHomePage() {
+            // 将页面重定向到首页，并强制重新加载页面
+            window.location.href = '#';
+            window.location.reload(true); // true 表示强制从服务器重新加载
+        }
+    </script>
+
+
+
+    @foreach (var module in GlobalConfiguration.Modules)
+    {
+
+        var resourceStream = module.Assembly.GetManifestResourceStream($"{module.Id}.bundleconfig.json");
+        if (resourceStream == null)
+        {
+            continue;
+        }
+
+        using (var reader = new StreamReader(resourceStream))
+        {
+            string content = reader.ReadToEnd();
+            dynamic bundleConfigs = JsonConvert.DeserializeObject(content);
+            foreach (var configItems in bundleConfigs)
+            {
+                string outputFileName = configItems.outputFileName;
+                if (outputFileName.Contains("admin") && outputFileName.EndsWith(".js"))
+                {
+                    if (assetBundling)
+                    {
+                        <script simpl-append-version="true" src="~/_content/@module.Id/@outputFileName.Replace("wwwroot/", "")"></script>
+                    }
+                    else
+                    {
+                        foreach (string inputFile in configItems.inputFiles)
+                        {
+                            <script simpl-append-version="true" src="~/_content/@module.Id/@inputFile.Replace("wwwroot/", "")"></script>
+                        }
+                    }
+                }
+            }
+        }
+    }
+</head>
+<body>
+    <nav class="navbar navbar-inverse">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" onclick="reloadHomePage()"><b>陸軍服裝供售站</b>管理平台</a>
+
+            <form asp-area="Core" asp-controller="Account" asp-action="LogOff" method="post" id="logoutForm" class="navbar-right">
+                <ul class="nav navbar-nav">
+                    <li>
+                        <span>
+                            <a class="navbar-btn navbar-link">@Localizer["你好,{0}!", (await WorkContext.GetCurrentUser()).FullName]</a>
+                            <button type="submit" class="btn btn-link navbar-btn navbar-link">登出</button>
+                        </span>
+                    </li>
+                </ul>
+            </form>
+            @* <div> @Localizer[(await WorkContext.GetCurrentUser()).Id.ToString()]</div>  *@
+            
+            @* <script>
+                // 將伺服器端變數的值輸出到 JavaScript 控制台
+                console.log(@Html.Raw(Json.Serialize(functions)));
+            </script> *@
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    @if(functions.Count > 0){
+                        @foreach (var moduleName in functions.Where(f => f.IsVisble).Select(f => f.ModuleName).Distinct())
+                        {
+                            var moduleFunctions = functions.Where(f => f.ModuleName == moduleName);
+
+                            <li class="dropdown">
+                                <a class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    @moduleName<span class="caret"></span>
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown_@moduleName">
+                                    @foreach (var function in moduleFunctions)
+                                    {
+                                        @if (@function.IsVisble)
+                                        {
+                                            <li><a class="dropdown-item" ui-sref="@function.FunctionUrl">@function.FunctionName</a></li>
+                                        }
+                                    }
+                                </ul>
+                            </li>
+                        }
+                        @if ((await WorkContext.GetCurrentUser()).UserType == 1)
+                        {
+                            <li class="dropdown">
+                                <a href="javascript:void(0)" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">測試 <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a ui-sref="test">@Localizer["測試"]</a></li>
+                                </ul>
+                            </li>
+                        }
+                        <li><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid body-content">
+        <div ui-view style="margin-bottom:45px;"></div>
+    </div>
+
+    <div class="body-content">
+        <footer style="background-color:#222a35;color:#ced0d3;position:fixed;bottom:0;padding:5px;width:100%;z-index:99999;">
+            <div class="text-center d-flex align-items-center justify-content-center mb-0">陸軍服裝供售站管理平台 版權所有</div>
+        </footer>
+    </div>
+</body>
+</html>

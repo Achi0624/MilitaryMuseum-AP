@@ -1,0 +1,73 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>會員商品允售設定</h2>
+        </div>
+        <!--<div class="col-md-4 text-right">
+            <button ng-click="vm.goBack()" class="btn btn-info"><span class="glyphicon glyphicon-backward"></span>返回</button>
+            <button ng-click="vm.edit()" class="btn btn-primary"><span class="glyphicon glyphicon-file"></span>儲存</button>
+        </div>-->
+    </div>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center">會員身分</th>
+            <th class="text-center">商品允售類別</th>
+            <th class="text-center" ng-if="vm.isShowEditButton">編輯</th>
+        </tr>
+    </thead>
+    <tbody id="functionCheckBox">
+        <tr ng-if=" vm.uspatList.length == 0"><td class="text-center" colspan="4">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="item in vm.uspatList">
+            <td class="text-center">{{vm.userConverter.userMemberTypeToMsg(item.memberType)}}</td>
+            <td ng-bind="item.allowedSaleTypeName.join('\n')" class="pre-line text-center" ></td>
+            <td class="text-center" ng-if="vm.isShowEditButton">
+                <button ng-click="vm.editGroup(item)" title="Edit" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-pencil"></span></button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">編輯</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row">
+                        <label for="membertype" class="col-sm-4 col-form-label">會員身分</label>
+                        <div class="col-sm-8">
+                            <p class="form-control-plaintext">{{vm.userConverter.userMemberTypeToMsg(vm.editingGroup.memberType)}}</p>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="allowedSaleType" class="col-sm-4 col-form-label">商品允售類別</label>
+                        <div class="col-sm-8">
+                            <div class="form-group" ng-repeat="(key, type) in vm.allowedSaleType">
+                                <div class="form-check">
+                                    <input type="checkbox" class="form-check-input" ng-checked="vm.editingGroup.allowedSaleTypes.includes(type.allowedSaleType)" ng-click="vm.toggleAllowedSaleType(type.allowedSaleType)">
+                                    <label class="form-check-label">{{type.name}}</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button ng-click="vm.cancelEdit()" type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.saveChanges()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .pre-line {
+        white-space: pre-line;
+    }
+</style>

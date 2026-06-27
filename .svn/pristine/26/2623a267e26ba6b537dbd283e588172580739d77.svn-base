@@ -1,0 +1,60 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-12">
+            <h3><b>文字內容: #{{vm.getNotice.id}}</b></h3>
+        </div>           
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <div class="panel-heading">
+        <div class="form-group row vertical-center">
+            <label for="name" class="col-form-label col-md-1 text-right" style="margin-top: 7px;">名稱</label>
+            <div class="col-md-11">
+                <input id="name" class="form-control" style="margin-top: 7px;" ng-model="vm.getNotice.name" maxlength="20"/>
+            </div>
+        </div>
+
+        <!--<div class="form-group row">
+            <label for="content" class="col-form-label col-md-1" style="margin-top: 7px;">文字內容</label>
+            <div class="col-md-11">
+                <textarea id="content" class="form-control" style="margin-top: 7px;" ng-model="vm.getNotice.content"></textarea>
+            </div>
+        </div>-->
+
+        <fieldset>
+            <div class="form-group row">
+                <label for="content" class="col-form-label col-md-1 text-right" style="margin-top: 7px;">文字內容</label>
+                <div class="col-md-11">
+                    <summernote id="summernote" editor="vm.specEditor" ng-model="vm.getNotice.content" ></summernote>
+                </div>
+            </div>
+        </fieldset>
+
+        <div class="form-group row">
+            <div class="col-md-offset-1 col-md-11">
+                <div class="checkbox">
+                    <label>
+                        <input id="isPublished" type="checkbox" ng-model="vm.getNotice.isPublished">是否發布
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <div class="col-sm-12 vertical-center">
+                <button ng-click="vm.edit()" type="button" class="btn btn-primary">儲存</button>
+                <button ui-sref="Notice" class="btn btn-default">取消</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /**置中*/
+    .vertical-center {
+        display: flex;
+        align-items: center; /**垂直置中*/
+        justify-content: center; /**水平置中*/
+    }
+</style>

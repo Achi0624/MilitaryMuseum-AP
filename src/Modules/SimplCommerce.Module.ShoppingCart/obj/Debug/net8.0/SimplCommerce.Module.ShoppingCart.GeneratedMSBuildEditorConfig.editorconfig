@@ -1,0 +1,41 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = SimplCommerce.Module.ShoppingCart
+build_property.RootNamespace = SimplCommerce.Module.ShoppingCart
+build_property.ProjectDir = D:\Coding\MilitaryMus-AP\src\Modules\SimplCommerce.Module.ShoppingCart\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Coding\MilitaryMus-AP\src\Modules\SimplCommerce.Module.ShoppingCart
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Coding/MilitaryMus-AP/src/Modules/SimplCommerce.Module.ShoppingCart/Areas/ShoppingCart/Views/Cart/AddToCartResult.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU2hvcHBpbmdDYXJ0XFZpZXdzXENhcnRcQWRkVG9DYXJ0UmVzdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Coding/MilitaryMus-AP/src/Modules/SimplCommerce.Module.ShoppingCart/Areas/ShoppingCart/Views/Cart/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU2hvcHBpbmdDYXJ0XFZpZXdzXENhcnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Coding/MilitaryMus-AP/src/Modules/SimplCommerce.Module.ShoppingCart/Areas/ShoppingCart/Views/Shared/Components/CartBadge/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU2hvcHBpbmdDYXJ0XFZpZXdzXFNoYXJlZFxDb21wb25lbnRzXENhcnRCYWRnZVxEZWZhdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Coding/MilitaryMus-AP/src/Modules/SimplCommerce.Module.ShoppingCart/Areas/ShoppingCart/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU2hvcHBpbmdDYXJ0XFZpZXdzXF9WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Coding/MilitaryMus-AP/src/Modules/SimplCommerce.Module.ShoppingCart/Areas/ShoppingCart/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU2hvcHBpbmdDYXJ0XFZpZXdzXF9WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

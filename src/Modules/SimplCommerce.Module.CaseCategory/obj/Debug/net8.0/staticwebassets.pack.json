@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CaseCategory\\wwwroot\\admin\\case-category\\case-category-list.html",
+      "PackagePath": "staticwebassets\\admin\\case-category\\case-category-list.html"
+    },
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CaseCategory\\wwwroot\\admin\\case-category\\case-category-list.js",
+      "PackagePath": "staticwebassets\\admin\\case-category\\case-category-list.js"
+    },
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CaseCategory\\wwwroot\\admin\\case-category\\case-category-service.js",
+      "PackagePath": "staticwebassets\\admin\\case-category\\case-category-service.js"
+    },
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CaseCategory\\wwwroot\\admin\\casecategory.module.js",
+      "PackagePath": "staticwebassets\\admin\\casecategory.module.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SimplCommerce.Module.CaseCategory.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SimplCommerce.Module.CaseCategory.props",
+      "PackagePath": "build\\SimplCommerce.Module.CaseCategory.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SimplCommerce.Module.CaseCategory.props",
+      "PackagePath": "buildMultiTargeting\\SimplCommerce.Module.CaseCategory.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SimplCommerce.Module.CaseCategory.props",
+      "PackagePath": "buildTransitive\\SimplCommerce.Module.CaseCategory.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

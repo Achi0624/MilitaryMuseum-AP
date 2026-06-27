@@ -1,0 +1,699 @@
+﻿<div>
+    <div class="page-header">
+        <div class="row">
+            <div class="col-md-8">
+                <h3 ng-if="!vm.isEditMode"><b>新增商品</b></h3>
+                <h3 ng-if="vm.isEditMode"><b>商品查詢 {{vm.product.name}}</b></h3>
+            </div>
+            <div class="col-md-4 text-right">
+                <button ng-if="vm.isShowUpdateMenuButton" class="btn btn-primary" ng-click="vm.openUpdateMenu()">
+                    <i class="glyphicon glyphicon-pencil"></i> 變更商品主館別
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel-body">
+        <form name="productForm" class="form-horizontal">
+            <div class="col-sm-offset-2 bg-danger" ng-show="vm.validationErrors">
+                <ul>
+                    <li ng-repeat="error in vm.validationErrors">{{error}}</li>
+                </ul>
+            </div>
+            <uib-tabset>
+                <uib-tab index="0" heading="通用資訊">
+                    <div class="col-md-6">
+                        <div class="panel panel-default">
+                            <div class="panel-body">
+                                <div class="card card-header bg-white">
+                                    <div class="row" style="font-size: 17px;">
+                                        <div class="col-sm-6 col-md-12 padding-bottom-15">
+                                            <div class="col-xs-12 vertical-centering">
+                                                <p class="col-lg-5 col-xs-5">商品名稱</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.name || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">列表顯示名稱</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.parentProductMetaTitle || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">商品條碼</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.barCode || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">父層商品</p>
+                                                <a ng-if="vm.product.barCode != vm.product.parentProductBarCode && vm.product.parentProductBarCode != ''" ui-sref="product-edit({id: vm.product.parentProductId})" target="_blank">
+                                                    <p class="col-lg-7 col-xs-7">{{vm.product.parentProductBarCode || '(無)'}}</p>
+                                                </a>
+                                                <p ng-if="vm.product.barCode == vm.product.parentProductBarCode || vm.product.parentProductBarCode == ''" class="col-lg-7 col-xs-7">{{vm.product.parentProductBarCode || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">ERP_CODE</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.erpCode || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">大分類</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.primaryCategoryDescription + '(' + (vm.product.isMilitary ? '軍品' : '非軍品') + ')' || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">中分類</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.secondaryCategoryDescription || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">軍方商品檔-編號</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.sn || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">主館別</p>
+                                                <p class="col-lg-5 col-xs-7">{{(vm.product.mainMenuId + ' ' + vm.product.mainMenuName) || '(無)'}}</p>
+
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">APP顯示館別</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.product.appMenu || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">量製類別</p>
+                                                <p class="col-lg-7 col-xs-7">{{vm.orderConverter.orderMeasrueTypeToMsg(vm.product.measureType) || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">原價</p>
+                                                <p class="col-lg-7 col-xs-7">{{(vm.product.originalPrice | toThousandSeparatorFormat) || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">價格</p>
+                                                <p class="col-lg-7 col-xs-7">{{(vm.product.salePrice | toThousandSeparatorFormat) || '(無)'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-5">特價</p>
+                                                <p class="col-lg-7 col-xs-7">{{(vm.product.specialPrice | toThousandSeparatorFormat) || '(無)'}}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="panel panel-default">
+                            <div class="panel-body">
+                                <div class="card card-header bg-white">
+                                    <div class="row" style="font-size: 17px;">
+                                        <div class="col-sm-6 col-md-12 padding-bottom-15">
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">是否上架</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.isPublished ? '是' : '否'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">允售類別</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.allowedSaleType}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">EC現有庫存量</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.productSaleableQuantity}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">庫存不足時是否自動下架</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.isAutoRemove ? '是' : '否'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">庫存不足時是否開放預購</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.isPreOrder ? '是' : '否'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">預購商品預計出貨日期</p>
+                                                <p class="col-lg-7 col-xs-4" ng-if="vm.product.preOrderShippingDate">
+                                                    <!--<a ui-sref="product-preOrder({barCode: vm.product.barCode })" target="_blank">
+                                                        {{(vm.product.preOrderShippingDate | toRocTimeFormat: 'Date') || '(無)'}}
+                                                    </a>-->
+                                                    {{(vm.product.preOrderShippingDate | toRocTimeFormat: 'Date') || '(無)'}}
+                                                </p>
+                                                <p class="col-lg-7 col-xs-4" ng-if="!vm.product.preOrderShippingDate">
+                                                    (無)
+                                                </p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">是否限男性使用點數購買</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.isMaleRestriction ? '是' : '否'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">是否限女性使用點數購買</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.isFemaleRestriction ? '是' : '否'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">是否為階級限購</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.isRankRestriction ? '是' : '否'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">是否有商品選項</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.hasOptions ? '是' : '否'}}</p>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-5 col-xs-8">商品是否允許退/換貨</p>
+                                                <p class="col-lg-7 col-xs-4">{{vm.product.isAllowReturn ? '是' : '否'}}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12">
+                        <div class="panel panel-default">
+                            <div class="panel-body">
+                                <div class="card card-header bg-white">
+                                    <div class="row" style="font-size: 17px;">
+                                        <div class="padding-bottom-15">
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-1 col-xs-1">商品說明</p>
+                                                <div class="col-lg-11 col-xs-11 specification-border" ng-bind-html="vm.trustedHtml(vm.product.description)"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <br />
+                                    <div class="row" style="font-size: 17px;">
+                                        <div class="padding-bottom-15">
+                                            <div class="col-xs-12">
+                                                <p class="col-lg-1 col-xs-1">規格</p>
+                                                <div class="col-lg-11 col-xs-11 specification-border" ng-bind-html="vm.trustedHtml(vm.product.specification)"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </uib-tab>
+
+                <uib-tab index="6" heading="圖片">
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">商品主圖</label>
+                        <div class="col-sm-10" style="display: flex;">
+                            <div ng-repeat="image in vm.product.productFileViewModels" ng-if="image.fileDisplayPlace === 1">
+                                <span class="product-image-edit">
+                                    <img ng-src="{{image.fileName}}" style="width: 100px; height: 100px" />
+                                </span><br>
+                                <button class="btn btn-primary" style="width: 100px; margin-left: 2px;" ng-click="vm.openEdit(image)" ><span class="glyphicon glyphicon-pencil"></span>編輯</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">商品副圖 <br> <button class="btn btn-primary" ng-click="vm.openAdd(2)"><span class="glyphicon glyphicon-plus"></span>新增</button></label>
+                        <div class="col-sm-10" style="display: flex;">
+                            <div ng-repeat="image in vm.product.productFileViewModels" ng-if="image.fileDisplayPlace === 2 && vm.product.productFileViewModels.length > 0" style="position: relative; display: inline-block;">
+                                <span class="product-image-edit">
+                                    <img ng-src="{{image.fileName}}" style="width: 100px; height: 100px" />
+                                </span><br>
+                                <button class="btn btn-primary" style="width: 100px; margin-left: 2px;" ng-click="vm.openEdit(image)"><span class="glyphicon glyphicon-pencil"></span>編輯</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">尺寸比較表圖檔 <br> <button class="btn btn-primary" ng-click="vm.openAdd(3)"><span class="glyphicon glyphicon-plus"></span>新增</button></label>
+                        <div class="col-sm-10" style="display: flex;">
+                            <div ng-repeat="image in vm.product.productFileViewModels" ng-if="image.fileDisplayPlace === 3">
+                                <span class="product-image-edit" >
+                                    <img ng-src="{{image.fileName}}" style="width: 100px; height: 100px" />
+                                </span><br>
+                                <button class="btn btn-primary" style="width: 100px; margin-left: 2px;" ng-click="vm.openEdit(image)"><span class="glyphicon glyphicon-pencil"></span>編輯</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">情境圖 <br> <button class="btn btn-primary" ng-click="vm.openAdd(5)"><span class="glyphicon glyphicon-plus"></span>新增</button></label>
+                        <div class="col-sm-10" style="display: flex;">
+                            <div ng-repeat="image in vm.product.productFileViewModels" ng-if="image.fileDisplayPlace === 5">
+                                <span class="product-image-edit" >
+                                    <img ng-src="{{image.fileName}}" style="width: 100px; height: 100px" />
+                                </span><br>
+                                <button class="btn btn-primary" style="width: 100px; margin-left: 2px;" ng-click="vm.openEdit(image)"><span class="glyphicon glyphicon-pencil"></span>編輯</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </uib-tab>
+
+                <uib-tab ng-if="vm.product.barCode == vm.product.parentProductBarCode" index="1" heading="規格選項">
+                    <h2>選項列表</h2>
+                    <table class="table table-striped table-hover">
+                        <thead>
+                            <tr>
+                                <th class="text-center">排序</th>
+                                <th class="text-center">選項名稱</th>
+                                <th class="text-center">選取方式</th>
+                                <th class="text-center">選項值</th>
+                            </tr>
+                        </thead>
+
+                        <tbody ng-show="vm.isLoading">
+                            <tr>
+                                <td colspan="20" class="text-center">載入中 ... </td>
+                            </tr>
+                        </tbody>
+
+                        <tbody ng-show="!vm.isLoading">
+                            <tr ng-if="vm.product.options == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                            <tr ng-else ng-repeat="optionInfo in vm.product.options">
+                                <td class="text-center">{{optionInfo.seqNumber}}</td>
+                                <td class="text-center">{{optionInfo.name}}</td>
+                                <td class="text-center">{{optionInfo.optionType == 1 ? '下拉選單' : '選項方塊' }}</td>
+                                <td class="text-center">{{optionInfo.stringJoinKey}}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>商品列表</h2>
+
+                    <table class="table table-striped table-hover">
+                        <thead>
+                            <tr>
+                                <th class="text-center">排序</th>
+                                <th class="text-center">圖片</th>
+                                <th class="text-center">貨號</th>
+                                <th class="text-center">商品名稱</th>
+                                <th class="text-center">選項值</th>
+                                <th class="text-center">原價</th>
+                                <th class="text-center">售價</th>
+                                <th class="text-center">特價</th>
+                                <th class="text-center">EC現有庫存量</th>
+                                <th class="text-center">是否上架</th>
+                                <th class="text-center">操作</th>
+                            </tr>
+                        </thead>
+
+                        <tbody ng-show="vm.isLoading">
+                            <tr>
+                                <td colspan="20" class="text-center">載入中 ... </td>
+                            </tr>
+                        </tbody>
+
+                        <tbody ng-show="!vm.isLoading">
+                            <tr ng-if="vm.product.subProductInfoVmList == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                            <tr ng-else ng-repeat="subProductInfo in vm.product.subProductInfoVmList">
+                                <td class="text-center">{{subProductInfo.seqNumber}}</td>
+                                <td class="text-center"> <img ng-src="/user-content/{{subProductInfo.imageUrl}}" style="width: 100px; height: 100px" /></td>
+                                <td class="text-center">{{subProductInfo.barCode}}</td>
+                                <td class="text-center">{{subProductInfo.productName}}</td>
+                                <td class="text-center">{{subProductInfo.optionValue}}</td>
+                                <td class="text-center">{{subProductInfo.originalPrice | toThousandSeparatorFormat}}</td>
+                                <td class="text-center">{{subProductInfo.salePrice | toThousandSeparatorFormat}}</td>
+                                <td class="text-center">{{(subProductInfo.specialPrice | toThousandSeparatorFormat) || '(無)'}}</td>
+                                <td class="text-center">{{subProductInfo.productSaleableQuantity | toThousandSeparatorFormat}}</td>
+                                <td class="text-center" ng-style="{'color': (subProductInfo.isPublished ? 'black' : 'red')}">{{subProductInfo.isPublished ? '是' : '否'}}</td>
+                                <td class="text-center">
+                                    <a ui-sref="product-edit({id: subProductInfo.productId})" class="btn btn-primary" target="_blank">
+                                        <span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </uib-tab>
+
+                <!--<uib-tab index="1" heading="商品型號">
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">可用選項</label>
+                        <div class="col-sm-10">
+                            <div class="form-group row">
+                                <div class="col-md-3">
+                                    <select class="form-control" ng-model="vm.addingOption" ng-options="opt as opt.name for opt in vm.options"></select>
+                                </div>
+                                <button class="btn btn-default" ng-disabled="!vm.addingOption" ng-click="vm.addOption()">添加選項</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group" ng-show="vm.product.options.length > 0">
+                        <label class="col-sm-2 control-label">選項值</label>
+                    </div>
+                    <div class="form-group" ng-show="vm.product.options.length > 0">
+                        <div class="col-sm-offset-1 col-sm-11">
+                            <div class="form-group" ng-repeat="option in vm.product.options">
+                                <label class="col-sm-1 control-label">{{option.name}}</label>
+                                <div class="col-sm-11">
+                                    <div class="form-group row">
+                                        <div class="col-md-6">
+                                            <md-chips ng-model="option.values"
+                                                      md-transform-chip="vm.newOptionValue($chip)"
+                                                      placeholder="Enter a {{option.name}}"
+                                                      delete-button-label="Remove {{option.name}}"
+                                                      delete-hint="Press delete to remove {{option.name}}"
+                                                      secondary-placeholder="+{{option.name}}">
+                                                <md-chip-template>
+                                                    <span>
+                                                        {{$chip.key}}
+                                                    </span>
+                                                </md-chip-template>
+                                            </md-chips>
+                                        </div>
+                                        <product-option-display-directive model-id="option_{{option.id}}" title="Configure Display" option="option"></product-option-display-directive>
+                                        <button class="btn btn-default" data-toggle="modal" data-target="#option_{{option.id}}">配置顯示</button>
+                                        <button class="btn btn-default" ng-click="vm.deleteOption(option)">刪除選項</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group" ng-if="!vm.isEditMode" ng-show="vm.product.options.length > 0">
+                        <div class="col-sm-offset-2 col-sm-10">
+                            <button class="btn btn-default" ng-click="vm.generateOptionCombination()">生成組合</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">商品型號</label>
+                        <div class="col-sm-10">
+                            <table class="table table-striped">
+                                <tr>
+                                    <th class="col-md-2">選項組合</th>
+                                    <th class="col-md-1">貨號</th>
+                                    <th class="col-md-1">全球交易品項識別碼</th>
+                                    <th class="col-md-1">價格</th>
+                                    <th class="col-md-1">原價</th>
+                                    <th class="col-md-2">縮略圖</th>
+                                    <th class="col-md-3">圖片</th>
+                                    <th class="col-md-1">操作</th>
+                                </tr>
+                                <tr ng-repeat="variation in vm.product.variations">
+                                    <td>{{variation.name}}</td>
+                                    <td>
+                                        <input id="{{variation.normalizedName}}Sku" type="text" maxlength="100" class="form-control" ng-model="variation.sku" />
+                                    </td>
+                                    <td>
+                                        <input id="{{variation.normalizedName}}Gtin" type="text" maxlength="100" class="form-control" ng-model="variation.gtin" />
+                                    </td>
+                                    <td>
+                                        <div class="input-number">
+                                            <input id="{{variation.normalizedName}}Price" type="text" decimal maxlength="10" required class="form-control" ng-model="variation.price" />
+                                            <label for="{{variation.normalizedName}}Price" class="form-control">{{variation.price | number}}</label>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="input-number">
+                                            <input id="{{variation.normalizedName}}OldPrice" type="text" decimal maxlength="10" class="form-control" ng-model="variation.oldPrice" />
+                                            <label for="{{variation.normalizedName}}OldPrice" class="form-control">{{variation.oldPrice | number}}</label>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <input class="form-control" type="file" ngf-select ng-model="variation.newThumbnailImage" name="variationThumbnailImage" ngf-accept="'image/*'">
+                                        <img ngf-src="variation.newThumbnailImage" ngf-resize="{width:50, height: 50, quality: 0.9}">
+                                        <img ng-show="!variation.newThumbnailImage && variation.thumbnailImageUrl" ng-src="{{variation.thumbnailImageUrl}}" style="width: 50px; height: 50px" />
+                                    </td>
+                                    <td>
+                                        <input class="form-control" type="file" ngf-select ng-model="variation.newImages" ngf-multiple="true" name="variationImages" ngf-accept="'image/*'">
+                                        <span class="product-image-edit" ng-repeat="image in variation.imageUrls">
+                                            <img ng-src="{{image}}" style="width: 50px; height: 50px" />
+                                        </span>
+                                        <span ng-repeat="image in variation.newImages">
+                                            <img ngf-src="image" ngf-resize="{width: 50, height: 50, quality: 0.9}">
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <button ng-click="vm.deleteVariation(variation)" type="button" class="btn">
+                                            <span class="glyphicon glyphicon-remove"></span>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr ng-show="vm.product.options.length > 0">
+                                    <td class="variation-form" colspan="8">
+                                        <ng-form name="addingVariationForm">
+                                            <table class="table">
+                                                <tr>
+                                                    <td class="col-md-2">
+                                                        <div ng-repeat="option in vm.product.options">
+                                                            <div>
+                                                                <select class="form-control" ng-model="vm.addingVariation[option.name]"
+                                                                        ng-options="value.key as value.key for value in option.values | filter: vm.filterAddedOptionValue"></select>
+                                                            </div>
+                                                        </div>
+                                                    </td>
+                                                    <td class="col-md-1">
+                                                        <input id="addingVariationSku" type="text" maxlength="100" class="form-control" ng-model="vm.addingVariation.sku" />
+                                                    </td>
+                                                    <td class="col-md-1">
+                                                        <input id="addingVariationGtin" type="text" maxlength="100" class="form-control" ng-model="vm.addingVariation.gtin" />
+                                                    </td>
+                                                    <td class="col-md-1">
+                                                        <div class="input-number">
+                                                            <input id="addingVariationPrice" type="text" decimal maxlength="10" class="form-control" ng-model="vm.addingVariation.price" />
+                                                            <label for="addingVariationPrice" class="form-control">{{vm.addingVariation.price | number}}</label>
+                                                        </div>
+                                                    </td>
+                                                    <td class="col-md-1">
+                                                        <div class="input-number">
+                                                            <input id="addingVariationOldPrice" type="text" decimal maxlength="10" class="form-control" ng-model="vm.addingVariation.oldPrice" />
+                                                            <label for="addingVariationOldPrice" class="form-control">{{vm.addingVariation.oldPrice | number}}</label>
+                                                        </div>
+                                                    </td>
+                                                    <td class="col-md-2"></td>
+                                                    <td class="col-md-3"></td>
+                                                    <td class="col-md-1"><button type="button" class="btn btn-primary" ng-disabled="!vm.isAddVariationFormValid()" ng-click="vm.addVariation()"><span class="glyphicon glyphicon-plus"></span></button></td>
+                                                </tr>
+                                            </table>
+                                        </ng-form>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </uib-tab>-->
+                <!--<uib-tab index="2" heading="商品屬性">
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">商品範本</label>
+                        <div class="col-sm-10">
+                            <div class="form-group row">
+                                <div class="col-md-3">
+                                    <select class="form-control" ng-model="vm.product.template" ng-options="template as template.name for template in vm.productTemplates"></select>
+                                </div>
+                                <button class="btn btn-default" ng-disabled="!vm.product.template" ng-click="vm.applyTemplate()">應用</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">可用屬性</label>
+                        <div class="col-sm-10">
+                            <div class="form-group row">
+                                <div class="col-md-3">
+                                    <select class="form-control" ng-model="vm.addingAttribute" ng-options="attr as attr.name group by attr.groupName for attr in vm.attributes"></select>
+                                </div>
+                                <button class="btn btn-default" ng-disabled="!vm.addingAttribute" ng-click="vm.addAttribute()">添加屬性</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">商品屬性</label>
+                        <div class="col-sm-10">
+                            <table class="table table-striped">
+                                <tr>
+                                    <th>
+                                        屬性名稱
+                                    </th>
+                                    <th>值</th>
+                                    <th>操作</th>
+                                </tr>
+                                <tr ng-repeat="attr in vm.product.attributes">
+                                    <td>{{attr.name}}</td>
+                                    <td><input type="text" class="form-control" ng-model="attr.value" /></td>
+                                    <td>
+                                        <button ng-click="vm.deleteAttribute(attr)" type="button" class="btn">
+                                            <span class="glyphicon glyphicon-remove"></span>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </uib-tab>-->
+                <!--<uib-tab index="3" heading="類別映射">
+                    <md-content class="md-padding">
+                        <md-input-container class="md-block">
+                            <div ng-repeat="category in vm.categories">
+                                <md-checkbox ng-checked="vm.product.categoryIds.indexOf(category.id) > -1" ng-click="vm.toggleCategories(category.id)">
+                                    {{ category.name }}
+                                </md-checkbox>
+                            </div>
+                        </md-input-container>
+                    </md-content>
+                </uib-tab>
+                <uib-tab index="4" heading="相關商品">
+                    <product-selection-directive model-id="productRelationSelector" title="Add related products" is-visible-individually="true" selected-products="vm.product.relatedProducts"></product-selection-directive>
+                    <p><button type="button" class="btn btn-default" data-toggle="modal" data-target="#productRelationSelector">相關商品管理</button></p>
+                    <table class="table table-striped">
+                        <tr>
+                            <th>名稱</th>
+                            <th class="text-center">是否發佈</th>
+                        </tr>
+                        <tr ng-repeat="product in vm.product.relatedProducts">
+                            <td>{{product.name}}</td>
+                            <td class="text-center"><i ng-attr-class="{{product.isPublished && 'fa fa-circle' || 'fa fa-circle-o'}}"></i></td>
+                        </tr>
+                    </table>
+                </uib-tab>
+                <uib-tab index="5" heading="交叉銷售產品">
+                    <product-selection-directive model-id="productCrossSellSelector" title="Add cross-sell products" is-visible-individually="true" selected-products="vm.product.crossSellProducts"></product-selection-directive>
+                    <p><button type="button" class="btn btn-default" data-toggle="modal" data-target="#productCrossSellSelector">交叉銷售產品管理</button></p>
+                    <table class="table table-striped">
+                        <tr>
+                            <th>名稱</th>
+                            <th class="text-center">是否發佈</th>
+                        </tr>
+                        <tr ng-repeat="product in vm.product.crossSellProducts">
+                            <td>{{product.name}}</td>
+                            <td class="text-center"><i ng-attr-class="{{product.isPublished && 'fa fa-circle' || 'fa fa-circle-o'}}"></i></td>
+                        </tr>
+                    </table>
+                </uib-tab>
+                <uib-tab index="6" heading="SEO">
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">SEO標題</label>
+                        <div class="col-sm-10">
+                            <input name="metaTitle" ng-model="vm.product.metaTitle" class="form-control" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">SEO關鍵字</label>
+                        <div class="col-sm-10">
+                            <textarea name="metaKeywords" ng-model="vm.product.metaKeywords" class="form-control" rows="2"></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">SEO描述</label>
+                        <div class="col-sm-10">
+                            <textarea name="metaDescription" ng-model="vm.product.metaDescription" class="form-control" rows="3"></textarea>
+                        </div>
+                    </div>
+                </uib-tab>
+                <uib-tab index="7" heading="生產歷史">
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">材料號碼</label>
+                        <div class="col-sm-10">
+                            <input name="materialNumber" ng-model="vm.product.materialNumber" class="form-control" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">生產履歷文件</label>
+                        <div class="col-sm-10">
+                            <input class="form-control" type="file" ngf-select ng-model="vm.productHistoryDocuments" ngf-multiple="false" name="productHistoryDocuments" ngf-accept="'.pdf'">
+                            <span class="product-file-edit" ng-repeat="doc in vm.productHistoryDocuments">
+                                <a target="_blank" href="{{doc.mediaUrl}}">{{doc.caption}}</a>
+                                <button type="button" ng-click="vm.removeproductHistoryDocuments(doc)" class="btn btn-link" aria-label="Remove">
+                                    <span class="glyphicon glyphicon-remove" aria-hidden="true"></span>
+                                </button>
+                            </span>
+                            <span class="product-file-edit" ng-repeat="file in vm.productHistoryDocuments">
+                                <span>{{file.name}}</span>
+                            </span>
+                        </div>
+                    </div>
+                </uib-tab>-->
+            </uib-tabset>
+            <div class="form-group">
+                <div class="col-sm-offset-11 col-sm-1">
+                    <!--<button class="btn btn-primary" ng-disabled="productForm.$invalid" ng-click="vm.save()"><span class="glyphicon glyphicon-ok" ></span>保存</button>-->
+                    <button ui-sref="product" class="btn btn-default">返回</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<div class="modal fade" id="ImageModal" tabindex="-1" aria-labelledby="ImageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="ImageModalLabel"><b>編輯</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="categoryName" class="col-form-label"><strong style="color:red">*</strong>原圖檔Url</label>
+                        <spand class="form-control" id="imageUrl">{{ vm.editImage.fileName }}</spand>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-image-file" class="col-form-label"><strong style="color:red">*</strong>圖片</label>
+                        <input id="edit-image-file" class="form-control" type="file" ngf-select ng-model="vm.imageFile" ngf-multiple="false" name="catalog-image-file" ngf-accept="'.png, .jpg, .jpge'" ng-change="previewImage(0)">
+                        <img ng-if="vm.previewImageUrl" ng-src="{{vm.previewImageUrl}}" alt="Image" style="width: 100px">
+                        <label ng-if="!vm.previewImageUrl">(無圖片)</label>
+                    </div>
+                    <div class="form-group" ng-if="vm.editImage.fileDisplayPlace != 1">
+                        <button class="btn btn-danger" style="width: 100px; margin-left: 2px;" ng-click="vm.DeleteFile(vm.editImage.fileId)" ng-disabled="vm.isDeleting"><span class="glyphicon glyphicon-trash"></span>刪除圖片</button>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.SaveFile(vm.editImage.fileId)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="ImageAddModal" tabindex="-1" aria-labelledby="ImageAddModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="ImageAddModalLabel"><b>新增</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="add-image-file" class="col-form-label"><strong style="color:red">*</strong>圖片</label>
+                        <input id="add-image-file" class="form-control" type="file" ngf-select ng-model="vm.imageFile" ngf-multiple="false" name="catalog-image-file" ngf-accept="'.png, .jpg, .jpge'" ng-change="previewImage(1)">
+                        <img ng-if="vm.previewImageUrl" ng-src="{{vm.previewImageUrl}}" alt="Image" style="width: 100px">
+                        <label ng-if="!vm.previewImageUrl">(無圖片)</label>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.SaveAddFile()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="updateMenuModal" tabindex="-1" aria-labelledby="ImageAddModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="updateMenuModallLabel"><b>修改主館別</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row">
+                        <label for="updateMenuProductName" class="col-sm-4 col-form-label">商品名稱</label>
+                        <div class="col-sm-8">
+                            <p class="form-control-plaintext">{{vm.product.name}}</p>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="lowerMenuList" class="col-sm-4 col-form-label">主館別(最下層館別)</label>
+                        <div class="col-sm-8">
+                            <div class="form-group">
+                                <!--<select class="form-control" id="lowerMenuList" ng-model="vm.mainMenuId">
+                                    <option ng-repeat="menu in vm.lowerMenuList" value="{{menu.menuId}}">{{menu.menuId}}-{{menu.menuName}}</option>
+                                </select>-->
+                                <select class="form-control" id="lowerMenuList" ng-model="vm.mainMenuId" ng-options="menu.menuId  as menu.menuName for menu in vm.lowerMenuList">
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.SaveMenu()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>

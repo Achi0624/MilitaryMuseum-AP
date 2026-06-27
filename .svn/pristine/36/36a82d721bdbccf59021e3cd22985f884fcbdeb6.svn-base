@@ -1,0 +1,16 @@
+[
+  {
+    "outputFileName": "wwwroot/admin/measure.min.js",
+    "inputFiles": [
+      "wwwroot/admin/measure.module.js",
+      "wwwroot/admin/measure/measure-service.js",
+      "wwwroot/admin/measure/measure-list.js",
+      "wwwroot/admin/measure/measure-cal.js"
+    ],
+    "minify": {
+      "enabled": true,
+      "renameLocals": true
+    },
+    "sourceMap": false
+  }
+]

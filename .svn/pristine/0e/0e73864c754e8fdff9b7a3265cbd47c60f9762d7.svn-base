@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+  
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <Compile Remove="Areas\Catalog\Views\NewFolder\**" />
+    <Compile Remove="wwwroot\admin\NewFolder\**" />
+    <Content Remove="Areas\Catalog\Views\NewFolder\**" />
+    <Content Remove="wwwroot\admin\NewFolder\**" />
+    <EmbeddedResource Remove="Areas\Catalog\Views\NewFolder\**" />
+    <EmbeddedResource Remove="wwwroot\admin\NewFolder\**" />
+    <None Remove="Areas\Catalog\Views\NewFolder\**" />
+    <None Remove="wwwroot\admin\NewFolder\**" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <Content Remove="bundleconfig.json" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <EmbeddedResource Include="bundleconfig.json" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\..\SimplCommerce.Infrastructure\SimplCommerce.Infrastructure.csproj" />
+    <ProjectReference Include="..\SimplCommerce.Module.Core\SimplCommerce.Module.Core.csproj" />
+    <ProjectReference Include="..\SimplCommerce.Module.Member\SimplCommerce.Module.Member.csproj" />
+    <ProjectReference Include="..\SimplCommerce.Module.PhysicalChannel\SimplCommerce.Module.PhysicalChannel.csproj" />
+    <ProjectReference Include="..\SimplCommerce.Module.Tax\SimplCommerce.Module.Tax.csproj" />
+  </ItemGroup>
+
+</Project>

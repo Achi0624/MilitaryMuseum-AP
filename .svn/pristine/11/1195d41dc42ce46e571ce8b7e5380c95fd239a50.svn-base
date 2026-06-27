@@ -1,0 +1,65 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>{{vm.categoryName}}罐頭訊息設定</h2>
+        </div>
+        <div class="col-md-4 text-right">
+            <button ng-click="vm.goBack()" class="btn btn-info"><span class="glyphicon glyphicon-backward"></span>返回</button>
+            <button ng-click="vm.createPredefinedMessage()" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span>新增</button>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center">訊息名稱</th>
+            <th class="text-center">訊息內容</th>
+            <th class="text-center">建立人</th>
+            <th class="text-center">建立時間</th>
+            <th class="text-center">功能</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-if=" vm.messages.length == 0"><td class="text-center" colspan="5">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="item in vm.messages">
+            <td>{{item.name}}</td>
+            <td>{{item.content}}</td>
+            <td  class="text-center">{{item.createdBy.fullName}}</td>
+            <td class="text-center">{{item.createdOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+            <td class="text-center">
+                <button ng-click="vm.queryPredefinedMessage(item.id)" title="Edit" class="btn btn-primary btn-xs">編輯</button>
+                <button ng-click="vm.deleteCasePredefinedMessage(item)" class="btn btn-danger btn-xs delete">刪除</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">{{vm.isCreate?'新增':'編輯'}}罐頭訊息</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="messageTitle" class="col-form-label"><strong style="color:red">*</strong>訊息名稱</label>
+                        <input type="text" class="form-control" id="messageTitle" value="{{vm.message.name}}">
+                    </div>
+                    <div class="form-group">
+                        <label for="messageText" class="col-form-label"><strong style="color:red">*</strong>訊息內容</label>
+                        <textarea class="form-control" id="messageText" style="height: 10rem">{{vm.message.content}}</textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button  ng-click="vm.editCasePredefinedMessage(vm.message.id)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>

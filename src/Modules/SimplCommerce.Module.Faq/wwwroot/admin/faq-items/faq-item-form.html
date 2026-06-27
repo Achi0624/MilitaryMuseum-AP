@@ -1,0 +1,85 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h3 ng-if="!vm.isEditMode"> <b>新增常見問題內容</b> </h3>
+            <h3 ng-if="vm.isEditMode"> <b>編輯常見問題內容</b> </h3>
+        </div>
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <div class="panel-body">
+        <form name="pageForm" class="form-horizontal">
+            <div class="col-sm-offset-2 bg-danger" ng-show="vm.validationErrors">
+                <ul>
+                    <li ng-repeat="error in vm.validationErrors">{{error}}</li>
+                </ul>
+            </div>
+            <div class="form-group">
+                <label class="col-sm-2 control-label">類別</label>
+                <div class="col-sm-10">
+                    <div>
+                        <select id="categoryId" ng-model="vm.faqItem.categoryId" ng-options="faqCategory.id as faqCategory.name for faqCategory in vm.faqCategories" class="form-control">
+                            <option value="">請選擇類別</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="col-sm-2 control-label">標題</label>
+                <div class="col-sm-10">
+                    <input id="name" name="name" ng-model="vm.faqItem.name" class="form-control" />
+                </div>
+            </div>
+            <!--<div class="form-group">
+                <label class="col-sm-2 control-label">內容 </label>
+                <div class="col-sm-10">
+                    <textarea id="content" name="content" ng-model="vm.faqItem.content" class="form-control"></textarea>
+                </div>
+            </div>-->
+
+            <fieldset>
+                <div class="form-group">
+                    <label for="content" class="col-form-label col-md-2 text-right" style="margin-top: 7px;">文字內容</label>
+                    <div class="col-md-10">
+                        <summernote id="summernote" editor="vm.specEditor" ng-model="vm.faqItem.content"></summernote>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-group">
+                <div class="col-sm-offset-2 col-sm-10">
+                    <div class="checkbox">
+                        <label>
+                            <input id="isPublished" type="checkbox" ng-model="vm.faqItem.isPublished">是否發布
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <div class="form-group" style="display:none">
+                <label class="col-sm-2 control-label">Meta Title</label>
+                <div class="col-sm-10">
+                    <input name="metaTitle" ng-model="vm.faqItem.metaTitle" class="form-control" />
+                </div>
+            </div>
+            <div class="form-group" style="display:none">
+                <label class="col-sm-2 control-label">Meta Keywords</label>
+                <div class="col-sm-10">
+                    <textarea name="metaKeywords" ng-model="vm.faqItem.metaKeywords" class="form-control" rows="2"></textarea>
+                </div>
+            </div>
+            <div class="form-group" style="display:none">
+                <label class="col-sm-2 control-label">Meta Description</label>
+                <div class="col-sm-10">
+                    <textarea name="metaDescription" ng-model="vm.faqItem.metaDescription" class="form-control" rows="3"></textarea>
+                </div>
+            </div>
+            <div class="form-group">
+                <div class="col-sm-offset-2 col-sm-10">
+                    <button class="btn btn-primary" ng-click="vm.save()"><span class="glyphicon glyphicon-ok"></span>儲存</button>
+                    <button ui-sref="faq-items" class="btn btn-default">取消</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

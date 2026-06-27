@@ -1,0 +1,193 @@
+{
+  "ConnectionStrings": {
+    //"DefaultConnection": "Server=10.10.5.239;Database=SimplCommerce;Integrated Security=False;Persist Security Info=False;User ID=sa;Password=@ebti89632147@;Trust Server Certificate=True;Connection Timeout=60;"
+    //"DefaultConnection": "Server=10.10.5.239;Database=AirforceEC_SIT_DEMO;Integrated Security=False;Persist Security Info=False;User ID=sa;Password=@ebti89632147@;Trust Server Certificate=True;Connection Timeout=60;"
+    "DefaultConnection": "Server=10.10.6.174;Database=ArmyEC_SIT;Integrated Security=False;Persist Security Info=False;User ID=sa;Password=@ebti89632147@;Trust Server Certificate=True;Connection Timeout=60;"
+  },
+  "Authentication": {
+    "Facebook": {
+      "AppId": "1716532045292977",
+      "AppSecret": "dfece01ae919b7b8af23f962a1f87f95"
+    },
+    "Google": {
+      "ClientId": "583825788849-8g42lum4trd5g3319go0iqt6pn30gqlq.apps.googleusercontent.com",
+      "ClientSecret": "X8xIiuNEUjEYfiEfiNrWOfI4"
+    }
+  },
+  "config": {
+    "systemName": "陸軍國軍服裝供售站",
+    "callERPApi": "false",
+    "mediaPath": "\\\\10.10.6.172\\NavyECMedia",
+    /* PROD */
+    //"einvoiceServerUrl": "https://einvoice.ecpay.com.tw",
+    ////"einvoiceMerchantID": "3400618",
+    ////"einvoiceHashKey": "70DPc8MYUecsR3V5",
+    ////"einvoiceHashIV": "5Qc9QrD1dAOdIjRc",
+    //"einvoiceMerchantID": "3073659",
+    //"einvoiceHashKey": "zyPuIenpDNkOHxZQ",
+    //"einvoiceHashIV": "1m4rUPvggUJ4jBMl",
+    //"WebsiteScheme": "https://",
+    //"WebsiteDomain": "airforce.workinghouse.com.tw",
+
+    /* 生活測試 */
+    //"einvoiceServerUrl": "https://einvoice-stage.ecpay.com.tw",
+    //"einvoiceMerchantID": "2000132",
+    //"einvoiceHashKey": "ejCk326UnaZWKisg", 
+    //"einvoiceHashIV": "q9jcZX8Ib9LM8wYk",
+    //"WebsiteScheme": "https://",
+    //"WebsiteDomain": "ecaf-sit.com.tw",
+
+    /* EBTI測試 */
+    "einvoiceServerUrl": "https://einvoice-stage.ecpay.com.tw",
+    "einvoiceMerchantID": "2000132",
+    "einvoiceHashKey": "ejCk326UnaZWKisg",
+    "einvoiceHashIV": "q9jcZX8Ib9LM8wYk",
+    //"WebsiteScheme": "https://",
+    //"WebsiteDomain": "ecnavy-sit.fsoc.tw",
+
+    /* local測試 */
+    "WebsiteScheme": "http://",
+    "WebsiteDomain": "10.10.0.156:8081",
+
+    "AppScheme": "whafec://",
+    "recaptcha2Key": "6Lduw5EoAAAAAMEXNhrgbUVFoHuSStW-LUqbBwFc",
+    "WHNotifyEmailF": "andrew.huang@ebti.com.tw,chunya.lo@ebti.com.tw,jay.chen@ebti.com.tw,karland.chen@ebti.com.tw,megan.lai@ebti.com.tw,airforce@motiveseeker.com",
+    "WHNotifyEmail": "yjlaim23@gmail.com",
+    "WHNotifyPhone": "0921831896",
+    //"WHNotifyEmailA": "airforce@motiveseeker.com",
+    "WHNotifyEmailA": "leo.lo@ebti.com.tw,megan.lai@ebti.com.tw",
+    // 1:三竹  2:簡訊王 3:New MPush
+    "SMSStageIsProd": "3",
+
+    "MediaPathNeedAuth": "true",
+    "MediaPathAcc": "administrator",
+    "MediaPathMima": "@ebti89632147@"
+  },
+  "Payment": {
+    "LinePay": {
+      "IsEnable": true,
+      /* PROD */
+      //"ServerUrl": "https://api-pay.line.me",
+      ////"ChannelId": "2002443062",
+      ////"SecretKey": "d1a1086c8af710c5d1da7efb28bf83b3",
+      //"ChannelId": "2006754885",
+      //"SecretKey": "732ded7516ef8252b1c3710817d3e319",
+
+      /* 生活 & EBTI測試*/
+      "ServerUrl": "https://api-pay.line.me", // https://sandbox-api-pay.line.me
+      "ChannelId": "2002031957",
+      "SecretKey": "c53f0a0967e1d1ca326d5b40326cef13",
+
+      "RedirectUrls": {
+        // AppScheme
+        "AppScheme": "whafec://",
+        // WebScheme
+        "WebsiteScheme": "https://",
+        //"WebsiteScheme": "http://",
+        // domain name
+        //"WebsiteDomain": "airforce.workinghouse.com.tw", //Prod
+        //"WebsiteDomain": "ecaf-sit.fsoc.tw",  //生活測試
+        "WebsiteDomain": "ecnavy-sit.fsoc.tw", //EBTI測試
+        //"WebsiteDomain": "10.10.0.156", //EBTI測試
+
+        // for web path
+        "ConfirmUrl": "/api/public/linepay/confirm",
+        "CancelUrl": "/api/public/linepay/cancel",
+
+        // for app path
+        "ConfirmAppUrl": "/api/public/linepay/confirmApp",
+        "CancelAppUrl": "/api/public/linepay/cancelApp"
+      }
+    },
+    "EcPay": {
+      /* PROD */
+      //"ServerUrl": "https://payment.ecpay.com.tw",
+      //"paymentServerUrl": "https://ecpayment.ecpay.com.tw",
+      ////"MerchantID": "3400618",
+      ////"HashKey": "5elPbhBAYcIKwQ5r",
+      ////"HashIV": "dzLgupkQxf44wpJh",
+      ////"CreditCheckCode": "54765529"
+      //"MerchantID": "3073659",
+      //"HashKey": "zyPuIenpDNkOHxZQ",
+      //"HashIV": "1m4rUPvggUJ4jBMl",
+      //"CreditCheckCode": "15972983"
+
+      /* 生活 & EBTI測試*/
+      "ServerUrl": "https://payment-stage.ecpay.com.tw",
+      "paymentServerUrl": "https://ecpayment-stage.ecpay.com.tw",
+      "MerchantID": "3002607",
+      "HashKey": "pwFHCqoQZGmho4w6",
+      "HashIV": "EkRm7iFT261dpevs",
+      "CreditCheckCode": "95222456"
+    },
+    "iCashPay": {
+      /* 測試 */
+      "ServerUrl": "https://icp-payment-preprod.icashpay.com.tw/api/V2/Payment/Cashier",
+      "iCashAppUrl": "icashpay://www.icashpay.com.tw/ICP/?Action=Mainaction&Event=ICPO002&Valuetype=1&Value=",
+      "iCashWebUrl": "https://icp-payment-preprod.icashpay.com.tw/Payment/Redirect/ICP?Actions=Mainaction&Event=ICPO002&Valuetype=1&Value=",
+      "MerchantID": "10524011",
+      "StoreID": "ICASH-001",
+      "StoreName": "陸軍國軍服裝供售站EC",
+      "ClientPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqoQKQtgja4bq2f+E95flKLsbweGnJspf7BsQI/yM9BMdDjVXPEmyNmp3y1S0dkqxCRMEu9ZZvENzjq/jq2GIOrlJ3sFJjR2N+4siXTgU/saPXKGNwa9WpYqU77kZvaHKI7pnMp28rH9Ah6z+qvlMOwE22PPDINvspn3m3wC1JdHDUtkoEKmxdZxQNEKiguF5Y3HPUjn7PuUBYYqEKj0LwwbzpmUEHdsFHT+7oR6VIg/BExLHzrvMqmRDJILXdI/WS+gqizKF+idLL1qQHd4wzYAnmgA8DUlUZmkBFRTyjdJmXPczwKVztAo1VL42sjSngr+RJoby7AlkqIQ2uZ1J3QIDAQAB",
+      "ClientPrivateKey": "MIIEogIBAAKCAQEAqoQKQtgja4bq2f+E95flKLsbweGnJspf7BsQI/yM9BMdDjVXPEmyNmp3y1S0dkqxCRMEu9ZZvENzjq/jq2GIOrlJ3sFJjR2N+4siXTgU/saPXKGNwa9WpYqU77kZvaHKI7pnMp28rH9Ah6z+qvlMOwE22PPDINvspn3m3wC1JdHDUtkoEKmxdZxQNEKiguF5Y3HPUjn7PuUBYYqEKj0LwwbzpmUEHdsFHT+7oR6VIg/BExLHzrvMqmRDJILXdI/WS+gqizKF+idLL1qQHd4wzYAnmgA8DUlUZmkBFRTyjdJmXPczwKVztAo1VL42sjSngr+RJoby7AlkqIQ2uZ1J3QIDAQABAoIBAAk43/cyimPf5abJr47Wi8HSsNMhGbG640o5Qnu3xoXS3NDuaJvtnnJb+sOn/qShMIb9nNVt5+eLPF48vBMCUORgLhMaoBg+P3YZ1c9134jSA2HuqOSPT5/faWO3vqEndW/OPpOZvWEU9s//trxXhFxymd1M/cIyss9kYs6v0pxLb+oDhiC9CAeTiUteFTk3Sr/4mlgExWd+stX59pMq5JrRFyIbiC/NZ+T3PnksSo0e40qli+UpDQ0ZECjpAAt9W6eN+/99DzmGG2AaFqtyKLPejBFSWiuPtwsDaGqKtj5WKpRXtomBbTwW0AEdgVp7yjd/AUYUXSsjDVATo0gFtM8CgYEA1kqr5xY5pp3+heY/uhwDX1Rn+2EzOXI/wNOg4f8K1v2HxrURHu0rP3Khv0ZF6E6lnpBqS4guNxuOSyHdyKx2FVeQI4Ts4Z07mPrl6nTOEZpfbnymTnVwV8RW28cWrsFh+rc0/qd3vGlHu0PUSNQiADbSxzR0DnEF1THEAiOkeOcCgYEAy7QvHxYEFVfYqaFLjyWTUNJz3e+S15eNkyFo47P95Vhsb9guf3AOlrrSUR3MKf9U3vpYkOF6iaqP0fMtWUgyqSmr8tb19oMs/pE7EIOgfPH2lalvxtCWmtxS0/KC9PZDgLyGO8yoxPD7KpaQjbOFsVnrpl5v095qRHMI6OIGepsCgYATcS7rhm6wmUEQcPVzMztzGLteaVE2cxEps4mzN2qKWvJIqwDkp2v3E7VtHzkUfJ42JrAeLjrTMSLV2jq/DDaidRFUx6ieR5+yn4DgprxTiIgEBDcqgykwLVYcFpIOROlYz+p0+Ei6xWqGqP7HpMd48YBqJm4pKUP4Nc2szAMOHQKBgGCOm1t32x2m00us6h0Daa4A4+1Kd2d8Lh6U0pxEoFALNvNZHMlJe5DVI4ZRwooRvtAnCL48MxJ4Z83UICXXBDSNTTVB0bs0+Kn+e2nbisJPC1xrwVETZKApWZWfuZWV+e9W7aYA3+ric5v/XKvecbvcbMgisY1TOzoQ8SM6qGmLAoGAMmgXOPoVxyKeb+8cXNJSd1OejO5NfM+hGYzUvJ5HOrG0s2IZjZjV9bWRXA5EczXcUKx6XdFORmQNZPGwgRt3im2RsgvI3IaEoAaiNedf++U3FPt8YzKXQEDAA9B1rKe2TxAGvEShpfgbhGubIl4JAU1RKP2nqpGu/Sg1aAJpIAQ=",
+      "iCashServerPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAi1jJrEH6XekQYiSLjscbJTASrRna86Q+cMaAyDPlQwK0N7LgtHpUQJNQ7IU2638OmyrxX8Ob+2gZffoH9kLLp+y2zbeZpUBXKK4f/iD/NPPtKWT6kN93e1pquW33KcWjW8i2N250YxXP3Ycgfa0FdwNUlj51t/w8ctUwyo/KO6dMu+VClJRJ23xVN3DnpEXcKZnfO9X7/58ILz695m2gSIwKZ//hgBvVf0o5Kp2RhMfzVQRwaPA3RbDHRvS43P4B9FnBpZEARm9xwlBE5kYEFPCFqmqM5V4iC0p1JvXL90ByE0fNItu2oM+0Tdq5piMvLlpR6Pci7NCxqhWUSsfxaQIDAQAB",
+      "AesKeyID": "175893",
+      "AesKey": "luWBIj81grg0kdvKQorg7S8Jv6MIYrDJ",
+      "AesIV": "kd9WBmEt4uAn6j9I"
+
+      /* PROD */
+      //"ServerUrl": "https://payment.icashpay.com.tw/api/V2/Payment/Cashier",
+      //"iCashAppUrl": "icashpay://www.icashpay.com.tw/ICP/?Action=Mainaction&Event=ICPO002&Valuetype=1&Value=",
+      //"iCashWebUrl": "https://payment.icashpay.com.tw/Payment/Redirect/ICP?Actions=Mainaction&Event=ICPO002&Valuetype=1&Value=",
+      //"StoreID": "ICASH-001",
+      //"StoreName": "陸軍國軍服裝供售站EC",
+      ////"MerchantID": "11944431",
+      ////"ClientPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAm5v0FNv0vIYBvr4QWbZwDM5B3IBd19+gQUGtxaC9LG4TyVwR4goZJu5O+PpUvKo5fg5cO19UziSj726zZefpLSWPw6hJYqEEz0rALqb1WnQQi9kDgfEo3mLCBNDHq/pMcd6UNbH/MMT2PL2VrNBlQ9z4sLIni3cXC8XnftnM6hoIBbSOi5HkjsbDkVSKxSwXn5kmVb7c5XNeQQtysjQi7C5FVJTjXYmi703Eh8fOqlpcJ/GCZ9011xn6xpkfjuJKhjndGOQbqpEgHS/o/lCyj4mYCZTKM+JZYN//zQN6mrG9tkg6+g3bhbu26ReMMv1voGOWML7Tv/o+yTcovd/WDwIDAQAB",
+      ////"ClientPrivateKey": "MIIEpAIBAAKCAQEAm5v0FNv0vIYBvr4QWbZwDM5B3IBd19+gQUGtxaC9LG4TyVwR4goZJu5O+PpUvKo5fg5cO19UziSj726zZefpLSWPw6hJYqEEz0rALqb1WnQQi9kDgfEo3mLCBNDHq/pMcd6UNbH/MMT2PL2VrNBlQ9z4sLIni3cXC8XnftnM6hoIBbSOi5HkjsbDkVSKxSwXn5kmVb7c5XNeQQtysjQi7C5FVJTjXYmi703Eh8fOqlpcJ/GCZ9011xn6xpkfjuJKhjndGOQbqpEgHS/o/lCyj4mYCZTKM+JZYN//zQN6mrG9tkg6+g3bhbu26ReMMv1voGOWML7Tv/o+yTcovd/WDwIDAQABAoIBAAuZswwsYEX+9iRXxkpEgn1B5xZexMrcvfVUxcqaMrVxjgIQiLjBffcxWYElev8G8FBIa8cf/TzSQx0Ms00L3o3iDfdNFWNyk4mMjgqBodWDb4mtZ53enOhZ6RLeKZ8q2AYTzMK6qUaOeGOLfUar0SYfqV6AJC3jy+Zcc5HjqhYNivryPAgef0aFAJu1M5b1wVmtGk0nO4s2OCNz1tv+J7PUhJYW9r5xMMAiRvHa+TW/8XchAu21/hKGb8RBum+a2lzj7450Qb+Sj5yYemO4IE/5GuSmMZaBhVbwkABGWBUdtkhyZqa19iBY7Oj5SQQIZpNQgHLgi2qTXUfvZEK4CFECgYEAy+3VuQ7Oodp5xpz5J8Li6zH8GrH4VarZBUqylkDmPCtE4DWofda3dynFH6h+fCJtW5i2iPdWZ/ML5I0uHl3kHHxwKf/4L2tPym/klQYwLF65EwG0CtrheOPZaLHHaX2j8t4sdMxYaj4eGyS2lyDSIMBIIO8ie+lAsnVHSuH3ljcCgYEAw1ecPKz+Zb2GlZ9/1x1kfd4Ey4ahsNPGcstYyth5vVwagVTh1p2VK17QfsoNTjs5bCEQfnDPZ5ClOQhh3li7Ac9mkuMQ58Rq7d4xyxzC4xHppJHj4QDG0+xyZNSDklaUkxEU9Q01Dtwb/zBuVjxGhfX4gN5r3AP9p+QedLCp0ukCgYAGj//JtcVGhh5XGuQVuHrO8MvZHBMOxrG3LuEyXqJKG2ZbBL8IVamPxyNV0nlHi2ATi4WMQNFiBPtD/psWVRUrKYH+iAM3m29050bm2M0iEGZKS0q88rBA0KxFZzswlN96yFWL6KuLt7YGT5cko+S/MxDfJnLoo+f2FjoWGdF63wKBgQCeOWyXyRgWmLlWoGcQewJW4WrI4Dg/3omzmfpF86pIMz5U28hB6kpVYutGh6rXXylX6EBP6lhU7tilpaCAVSbEhJX1DG85C+QA4CU8/ALvoia54mHOcq6aIb9W5Lvd4LtflEqBYz1C2A7lWPlGaHRHNcEfwQlkoObpAuGYazBjYQKBgQCOrlN9vlhOUul6UVuHsyVeAfie6+t1EP0IJzxWYb85DYVsjRHFNj1CYmyJqPmaTbRD+50mNvlW/uw6oJFO2Dw8ydXmQ75X6q9uuIhhrXXbcIIVlWfFxjOcouP8v+Jl7kCdx0MYWX1eCE3zyDPd3UeXMC+CHMld/Uh8pCIf1a3+Zg==",
+      ////"iCashServerPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxpPT5ZQm+8bganzsAAUIPMEr6d7jaiVIKuVyrWyuNNyqI77AeJRtYKBHraqlMgE9J3909BJkUGUdo+CcurFOC/E8+3NTHsen9kNnUDZa8SyXsWuAJkkkWszfe140Z5yvqlm+leSxCB8om3Yw38nCiJc1VGDAfC3jgbvlW0md3fLQCrOk5slO/MPEmM0/jXVkteY1B5mPhAW9+ZLPD1iXwHUv2gVrtu82R1uZrnSv8d3SgoUon0TgelecfYe74oAiKApw2FYIvUu/E9tsNNZUVrz5/bcjElJ0BsJPsz3GMdFB6nsNqZuEvVnnf4pxPC9T8wSqku5BSnt45oRMJoREfwIDAQAB",
+      ////"AesKeyID": "256374685",
+      ////"AesKey": "Se9aFzeU9VUdJ96TuS7H3Cqh3kNgBwiI",
+      ////"AesIV": "szbEsojYz69xjPzN"
+      //"MerchantID": "12281616",
+      //"ClientPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAux2QoCl6eQXVVHuV8OxdAtZ0Sr8TYhIvTHNPWN3jw/VLCgKWeUKeUf/J2gBrb/vbGUgUvsBawFKn3J2rtOO4hHIa05KDtJC+78aI6wx66cbViu9wvY4NWkmml13XBZJssW73AlCVapO5B3Qs5ylEGQGRJUmtZJoUUDS/N3NGqNZbNqVimVAZ+8jyxbF7HGiAtU39M9ZreUGmcaSjTfXa7fS5YsHC8vsVZbWCGPEmFuL0dg5EM5Wq9jp9jiJ4wNNRWo53yaC0AUAAEeQryZq64l8oajuzqanKlMTZCaPwGz0kDEZ9SUkpnBrYS7+2VlTLO+UuEblec26SSv07BUw2pwIDAQAB",
+      //"ClientPrivateKey": "MIIEogIBAAKCAQEAux2QoCl6eQXVVHuV8OxdAtZ0Sr8TYhIvTHNPWN3jw/VLCgKWeUKeUf/J2gBrb/vbGUgUvsBawFKn3J2rtOO4hHIa05KDtJC+78aI6wx66cbViu9wvY4NWkmml13XBZJssW73AlCVapO5B3Qs5ylEGQGRJUmtZJoUUDS/N3NGqNZbNqVimVAZ+8jyxbF7HGiAtU39M9ZreUGmcaSjTfXa7fS5YsHC8vsVZbWCGPEmFuL0dg5EM5Wq9jp9jiJ4wNNRWo53yaC0AUAAEeQryZq64l8oajuzqanKlMTZCaPwGz0kDEZ9SUkpnBrYS7+2VlTLO+UuEblec26SSv07BUw2pwIDAQABAoIBAAWJ9oIHOEzk00/Q6LtdA9PVrVOZHGXGzAejUjH7P4bJeBMvyGyGgFFFFSCS6ptCBVZWP+b1oroWuElbkX2lUAz7o7enmqZ5sm0+n0b1851/+UpHlDrIPbTygS/x4y+TCgymkEFNSV8CSHPkCIA/RHjJBxbne26C8R7+sLpfezP8N3JCEawF9E31L/M4UDQDPnf9JqsHxr/T7Qb8x8vHKBbQ8CV7AoBWIpMXzSgrm3ftX+STAn1dAByQ6aI2YegfQ1IGYm83j226x6CAK0e3fCNFdy4hJcH+1nRHyAGxDLVoYxTrUjxhQetZeb1jCNrRM4PdpTnXkGdg8JjzIlxHXYECgYEAzIzVViVQk5TMPTExhKvpfCXO2EigyxLYOukpykwuT/FZcNMOmjlZYjcD6EcCZGi7o0WFml9PoxxFdidqw++UHW2Zi8Ojr8p8FwopENuS4UyPNYRZES5TTlILqxzcyFnJ5ENMCfFJelKz7f16gg2nMscnikHIFJszcZuQvZd30tECgYEA6i4ZbUx1t4CneeGHba/oyQQyyQ0yOYZBuDZtSNWUXEblUTciiOCbgnWjUPuH4FssF2X9cD72qSmGa84r0HZODkeE9ddGkHKlpQjQP12RGzNsZG+bZE9y7dyOYwq5pIc+Zqwoe9QbW0fl+tGZXK7OipdsvLArDc+buYIQvNjAn/cCgYBDZqipcTRC3QYLp9kUSX1vPhoRZKUvJS+BAfGWSlH8X5/EMJegNAOC/HPaJwPfyC8EFtV2T6+zJI6y5zwkAh7BL6snxbh7JXKMOPndJy0X9h0+WjTrF2O17A0SPjl1/zgqcg5tPEek+fl2E0856XvNnJgn05M1Twq9hbBE+NMv8QKBgEcHcILsXBAqn6GiPFeSsYK3GUhODlvQUwKyz3b2ASf0AP4fQQRPTBvH3p9ji5ULUlZOgw6Wqm4owDLWuAdkuswt+TAv+aE6hO+HutJdaPPdJxVXnMRSLMPkz/NOf3xd4Rl3Qlg8v4dySVlIVcH863yx7TNWI9jujYc44ibFf7eFAoGAAfkrml7YLwUn8DHyPks9jFpMSPrPoIVgRcElbA6jKmmIDvddG8I591tgIFMi/CL3winlZpZGtTef4KgZtuXAShRqsh3+4St+guYSTn0MIDvygb7C/qKgXa68DhnvcSvzc4r927Ry7mVFjNpdiBxRgaS3vtMKINQ5Zo056DmCH4k=",
+      //"iCashServerPublicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArIGK19fmw3GHvV97P2wSQL7q0v0eRZKYh1I0K+s3m6k8KjiEa5feA4G7kr3IwNWX5tFqyNLkIS79CX4VBFA6pChj+6RP/GQvsU1pRTWUaQC38224qInehbFGabhwS8k4CkgxfWNUhqxOx+CfV8FA3Tb0yJfNC4vWr9eK8OpOJPMuKz1usRXyDzyRy2AbeiV7CIhvBh988iPPOnNJgkdBY5EagdifsBO+8a2ul5/pM/+8ZP4RTCtYeiePpp4SacyiwRgj2v8cky/AQdF04ZlkzNGipxjeaLyLvtrh4f5uLIYZqkn52pm1Az9HTp9L91cUjrdcfXyeyuTzSIyA18lehQIDAQAB",
+      //"AesKeyID": "284117582",
+      //"AesKey": "HKjdlsLeepfxVJX4csdsCn3takAywdqV",
+      //"AesIV": "qpVl9gFjDeogtVKp"
+    }
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning"
+    }
+  },
+  "Serilog": {
+    "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.File" ],
+    "MinimumLevel": {
+      "Default": "Debug",
+      "Override": {
+        "Microsoft.AspNetCore": "Warning",
+        "Microsoft.EntityFrameworkCore": "Warning"
+      }
+    },
+    "WriteTo": [
+      { "Name": "Console" },
+      { "Name": "Debug" },
+      {
+        "Name": "RollingFile",
+        "Args": {
+          "logDirectory": "logs",
+          "pathFormat": "C:\\logs\\log-{Date}.txt",
+          "outputTemplate": "{Timestamp:yyyy-MM-dd HH:mm:ss.fff zzz} [{Level}] [{SourceContext}] [{EventId}] {Message}{NewLine}{Exception}",
+          "rollingInterval": "Hour",
+          "retainedFileCountLimit": 31,
+          "fileSizeLimitBytes": null,
+          "flushToDiskInterval": "00:01:00",
+          "hooks": "SimplCommerce.WebHost.LogServices::ArchiveHooks, SimplCommerce"
+        }
+      }
+    ],
+    "Enrich": [ "FromLogContext", "WithMachineName", "WithThreadId" ]
+  }
+}

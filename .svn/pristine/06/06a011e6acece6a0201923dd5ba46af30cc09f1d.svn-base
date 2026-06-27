@@ -1,0 +1,45 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-11">
+            <h3><b>變更密碼</b></h3>
+        </div>
+    </div>
+</div>
+
+<div class="panel panel-default" style="width: 40%; margin-left: auto; margin-right: auto;">
+    <div class="panel-body">
+        <div class="form-group row vertical-center">
+            <label for="password" class="col-form-label col-md-2 text-right" style="margin-top: 7px;">舊密碼</label>
+            <div class="col-md-4">
+                <input type="password" id="password" class="form-control" maxlength="30"/>
+            </div>
+        </div>
+        <div class="form-group row vertical-center">
+            <label for="password" class="col-form-label col-md-2 text-right" style="margin-top: 7px;">新密碼</label>
+            <div class="col-md-4">
+                <input type="password" id="newPassword" class="form-control" maxlength="30"/>
+            </div>
+        </div>
+        <div class="form-group row vertical-center">
+            <label for="checkPassword" class="col-form-label col-md-2 text-right" style="margin-top: 7px;">新密碼確認</label>
+            <div class="col-md-4">
+                <input type="password" id="checkNewPassword" class="form-control" maxlength="30"/>
+            </div>
+        </div>
+        <div class="form-group vertical-center">
+            <button id="queryBtn" class="btn btn-info" style="margin-right: 10px;" ng-click="vm.Clean()">清除密碼</button>
+            <button id="queryBtn" class="btn btn-info" ng-click="vm.Edit()">變更密碼</button>
+        </div>
+    </div>
+</div>
+
+
+
+<style>
+    /**置中*/
+    .vertical-center {
+        display: flex;
+        align-items: center; /**垂直置中*/
+        justify-content: center; /**水平置中*/
+    }
+</style>

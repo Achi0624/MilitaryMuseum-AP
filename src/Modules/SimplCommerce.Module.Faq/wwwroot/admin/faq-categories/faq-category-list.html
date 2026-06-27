@@ -1,0 +1,47 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h3><b>常見問題類別設定</b></h3>
+        </div>
+        <div class="col-md-4 text-right" style="margin-top: 0px">
+            <a ui-sref="faq-categories-create" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span> 新增類別</a>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped" id="query-list">
+    <thead>
+        <tr>
+            <th style="display:none">ID</th>
+            <th class="text-center">排序</th>
+            <th class="text-center">類別名稱</th>
+            <th class="text-center">是否發布</th>
+            <th style="display:none">排序</th>
+            <th class="text-center">功能  
+                <button class="btn btn-success fa fa-sort" ng-click="vm.sortable()" title="排序">&nbsp;排序</button>
+                <div class="sort-button-group" style="display:none">
+                    <button type="button" class="btn btn-success" ng-click="vm.saveSortable()">儲存</button>
+                    <button ui-sref="faq-categories" type="button" class="btn btn-danger" ng-click="vm.cancelSortable()">取消</button>
+                </div>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-repeat="faqCategory in vm.faqCategorys">
+            <td style="display:none">{{faqCategory.id}}</td>
+            <td class="text-center">{{faqCategory.sort}}</td>
+            <td class="text-center">{{faqCategory.name}}</td>
+            <td class="text-center" ng-style="{'color': (faqCategory.isPublished ? 'black' : 'red')}">{{faqCategory.isPublished ? '是' : '否'}}</td>
+            <td style="display:none">{{faqCategory.sort}}</td>
+            <td class="text-center">
+                <div class="function-button-group" >
+                    <a ui-sref="faq-categories-edit({id: faqCategory.id})" title="編輯" class="btn btn-primary btn-xs"> <span class="glyphicon glyphicon-pencil"></span></a>
+                    <button ng-click="vm.deleteFaqCategory(faqCategory)" class="btn btn-danger btn-xs delete"> <span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+                <div class="sort-button-group" style="display:none">
+                    <i class="fa fa-bars"></i>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+</table>

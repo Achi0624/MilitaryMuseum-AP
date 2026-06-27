@@ -1,0 +1,87 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>量身時段設定</h2>
+        </div>
+    </div>
+</div>
+<div class="card card-header bg-white">
+    <fieldset>
+        <div class="form-group row">
+            <label for="city" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">縣市</label>
+            <div class="col-md-1 col-9">
+                <select class="form-control" id="city">
+                    <option value="-1">全部</option>
+                    <option ng-repeat="city in vm.cityList" value="{{city.id}}">{{city.name}}</option>
+                </select>
+            </div>
+            <label for="pcType" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">通路類型</label>
+            <div class="col-md-1 col-9">
+                <select class="form-control" id="pcType">
+                    <option value="-1">全部</option>
+                    <option ng-repeat="pcType in vm.pcTypes" value="{{pcType.value}}">{{pcType.name}}</option>
+                </select>
+            </div>
+            <label for="pcStoreNo" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">門市編號</label>
+            <div class="col-md-1 col-9">
+                <input type="text" id="pcStoreNo" class="form-control" placeholder="(模糊搜尋)" />
+            </div>
+            <label for="pcName" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">門市名稱</label>
+            <div class="col-md-2 col-9">
+                <input type="text" id="pcName" class="form-control" placeholder="(模糊搜尋)" />
+            </div>
+            <label for="pcStatus" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">狀態</label>
+            <div class="col-md-1 col-9">
+                <select class="form-control" id="pcStatus">
+                    <option value="-1">全部</option>
+                    <option value="1" selected>啟用</option>
+                    <option value="2">停用</option>
+                </select>
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="pcStatus" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">量身服務</label>
+            <div class="col-md-1 col-9">
+                <select class="form-control" id="serviceItem2">
+                    <option value="-1">全部</option>
+                    <option value="1" selected>啟用</option>
+                    <option value="2">停用</option>
+                </select>
+            </div>
+            <div class="col d-flex justify-content-end">
+                <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.query()">查詢</button>
+            </div>
+        </div>
+    </fieldset>
+</div>
+<table class="table table-striped" id="query-list">
+    <thead>
+        <tr>
+            <th class="text-center">NO.</th>
+            <th class="text-center">縣市</th>
+            <th class="text-center">通路類型</th>
+            <th class="text-center">門市編號</th>
+            <th class="text-center">門市名稱</th>
+            <th class="text-center">狀態</th>
+            <th class="text-center">量身服務</th>
+            <th class="text-center">功能</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-if=" vm.dataList.length == 0"><td class="text-center" colspan="7">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="(key, item) in vm.dataList">
+            <td class="text-center">{{key+1}}</td>
+            <td class="text-center">{{vm.cityIdToName(item.cityId)}}</td>
+            <td class="text-center">{{vm.pcTypeToName(item.pC_Type)}}</td>
+            <td class="text-center">{{item.storeNo}}</td>
+            <td class="text-center">{{item.pC_Name}}</td>
+            <td class="text-center" ng-style="{'color': (item.status ? 'black' : 'red')}">{{item.status ? '啟用' : '停用'}}</td>
+            <td class="text-center" ng-style="{'color': (item.serviceItem2 ? 'black' : 'red')}">{{item.serviceItem2 ? '啟用' : '停用'}}</td>
+            <td class="text-center">
+                <a ui-sref="measure-cal({id:item.id })" class="btn btn-primary">
+                    <span class="glyphicon glyphicon-edit" aria-hidden="true"></span>
+                </a>
+            </td>
+        </tr>
+    </tbody>
+</table>

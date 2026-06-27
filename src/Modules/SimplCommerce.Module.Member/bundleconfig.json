@@ -1,0 +1,12 @@
+[
+  {
+    "outputFileName": "wwwroot/admin/member.min.js",
+    "inputFiles": [
+    ],
+    "minify": {
+      "enabled": true,
+      "renameLocals": true
+    },
+    "sourceMap": false
+  }
+]

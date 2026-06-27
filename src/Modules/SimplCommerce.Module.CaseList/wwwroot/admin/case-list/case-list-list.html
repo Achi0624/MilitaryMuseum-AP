@@ -1,0 +1,68 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>提問列表</h2>
+        </div>
+        <div class="col-md-4 text-right">
+            <button ng-click="vm.create()" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span>新增案件</button>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center">問題類別</th>
+            <th class="text-center">客戶姓名</th>
+            <th class="text-center">客戶身分</th>
+            <th class="text-center">客戶手機</th>
+            <th class="text-center">客戶Email</th>
+            <th class="text-center">狀態</th>
+            <th class="text-center"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-if=" vm.caselist.length == 0"><td class="text-center" colspan="3">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="caseitem in vm.caselist">
+            <td class="text-center">{{caseitem.cS_CCId}}</td>
+            <td class="text-center">{{caseitem.customer}}</td>
+            <td class="text-center">{{caseitem.identity}}</td>
+            <td class="text-center">{{caseitem.cellPhone}}</td>
+            <td class="text-center">{{caseitem.email}}</td>
+            <td class="text-center">{{caseitem.status}}</td>
+            <td class="text-center">
+            <td>
+                <a ui-sref="case-detail({caseId: caseitem.id})" title="View" class="btn btn-primary btn-xs">
+                    <span class="glyphicon glyphicon-eye-open"></span>
+                </a><!--可以叫做檢視或者客服案件回覆-->
+                <button ng-click="vm.queryCaseItem(caseitem.id)" title="Edit" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-pencil"></span></button>
+                <!--<button ng-click="vm.delete(caseitem)" title="Delete" class="btn btn-danger btn-xs delete"> <span class="glyphicon glyphicon-remove"></span></button>-->
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">{{vm.isCreate?'新增':'編輯'}}案件</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="caseItemCustomer" class="col-form-label"><strong style="color:red">*</strong>客戶名稱</label>
+                        <input type="text" class="form-control" id="caseItemCustomer" value="{{vm.caseitem.customer}}">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.edit(vm.caseitem.id)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>

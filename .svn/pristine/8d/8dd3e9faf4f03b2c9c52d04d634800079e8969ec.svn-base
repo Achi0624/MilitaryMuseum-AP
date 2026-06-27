@@ -1,0 +1,172 @@
+﻿<div>
+    <div class="row" style=" align-items: center; display: flex;">
+        <div class="col-md-8">
+            <h3><b>館別資料維護</b></h3>
+        </div>
+        <div class="col-md-4 text-right">
+            <div class="btn-group">
+                <button type="button" class="btn btn-primary float-right" ng-click="vm.openMenuSortModal()">
+                    <span class="glyphicon glyphicon-sort"></span> 排序
+                </button>
+            </div>
+            <div class="btn-group">
+                <button type="button" class="btn btn-primary float-right" ng-click="vm.create()">
+                    <span class="glyphicon glyphicon-plus"></span> 新增
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <div class="panel-body bg-gray">
+        <div class="card card-header ">
+            <fieldset>
+                <div class="form-group row">
+                    <label for="menuName" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;">館別名稱</label>
+                    <div class="col-md-2">
+                        <input type="text" id="menuName" class="form-control" placeholder="(模糊搜尋)" />
+                    </div>
+                    <label for="isPublished" class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">是否發布</label>
+                    <div class="col-md-1 col-9">
+                        <select class="form-control" id="isPublished">
+                            <option value="-1">全部</option>
+                            <option value="1" selected>是</option>
+                            <option value="2">否</option>
+                        </select>
+                    </div>
+                    <div class="col d-flex justify-content-end ">
+                        <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.Query()">查詢</button>
+                        <button ng-if="vm.catalogquery.length != 0" class="btn btn-info mr-2" ng-click="vm.export()">匯出</button>
+                    </div>
+                </div>
+            </fieldset>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center">ID</th>
+            <th class="text-center">上層館別名稱</th>
+            <th class="text-center">館別名稱 (已發布/全部)</th>
+            <th class="text-center">是否發布</th>
+            <th class="text-center"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-if="vm.catalogquery.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+        <tr ng-if="vm.catalogquery.length > 0" ng-repeat="catalog in vm.catalogquery">
+            <td class="text-center">{{catalog.id}}</td>
+            <td class="text-center">{{getMenuName(catalog.parentMenuId)}}</td>
+            <td class="text-center">
+                {{catalog.menuName}} ({{getIsPublishedChildrenMenuCount(catalog.children)}}/{{catalog.children.length}})
+            </td>
+            <td class="text-center" ng-style="{'color': (catalog.isPublished ? 'black' : 'red')}">{{catalog.isPublished ? '是' : '否'}}</td>
+            <td class="text-center">
+                <a target="_blank" ui-sref="catalog-menu-notice({ id: catalog.id })" title="詳細" class="btn btn-primary">
+                    <span class="glyphicon glyphicon-search"></span>
+                </a>
+                <a title="編輯" class="btn btn-primary" ng-click="vm.QueryMenuName(catalog.id)">
+                    <span class="glyphicon glyphicon-pencil"></span>
+                </a>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h2 class="modal-title" id="messageModalLabel">{{vm.isCreate?'新增':'編輯'}}館別</h2>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="categoryName" class="col-form-label">館別ID</label>
+                        <p class="form-control">{{ vm.catalogID.id }}</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="categoryName" class="col-form-label"><strong style="color:red">*</strong>館別名稱</label>
+                        <input type="text" class="form-control" id="categoryName" ng-model="vm.catalogID.menuName">
+                    </div>
+                    <div class="form-group">
+                        <label for="categoryName" class="col-form-label"><strong style="color:red">*</strong>上層館別名稱</label>
+                        <select class="form-control" ng-model="vm.catalogID.parentMenuId" ng-options="item.menuId as item.menuName for item in getPublishedMenuList(vm.allCatalogMenuList)" ng-init="vm.catalogID.parentMenuId = items[0].menuId">
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="catalog-image-file" class="col-form-label"><strong style="color:red">*</strong>圖片</label>
+                        <input id="catalog-image-file" class="form-control" type="file" ngf-select ng-model="vm.catalogID.imageFile" ngf-multiple="false" name="catalog-image-file" ngf-accept="'.png, .jpg, .jpge'" ng-change="previewImage()">
+                        <img ng-if="vm.catalogID.imageUrl" ng-src="{{vm.catalogID.imageUrl}}" alt="Image" style="width: 100px">
+                        <label ng-if="!vm.catalogID.imageUrl">(無圖片)</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="checkbox" id="categoryIsPublished" ng-model="vm.catalogID.isPublished" value="true">
+                        <label for="categoryIsPublished" class="col-form-label">已發布</label>
+
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.edit(vm.catalogID.id)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="menuSortModal" tabindex="-1" aria-labelledby="menuSortModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h2 class="modal-title" id="menuSortModalLabel">館別排序</h2>
+            </div>
+
+            <div class="modal-body">
+
+                <script type="text/ng-template" id="nodes_renderer.html">
+                    <div class="tree-node" ui-tree-handle>
+                        <div class="pull-left tree-handle">
+                            <span class="glyphicon glyphicon-sort"></span>
+                        </div>
+                        <div class="tree-node-content" style="color:black;">
+                            <span class="glyphicon" ng-class="{ 'glyphicon-ok-sign text-success': node.isPublished, 'glyphicon-ban-circle text-danger': !node.isPublished }"></span>
+                            {{node.menuName}} ({{getIsPublishedChildrenMenuCount(node.children)}}/{{node.children.length}})
+                            <a class="btn btn-dark btn-xs" ng-if="node.children && node.children.length > 0" data-nodrag ng-click="vm.toggle(this)">
+                                <span class="glyphicon" ng-class="{ 'glyphicon-chevron-right': collapsed, 'glyphicon-chevron-down': !collapsed }"></span>
+                            </a>
+                        </div>
+                    </div>
+                    <ol ui-tree-nodes ng-model="node.children" ng-class="{hidden: collapsed}">
+                        <li ng-repeat="node in node.children" ui-tree-node collapsed="true" ng-include="'nodes_renderer.html'">
+                        </li>
+                    </ol>
+                </script>
+
+                <div>
+                    <div ui-tree>
+                        <div ui-tree id="tree-root">
+                            <ol ui-tree-nodes ng-model="vm.originalAllCatalogMenuItemTree">
+                                <li ng-repeat="node in vm.originalAllCatalogMenuItemTree" ui-tree-node collapsed="true" ng-include="'nodes_renderer.html'"></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.saveMenuSort()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>

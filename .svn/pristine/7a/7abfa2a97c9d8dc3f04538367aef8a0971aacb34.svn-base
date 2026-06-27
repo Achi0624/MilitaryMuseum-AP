@@ -1,0 +1,1178 @@
+﻿<div class="page-header">
+    <div class="row" style="align-items: center; display: flex;">
+        <div class="col-md-8">
+            <h2>個人代碼: {{vm.userDetail.militaryNumber}}</h2>
+        </div>
+
+        <div class="col-md-4 text-right">
+            <a ui-sref="case-list({customerId: vm.userDetail.militaryNumber})" class="btn btn-primary" target="_blank">
+                <i class="glyphicon glyphicon-plus"></i> 客服案件查詢
+            </a>
+            <a ui-sref="order-list({militaryNumber: vm.userDetail.militaryNumber})" class="btn btn-primary" target="_blank">
+                <i class="glyphicon glyphicon-plus"></i> 訂單查詢
+            </a>
+            <button ng-if="vm.isShowChangePhoneNumber" class="btn btn-primary" ng-click="vm.openChangePhoneNumber()">
+                <i class="glyphicon glyphicon-pencil"></i> 變更手機號碼
+            </button>
+        </div>
+    </div>
+</div>
+
+<div>
+    <div class="row" style="font-size: 17px;">
+        <div class="col-sm-6 col-md-3 padding-bottom-15">
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">姓名</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userDetail.userName}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">暱稱</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userDetail.nickname}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">身分證字號</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userDetail.idNumber || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">生日</p>
+                <p class="col-lg-8 col-xs-7">{{(vm.userDetail.birthday | toRocTimeFormat: 'Date') || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">手機號碼</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userDetail.phoneNumber}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">電子信箱</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userDetail.email}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">身份</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userConverter.userMemberTypeToMsg(vm.userDetail.memberType)}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">性別</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userConverter.userSexToMsg(vm.userDetail.sex)}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">地址</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userDetail.address || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-4 col-xs-5">手機載具</p>
+                <p class="col-lg-8 col-xs-7">{{vm.userDetail.commonMobileCarrier || '(無)'}}</p>
+            </div>
+        </div>
+        <!--因有個資權限顯示-->
+        <div ng-if="vm.isShowPsersonDetail" class="col-sm-6 col-md-3 padding-bottom-15">
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">是否發點</p>
+                <p class="col-lg-7 col-xs-7">{{vm.userDetail.isCommissioning ? '是' : '否'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">是否專案暫停</p>
+                <p class="col-lg-7 col-xs-7">{{vm.userDetail.isPaused ? '是' : '否'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">任官年資</p>
+                <p class="col-lg-7 col-xs-7">{{vm.userConverter.userCommissioningSeniorityToMsg(vm.userDetail.commissioningSeniority)}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">入伍日</p>
+                <p class="col-lg-7 col-xs-7">{{(vm.userDetail.enlistmentDate | toRocTimeFormat: 'Date') || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">任官日</p>
+                <p class="col-lg-7 col-xs-7">{{(vm.userDetail.commissioningDate | toRocTimeFormat: 'Date') || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">士兵生效日</p>
+                <p class="col-lg-7 col-xs-7">{{(vm.userDetail.soldierDate | toRocTimeFormat: 'Date') || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">士官生效日</p>
+                <p class="col-lg-7 col-xs-7">{{(vm.userDetail.sergeantDate | toRocTimeFormat: 'Date') || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">軍官生效日</p>
+                <p class="col-lg-7 col-xs-7">{{(vm.userDetail.officerDate | toRocTimeFormat: 'Date') || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-5 col-xs-5">退伍日</p>
+                <p class="col-lg-7 col-xs-7">{{(vm.userDetail.dischargeTime | toRocTimeFormat: 'Date') || '(無)'}}</p>
+            </div>
+
+        </div>
+
+        <div class="col-sm-6 col-md-3 padding-bottom-15">
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">是否VIP</p>
+                <p class="col-lg-6 col-xs-7">{{vm.userDetail.isVip ? '是' : '否'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">是否為教育部教官</p>
+                <p class="col-lg-6 col-xs-7">{{vm.userDetail.isInstructor ? '是' : '否'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">註冊時間</p>
+                <p class="col-lg-6 col-xs-7">{{vm.userDetail.registrationTime | toRocTimeFormat: 'DateTime'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">註銷時間</p>
+                <p class="col-lg-6 col-xs-7">{{(vm.userDetail.deactivationTime | toRocTimeFormat: 'DateTime') || '(無)'}} </p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">今年核配點數</p>
+                <p class="col-lg-6 col-xs-7">{{vm.userDetail.thisYearPoints | toThousandSeparatorFormat}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">剩餘核配點數</p>
+                <p class="col-lg-6 col-xs-7">{{vm.userDetail.availableMilitaryPoints | toThousandSeparatorFormat}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">剩餘紅利點數</p>
+                <p class="col-lg-6 col-xs-7">{{vm.userDetail.availableBonus}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">剩餘購物金</p>
+                <p class="col-lg-6 col-xs-7">{{vm.userDetail.availableVoucher}}</p>
+            </div>
+            <div ng-if="vm.userDetail.memberType == 3" class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">介紹人</p>
+                <a ui-sref="user-detail({id: vm.userDetail.introducerId })" title="詳細資訊">
+                    <p class="col-lg-6 col-xs-7">{{vm.userDetail.introducerName}}</p>
+                </a>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">建立時間</p>
+                <p class="col-lg-6 col-xs-7">{{(vm.userDetail.createOn | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+            </div>
+            <div class="col-xs-12">
+                <p class="col-lg-6 col-xs-5">最後修改時間</p>
+                <p class="col-lg-6 col-xs-7">{{(vm.userDetail.latestUpdatedOn | toRocTimeFormat: 'DateTime') || '(無)' }}</p>
+            </div>
+        </div>
+
+        <div ng-if="vm.isShowPsersonDetail" class="col-sm-6 col-md-3 padding-bottom-15">
+            <div class="col-xs-12">
+                <p class="col-lg-2 col-xs-5">備註</p>
+                <p class="col-lg-10 col-xs-7">{{vm.userDetail.deviceToken || '(無)'}}</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="page-header" />
+
+<uib-tabset active="activeTab">
+    <uib-tab heading="{{ vm.currentYear }}年訂單">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center">No.</th>
+                    <th class="text-center">訂單來源</th>
+                    <th class="text-center">POS交易門市</th>
+                    <th class="text-center">配送門市</th>
+                    <th class="text-center">交易類型</th>
+                    <th class="text-center">EC訂單類型</th>
+                    <th class="text-center">建立時間</th>
+                    <th class="text-center">訂單編號</th>
+                    <th class="text-center">訂單狀態</th>
+                    <th class="text-center">配送方式</th>
+                    <th class="text-center">付款方式</th>
+                    <th class="text-center">付款時間</th>
+                    <th class="text-center">訂單總金額</th>
+                </tr>
+            </thead>
+
+            <tbody ng-show="vm.isLoadingOrder">
+                <tr>
+                    <td colspan="20" class="text-center">載入中 ... </td>
+                </tr>
+            </tbody>
+
+            <tbody ng-show="!vm.isLoadingOrder">
+                <tr ng-if="vm.orders.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-repeat="order in vm.orders">
+                    <td class="text-center">{{order.seqNumber}}</td>
+                    <td class="text-center">{{vm.orderConverter.orderSourceToMsg(order.orderSource)}}</td>
+                    <td class="text-center">{{order.posStoreNo || '-'}}</td>
+                    <td class="text-center">{{order.storeNo || '-'}}</td>
+                    <td class="text-center">{{vm.orderConverter.orderTypeToMsg(order.orderType)}}</td>
+                    <td class="text-center">{{vm.orderConverter.orderTransactionTypeToMsg(order.transactionType)}}</td>
+                    <td class="text-center">{{ order.createdOn | toRocDateFormat: 'DateTime' || '-'}}<br>{{ order.createdOn | date:'HH:mm:ss' || ''}}</td>
+                    <td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: order.orderNo })">{{order.orderNo}}</a></td>
+                    <td class="text-center">{{vm.orderConverter.orderStatusToMsg(order.orderStatus)}}</td>
+                    <td class="text-center">{{vm.orderConverter.orderShippingMethodToMsg(order.shippingMethod)}}</td>
+                    <td class="text-center">{{vm.orderConverter.orderPaymentMethodToMsg(order.paymentMethod)}}</td>
+                    <td class="text-center">{{ order.paymentTime | toRocDateFormat: 'DateTime' || '-'}}<br>{{ order.paymentTime | date:'HH:mm:ss' || ''}}</td>
+                    <td class="text-center">{{order.orderTotal | toThousandSeparatorFormat}}</td>
+                </tr>
+            </tbody>
+
+            <tfoot ng-show="vm.orders.length > 0">
+                <tr>
+                    <!-- 顯示分頁控制按鈕 -->
+                    <td class="text-center" colspan="20">
+                        <nav>
+                            查詢結果共 {{vm.totalRecordsOrder}} 筆，共 {{vm.totalPagesOrder}} 頁 &nbsp;&nbsp;&nbsp;
+                            <ul uib-pagination
+                                boundary-links="true"
+                                boundary-link-numbers="true"
+                                total-items="vm.totalRecordsOrder"
+                                max-size="10"
+                                ng-model="vm.currentPageOrder"
+                                items-per-page="vm.itemsPerPageOrder"
+                                class="pagination-m"
+                                previous-text="&lsaquo;"
+                                next-text="&rsaquo;"
+                                first-text="&laquo;"
+                                last-text="&raquo;"
+                                ng-change="vm.pageChangedOrder()">
+                            </ul>
+                        </nav>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+    </uib-tab>
+
+    <uib-tab heading="{{ vm.currentYear }}年客服紀錄">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center">No.</th>
+                    <th class="text-center">提問時間</th>
+                    <th class="text-center">問題類型</th>
+                    <th class="text-center">狀態</th>
+                    <th class="text-center">案件編號</th>
+                    <th class="text-center">問題內容</th>
+                    <th class="text-center">最後回覆時間</th>
+                    <th class="text-center">結案時間</th>
+
+                </tr>
+            </thead>
+            <tbody ng-show="vm.isLoading">
+                <tr>
+                    <td colspan="20" class="text-center">載入中 ... </td>
+                </tr>
+            </tbody>
+            <tbody ng-show="!vm.isLoading">
+                <tr ng-if="vm.caseList.length == undefind"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-repeat="case in vm.caseList">
+                    <td class="text-center">{{$index + 1}}</td>
+                    <td class="text-center">{{ case.caseTime?case.caseTime.substring(0,10):'' }}<br />{{ case.caseTime?case.caseTime.substring(10):'' }}</td>
+                    <td class="text-center">{{case.categoryName}}</td>
+                    <td class="text-center">{{case.status == 1 ? "已寄出" : (case.status == 2 || case.status == 3) ?'已回覆':'已結案'}}</td>
+                    <td class="text-center"><a target="_blank" ui-sref="case-detail({caseId: case.caseId})">{{case.csNo}}</a></td>
+                    <td class="text-left">{{case.content}}</td>
+                    <td class="text-center">{{ case.latestRepliedTime?case.latestRepliedTime.substring(0,10):'' }}<br />{{ case.latestRepliedTime?case.latestRepliedTime.substring(10):'' }}</td>
+                    <td class="text-center">{{ case.closedOn?case.closedOn.substring(0,10):'' }}<br />{{ case.closedOn?case.closedOn.substring(10):'' }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </uib-tab>
+
+    <uib-tab heading="點數、付款紀錄">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h2>核配點數紀錄</h2>
+                    </div>
+                </div>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th class="text-center">時間</th>
+                            <th class="text-center">年度</th>
+                            <th class="text-center">類型</th>
+                            <th class="text-center">說明</th>
+                            <th class="text-center">訂單編號</th>
+                            <th class="text-center">異動前</th>
+                            <th class="text-center">異動點數</th>
+                            <th class="text-center">異動後</th>
+                        </tr>
+                    </thead>
+                    <tbody ng-show="vm.isLoading">
+                        <tr>
+                            <td colspan="20" class="text-center">載入中 ...</td>
+                        </tr>
+                    </tbody>
+                    <tbody ng-show="!vm.isLoading">
+                        <tr ng-if="vm.militaryPoints.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-else ng-repeat="militaryPointsInfo in vm.militaryPoints">
+                            <td class="text-center">{{militaryPointsInfo.adjustmentTime | date:'yyyy/MM/dd'}}<br />{{militaryPointsInfo.adjustmentTime | date:'HH:mm:ss'}}</td>
+                            <td class="text-center">{{militaryPointsInfo.pointsYear}}</td>
+                            <td class="text-center">{{militaryPointsInfo.adjustmentSource}}</td>
+                            <td class="text-center">{{militaryPointsInfo.adjustmentMemo}}</td>
+                            <td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: militaryPointsInfo.orderNo })">{{militaryPointsInfo.orderNo}}</a></td>
+                            <td class="text-right">{{militaryPointsInfo.originalPoints | toThousandSeparatorFormat}}</td>
+                            <td class="text-right">{{militaryPointsInfo.adjustmentPoints | toThousandSeparatorFormat}}</td>
+                            <td class="text-right">{{militaryPointsInfo.resultPoints | toThousandSeparatorFormat}}</td>
+                        </tr>
+                    </tbody>
+                    <tfoot ng-show="vm.militaryPoints.length > 0">
+                        <tr>
+                            <!-- 顯示分頁控制按鈕 -->
+                            <td class="text-center" colspan="20">
+                                <nav>
+                                    查詢結果共 {{vm.totalRecordsPoints}} 筆，共 {{vm.totalPagesPoints}} 頁 &nbsp;&nbsp;&nbsp;
+                                    <ul uib-pagination
+                                        boundary-links="true"
+                                        boundary-link-numbers="true"
+                                        total-items="vm.totalRecordsPoints"
+                                        max-size="10"
+                                        ng-model="vm.currentPagePoints"
+                                        items-per-page="vm.itemsPerPagePoints"
+                                        class="pagination-m"
+                                        previous-text="&lsaquo;"
+                                        next-text="&rsaquo;"
+                                        first-text="&laquo;"
+                                        last-text="&raquo;"
+                                        ng-change="vm.pagePointChanged()">
+                                    </ul>
+                                </nav>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h2>現金付款紀錄</h2>
+                    </div>
+                </div>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th class="text-center">時間</th>
+                            <th class="text-center">類型</th>
+                            <th class="text-center">付款方式</th>
+                            <th class="text-center">訂單編號</th>
+                            <th class="text-center">異動金額</th>
+                        </tr>
+                    </thead>
+                    <tbody ng-show="vm.isLoading">
+                        <tr>
+                            <td colspan="20" class="text-center">載入中 ...</td>
+                        </tr>
+                    </tbody>
+                    <tbody ng-show="!vm.isLoading">
+                        <tr ng-if="vm.payments.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-else ng-repeat="paymentsInfo in vm.payments">
+                            <td class="text-center">{{paymentsInfo.adjustmentTime | date:'yyyy/MM/dd'}}<br />{{paymentsInfo.adjustmentTime | date:'HH:mm:ss'}}</td>
+                            <td class="text-center">{{paymentsInfo.orderSource}}</td>
+                            <td class="text-center">{{paymentsInfo.paymentMethod}}</td>
+                            <td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: paymentsInfo.orderNo })">{{paymentsInfo.orderNo}}</a></td>
+                            <td class="text-right">{{paymentsInfo.adjustmentPayment | toThousandSeparatorFormat}}</td>
+                        </tr>
+                    </tbody>
+                    <tfoot ng-show="vm.payments.length > 0">
+                        <tr>
+                            <!-- 顯示分頁控制按鈕 -->
+                            <td class="text-center" colspan="20">
+                                <nav>
+                                    查詢結果共 {{vm.totalRecordsPayments}} 筆,，共 {{vm.totalPagesPayments}} 頁 &nbsp;&nbsp;&nbsp;
+                                    <ul uib-pagination
+                                        boundary-links="true"
+                                        boundary-link-numbers="true"
+                                        total-items="vm.totalRecordsPayments"
+                                        max-size="10"
+                                        ng-model="vm.currentPagePayments"
+                                        items-per-page="vm.itemsPerPagePayments"
+                                        class="pagination-m"
+                                        previous-text="&lsaquo;"
+                                        next-text="&rsaquo;"
+                                        first-text="&laquo;"
+                                        last-text="&raquo;"
+                                        ng-change="vm.pagePaymentChanged()">
+                                    </ul>
+                                </nav>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h2>紅利點數紀錄</h2>
+                    </div>
+                    <div class="col-md-4" style=" text-align: end;">
+                        <!--<button class="btn btn-primary btn-bonus" ng-click="vm.openEdit(image)">發放</button>-->
+                        <button class="btn btn-primary btn-bonus" ng-click="vm.openEdit(image)">紅利點數異動</button>
+                    </div>
+                </div>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th class="text-center">時間</th>
+                            <th class="text-center">紅利說明</th>
+                            <th class="text-center">訂單編號</th>
+                            <th class="text-center">異動前</th>
+                            <th class="text-center">異動紅利</th>
+                            <th class="text-center">異動後</th>
+                        </tr>
+                    </thead>
+                    <tbody ng-show="vm.isLoading">
+                        <tr>
+                            <td colspan="20" class="text-center">載入中 ...</td>
+                        </tr>
+                    </tbody>
+                    <tbody ng-show="!vm.isLoading">
+                        <tr ng-if="vm.bonusList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-else ng-repeat="bonusInfo in vm.bonusList">
+                            <td class="text-center">{{bonusInfo.adjustmentTime | date:'yyyy/MM/dd'}}<br />{{bonusInfo.adjustmentTime | date:'HH:mm:ss'}}</td>
+                            <td class="text-center">{{bonusInfo.adjustmentMemo}}</td>
+                            <td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: bonusInfo.orderNo })">{{bonusInfo.orderNo}}</a></td>
+                            <td class="text-center">{{bonusInfo.originalBonus | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{bonusInfo.isAdd == true ? "+" : "-"}}{{bonusInfo.adjustmentBonus | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{bonusInfo.resultBonus | toThousandSeparatorFormat}}</td>
+                        </tr>
+                    </tbody>
+                    <tfoot ng-show="vm.bonusList.length > 0">
+                        <tr>
+                            <!--顯示分頁控制按鈕-->
+                            <td class="text-center" colspan="20">
+                                <nav>
+                                    查詢結果共 {{vm.totalRecordsBonus}} 筆,，共 {{vm.totalPagesBonus}} 頁 &nbsp;&nbsp;&nbsp;
+                                    <ul uib-pagination
+                                        boundary-links="true"
+                                        boundary-link-numbers="true"
+                                        total-items="vm.totalRecordsBonus"
+                                        max-size="10"
+                                        ng-model="vm.currentPageBonus"
+                                        items-per-page="vm.itemsPerPageBonus"
+                                        class="pagination-m"
+                                        previous-text="&lsaquo;"
+                                        next-text="&rsaquo;"
+                                        first-text="&laquo;"
+                                        last-text="&raquo;"
+                                        ng-change="vm.pageBonusChanged()">
+                                    </ul>
+                                </nav>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h2>購物金紀錄</h2>
+                    </div>
+                    <div class="col-md-4" style=" text-align: end;">
+                        <!--<button class="btn btn-primary btn-bonus" ng-click="vm.openEdit(image)">發放</button>-->
+                        <button class="btn btn-primary btn-bonus" ng-click="vm.openEditVoucher(image)">購物金異動</button>
+                    </div>
+                </div>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th class="text-center">時間</th>
+                            <th class="text-center">類型</th>
+                            <th class="text-center">訂單編號</th>
+                            <th class="text-center">異動前</th>
+                            <th class="text-center">異動購物金</th>
+                            <th class="text-center">異動後</th>
+                        </tr>
+                    </thead>
+                    <tbody ng-show="vm.isLoading">
+                        <tr>
+                            <td colspan="20" class="text-center">載入中 ...</td>
+                        </tr>
+                    </tbody>
+                    <tbody ng-show="!vm.isLoading">
+                        <tr ng-if="vm.voucherList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-else ng-repeat="voucherInfo in vm.voucherList">
+                            <td class="text-center">{{voucherInfo.adjustmentTime | date:'yyyy/MM/dd'}}<br />{{voucherInfo.adjustmentTime | date:'HH:mm:ss'}}</td>
+                            <td class="text-center">{{voucherInfo.adjustmentMemo}}</td>
+                            <td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: bonusInfo.orderNo })">{{voucherInfo.orderNo}}</a></td>
+                            <td class="text-center">{{voucherInfo.originalVoucher | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{voucherInfo.isAdd == true ? "+" : "-"}}{{voucherInfo.adjustmentVoucher | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{voucherInfo.resultVoucher | toThousandSeparatorFormat}}</td>
+                        </tr>
+                    </tbody>
+                    <tfoot ng-show="vm.voucherList.length > 0">
+                        <tr>
+                            <!--顯示分頁控制按鈕-->
+                            <td class="text-center" colspan="20">
+                                <nav>
+                                    查詢結果共 {{vm.totalRecordsVoucher}} 筆,，共 {{vm.totalPagesVoucher}} 頁 &nbsp;&nbsp;&nbsp;
+                                    <ul uib-pagination
+                                        boundary-links="true"
+                                        boundary-link-numbers="true"
+                                        total-items="vm.totalRecordsVoucher"
+                                        max-size="10"
+                                        ng-model="vm.currentPageVoucher"
+                                        items-per-page="vm.itemsPerPageVoucher"
+                                        class="pagination-m"
+                                        previous-text="&lsaquo;"
+                                        next-text="&rsaquo;"
+                                        first-text="&laquo;"
+                                        last-text="&raquo;"
+                                        ng-change="vm.pageVoucherChanged()">
+                                    </ul>
+                                </nav>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+        </div>
+    </uib-tab>
+
+    <uib-tab ng-if="vm.userDetail.memberType != 3" heading="年度限購紀錄">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th class="text-center">年度</th>
+                    <th class="text-center">軍方商品編號</th>
+                    <th class="text-center">名稱</th>
+                    <th class="text-center">年度公費提領最大數量</th>
+                    <th class="text-center">購買數量</th>
+                    <th class="text-center"></th>
+                    <!--<th class="text-center">異動前</th>-->
+                    <!--<th class="text-center">異動點數</th>
+                    <th class="text-center">異動後</th>-->
+                </tr>
+            </thead>
+            <tbody ng-show="vm.isLoading">
+                <tr>
+                    <td colspan="20" class="text-center">載入中 ...</td>
+                </tr>
+            </tbody>
+            <tbody ng-show="!vm.isLoading">
+                <tr ng-if="vm.purchaseQtyList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-else ng-repeat="purchaseQty in vm.purchaseQtyList">
+                    <td class="text-center">{{purchaseQty.details.purchaseYear -1911}}</td>
+                    <td class="text-center">{{purchaseQty.details.sn}}</td>
+                    <td class="text-center">{{purchaseQty.details.snName}}</td>
+                    <td class="text-center">{{purchaseQty.details.militaryPointsYealyQuantity}}</td>
+                    <td class="text-center">{{purchaseQty.totalQuantity}}</td>
+                    <td class="text-center"> <button ng-click="vm.queryGroup(purchaseQty)" title="Query" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-search" aria-hidden="true"></span></button></td>
+
+                    <!--<td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: militaryPointsInfo.orderNo })">{{militaryPointsInfo.orderNo}}</a></td>
+                    <td class="text-right">{{militaryPointsInfo.originalPoints | toThousandSeparatorFormat}}</td>
+                    <td class="text-right">{{militaryPointsInfo.adjustmentPoints | toThousandSeparatorFormat}}</td>
+                    <td class="text-right">{{militaryPointsInfo.resultPoints | toThousandSeparatorFormat}}</td>-->
+                </tr>
+            </tbody>
+            <tfoot ng-show="vm.purchaseQtyList.length > 0">
+                <tr>
+                    <!-- 顯示分頁控制按鈕 -->
+                    <td class="text-center" colspan="20">
+                        <nav>
+                            查詢結果共 {{vm.totalRecordsPurchaseQty}} 筆，共 {{vm.totalPagesPurchaseQty}} 頁 &nbsp;&nbsp;&nbsp;
+                            <ul uib-pagination
+                                boundary-links="true"
+                                boundary-link-numbers="true"
+                                total-items="vm.totalRecordsPurchaseQty"
+                                max-size="10"
+                                ng-model="vm.currentPagePurchaseQty"
+                                items-per-page="vm.itemsPerPagePurchaseQty"
+                                class="pagination-m"
+                                previous-text="&lsaquo;"
+                                next-text="&rsaquo;"
+                                first-text="&laquo;"
+                                last-text="&raquo;"
+                                ng-change="vm.pagePurchaseQtyChanged()">
+                            </ul>
+                        </nav>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+    </uib-tab>
+
+
+    <uib-tab heading="身型資料">
+
+        <div class="panel-body">
+            <div class="card card-header bg-white">
+                <div class="row" style="font-size: 17px;">
+                    <div class="col-12">
+                        <div class="row">
+                            <h3 class="text-center col-12">身型資料</h3>
+                            <h4 class="text-center col-12">最後更新時間{{vm.userClothingSize.latestUpdateOn ? (vm.userClothingSize.latestUpdateOn  | toRocTimeFormat: 'DateTime') : ' 尚未更新'}}</h4>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身高</th>
+                                    <th class="text-center">體重</th>
+                                    <th class="text-center">腰圍</th>
+                                    <th class="text-center">鞋號</th>
+                                    <th class="text-center">頭圍</th>
+                                    <th class="text-center">勃圍</th>
+                                    <th class="text-center">袖長</th>
+                                    <th class="text-center">臀圍</th>
+                                    <th class="text-center">腿圍</th>
+                                    <th class="text-center">褲長</th>
+                                </tr>
+                            </thead>
+                            <tbody ng-show="vm.isLoading">
+                                <tr>
+                                    <td colspan="20" class="text-center">載入中 ... </td>
+                                </tr>
+                            </tbody>
+                            <tbody ng-show="!vm.isLoading">
+                                <tr ng-if="vm.userClothingSize == null"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr>
+                                    <td class="text-center">{{vm.userClothingSize.height}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.weight}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.waist}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.shoe}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.head}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.neck}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.sleeve}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.hip}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.thigh}}</td>
+                                    <td class="text-center">{{vm.userClothingSize.inseam}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="panel-body">
+            <div class="card card-header bg-white">
+                <div class="row" style="font-size: 17px;">
+                    <div class="col-md-6">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>外套</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身形類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.userExClothingSize, 4).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.userExClothingSize, 4)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>上身</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身形類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.userExClothingSize, 2).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.userExClothingSize, 2)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="panel-body">
+            <div class="card card-header bg-white">
+                <div class="row" style="font-size: 17px;">
+                    <div class="col-md-6">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>下身</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身形類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.userExClothingSize, 3).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.userExClothingSize, 3)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>其它</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身形類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.userExClothingSize, 5).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.userExClothingSize, 5)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </uib-tab>
+
+    <uib-tab  heading="代領人設定">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">常用代領人</h3>
+            </div>
+            <div class="panel-body">
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th class="text-center">No.</th>
+                            <th class="text-center">國軍個人代碼</th>
+                            <th class="text-center">暱稱</th>
+                            <th class="text-center">手機號碼</th>
+                        </tr>
+                    </thead>
+                    <tbody ng-show="vm.isLoading">
+                        <tr>
+                            <td colspan="20" class="text-center">載入中 ... </td>
+                        </tr>
+                    </tbody>
+                    <tbody ng-show="!vm.isLoading">
+                        <tr ng-if="vm.agentList.length == null"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-repeat="agent in vm.agentList">
+                            <td class="text-center">{{$index + 1}}</td>
+                            <td class="text-center">{{agent.militaryNumber}}</td>
+                            <td class="text-center">{{agent.name}}</td>
+                            <td class="text-center">{{agent.phoneNumber}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">待回覆訊息</h3>
+            </div>
+            <div class="panel-body">
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th class="text-center">No.</th>
+                            <th class="text-center">國軍個人代碼</th>
+                            <th class="text-center">暱稱</th>
+                            <th class="text-center">手機號碼</th>
+                        </tr>
+                    </thead>
+                    <tbody ng-show="vm.isLoading">
+                        <tr>
+                            <td colspan="20" class="text-center">載入中 ... </td>
+                        </tr>
+                    </tbody>
+                    <tbody ng-show="!vm.isLoading">
+                        <tr ng-if="vm.agentRequestList.length == null"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-repeat="request in vm.agentRequestList">
+                            <td class="text-center">{{$index + 1}}</td>
+                            <td class="text-center">{{request.settingMilitaryNumber}}</td>
+                            <td class="text-center">{{request.settingNickName}}</td>
+                            <td class="text-center">{{request.settingPhoneNumber}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">已接受代領人紀錄</h3>
+            </div>
+            <div class="panel-body">
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th class="text-center">No.</th>
+                            <th class="text-center">國軍個人代碼</th>
+                            <th class="text-center">暱稱</th>
+                            <th class="text-center">手機號碼</th>
+                        </tr>
+                    </thead>
+                    <tbody ng-show="vm.isLoading">
+                        <tr>
+                            <td colspan="20" class="text-center">載入中 ... </td>
+                        </tr>
+                    </tbody>
+                    <tbody ng-show="!vm.isLoading">
+                        <tr ng-if="vm.acceptList.length == null"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-repeat="accept in vm.acceptList">
+                            <td class="text-center">{{$index + 1}}</td>
+                            <td class="text-center">{{accept.settingMilitaryNumber}}</td>
+                            <td class="text-center">{{accept.settingNickName}}</td>
+                            <td class="text-center">{{accept.settingPhoneNumber}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </uib-tab>
+
+    <uib-tab heading="常用收件地址">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center">No.</th>
+                    <th class="text-center">收件人姓名</th>
+                    <th class="text-center">收件人手機</th>
+                    <th class="text-center">收件人地址</th>
+                </tr>
+            </thead>
+            <tbody ng-show="vm.isLoading">
+                <tr>
+                    <td colspan="20" class="text-center">載入中 ... </td>
+                </tr>
+            </tbody>
+            <tbody ng-show="!vm.isLoading">
+                <tr ng-if="vm.commonAddress.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-repeat="address in vm.commonAddress">
+                    <td class="text-center">{{$index + 1}}</td>
+                    <td class="text-center">{{address.contactName}}</td>
+                    <td class="text-center">{{address.phone}}</td>
+                    <td class="text-center">{{address.city+address.area+address.addressLine1}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </uib-tab>
+
+    <uib-tab ng-if="vm.userDetail.memberType != 3" heading="眷屬設定">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center">No.</th>
+                    <th class="text-center">眷屬關係</th>
+                    <th class="text-center">個人代碼</th>
+                    <th class="text-center">姓名</th>
+                    <th class="text-center">手機號碼</th>
+                    <th class="text-center">電子信箱</th>
+                    <th class="text-center">註冊時間</th>
+                </tr>
+            </thead>
+
+            <tbody ng-show="vm.isLoading">
+                <tr>
+                    <td colspan="20" class="text-center">載入中 ... </td>
+                </tr>
+            </tbody>
+            <tbody ng-show="!vm.isLoading">
+                <tr ng-if="vm.userFamily.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-repeat="user in vm.userFamily">
+                    <td class="text-center">{{$index + 1}}</td>
+                    <td class="text-center">{{user.relationship}}</td>
+                    <td class="text-center">{{user.militaryNumber}}</td>
+                    <td class="text-center">{{user.name}}</td>
+                    <td class="text-center">{{user.phone}}</td>
+                    <td class="text-center">{{user.email}}</td>
+                    <td class="text-center">{{user.registrationTime ? (user.registrationTime  | toRocTimeFormat: 'DateTime') : ' 尚未註冊'}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </uib-tab>
+
+    <uib-tab heading="備註紀錄" ng-if="vm.isShowPsersonDetail">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center">No.</th>
+                    <th class="text-center col-md-1">類型</th>
+                    <th class="text-center col-md">備註內容</th>
+                    <th class="text-center col-md-1">建立時間</th>
+                    <th class="text-center col-md-1">建立人</th>
+                </tr>
+            </thead>
+
+            <tbody ng-show="vm.isLoading">
+                <tr>
+                    <td colspan="5" class="text-center">載入中 ... </td>
+                </tr>
+            </tbody>
+            <tbody ng-show="!vm.isLoading">
+                <tr ng-if="vm.userRemarkList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-repeat="item in vm.userRemarkList">
+                    <td class="text-center">{{$index + 1}}</td>
+                    <td class="text-center col-md-1">{{item.type}}</td>
+                    <td class=" col-md">{{item.content}}</td>
+                    <td class="text-center col-md-1">{{(item.createdOn | toRocTimeFormat: 'DateTime') || '(無)'}}</td>
+                    <td class="text-center col-md-1">{{item.createdName}}</td>
+                </tr>
+            </tbody>
+            <tfoot ng-show="vm.userRemarkList.length > 0">
+                <tr>
+                    <!-- 顯示分頁控制按鈕 -->
+                    <td class="text-center" colspan="20">
+                        <nav>
+                            查詢結果共 {{vm.totalRecordsRemark}} 筆，共 {{vm.totalPagesRemark}} 頁 &nbsp;&nbsp;&nbsp;
+                            <ul uib-pagination
+                                boundary-links="true"
+                                boundary-link-numbers="true"
+                                total-items="vm.totalRecordsRemark"
+                                max-size="10"
+                                ng-model="vm.currentPageRemark"
+                                items-per-page="vm.itemsPerPageRemark"
+                                class="pagination-m"
+                                previous-text="&lsaquo;"
+                                next-text="&rsaquo;"
+                                first-text="&laquo;"
+                                last-text="&raquo;"
+                                ng-change="vm.pageChangedUserRemark()">
+                            </ul>
+                        </nav>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+    </uib-tab>
+
+    <uib-tab heading="專案異動紀錄" ng-if="vm.isShowPsersonDetail && vm.userSpecialAdjList.length != 0">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center col-md-1">建立時間</th>
+                    <th class="text-center col-md-1">年度</th>
+                    <th class="text-center col-md-1">類型</th>
+                    <th class="text-center col-md-1">總異動點數</th>
+                    <th class="text-center col-md-1">已異動點數</th>
+                    <th class="text-center col-md-1">剩餘未異動點數</th>
+                    <th class="text-center col-md-1">執行狀態</th>
+                    <th class="text-center col-md-1">建立人</th>
+                </tr>
+            </thead>
+
+            <tbody ng-show="vm.isLoading">
+                <tr>
+                    <td colspan="5" class="text-center">載入中 ... </td>
+                </tr>
+            </tbody>
+            <tbody ng-show="!vm.isLoading">
+                <tr ng-if="vm.userSpecialAdjList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-repeat="item in vm.userSpecialAdjList">
+                    <td class="text-center col-md-1">{{(item.createdOn | toRocTimeFormat: 'DateTime') || '(無)'}}</td>
+                    <td class="text-center col-md-1">{{item.pointsYear}}</td>
+                    <td class="text-center col-md-1">{{item.type}}</td>
+                    <td class="text-center col-md-1">{{item.adjustmentPoints | toThousandSeparatorFormat}}</td>
+                    <td class="text-center col-md-1">{{item.usedPoints | toThousandSeparatorFormat}}</td>
+                    <td class="text-center col-md-1">{{item.remainPoints | toThousandSeparatorFormat}}</td>
+                    <td class="text-center col-md-1">{{item.executeStatus}}</td>
+                    <td class="text-center col-md-1">{{item.createdName}}</td>
+                </tr>
+            </tbody>
+            <tfoot ng-show="vm.userSpecialAdjList.length > 0">
+                <tr>
+                    <!-- 顯示分頁控制按鈕 -->
+                    <td class="text-center" colspan="20">
+                        <nav>
+                            查詢結果共 {{vm.totalRecordsSpecialAdj}} 筆，共 {{vm.totalPagesSpecialAdj}} 頁 &nbsp;&nbsp;&nbsp;
+                            <ul uib-pagination
+                                boundary-links="true"
+                                boundary-link-numbers="true"
+                                total-items="vm.totalRecordsSpecialAdj"
+                                max-size="10"
+                                ng-model="vm.currentPageSpecialAdj"
+                                items-per-page="vm.itemsPerPageSpecialAdj"
+                                class="pagination-m"
+                                previous-text="&lsaquo;"
+                                next-text="&rsaquo;"
+                                first-text="&laquo;"
+                                last-text="&raquo;"
+                                ng-change="vm.pageChangedUserSpecialAdj()">
+                            </ul>
+                        </nav>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+    </uib-tab>
+
+</uib-tabset>
+
+<div class="ng-scope text-right">
+    <button ui-sref="user-list" class="btn btn-default ng-binding">返回</button>
+</div>
+
+<div class="modal fade" id="BonusModal" tabindex="-1" aria-labelledby="BonusModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="BonusModalLabel"><b>紅利點數異動</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group-message row">
+                        <label for="AdjustmentType" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" " style="margin-top: 7px;">異動類別</label>
+                        <div class="col-md-5 col-lg-5 col-xs-5">
+                            <select class="form-control" id="AdjustmentType">
+                                <option value="0">請選擇</option>
+                                <option value="1">發放紅利點數</option>
+                                <option value="2">收回紅利點數</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group-message row" style="margin-top: 7px;">
+                        <label for="AdjustmentBonus" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" " style="margin-top: 7px;">異動點數</label>
+                        <div class="col-md-5 col-lg-5 col-xs-5">
+                            <input type="text" id="AdjustmentBonus" class="form-control" maxlength="10" />
+                            <span>(剩餘紅利點數:{{vm.userDetail.availableBonus}})</span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.saveBonusAdjustment()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="ChagnePhoneNumberModal" tabindex="-1" aria-labelledby="ChagnePhoneNumberModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="ChagnePhoneNumberModalLabel"><b>變更電話號碼</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group-message row">
+                        <label for="NewPhoneNumber" class="col-form-label col-md-3 col-lg-3 col-xs-3 text-right" " style="margin-top: 7px;">新手機號碼</label>
+                        <div class="col-md-5 col-lg-5 col-xs-5">
+                            <input type="text" id="NewPhoneNumber" class="form-control" maxlength="10" />
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.changePhoneNumber()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="OrderNoList" tabindex="-1" aria-labelledby="remarksModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="snNo">{{vm.sn}}：{{vm.snname}}</h4>
+            </div>
+            <div class="modal-body">
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th class="text-center">No</th>
+                            <th class="text-center">訂單編號</th>
+                            <th class="text-center">數量</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr ng-if="vm.orderNoList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-else ng-repeat="item in vm.orderNoList">
+                            <td class="text-center">{{ $index + 1 }}</td>
+                            <td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: item.orderNo })">{{item.orderNo}}</a></td>
+                            <td class="text-center">{{item.quantity}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="VoucherModal" tabindex="-1" aria-labelledby="VoucherModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="modal-title" id="VoucherModalLabel"><b>購物金異動</b></h4>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group-message row" >
+                        <label for="AdjustmentType" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" style="margin-top: 7px;">異動類別</label>
+                        <div class="col-md-5 col-lg-5 col-xs-5">
+                            <select class="form-control" id="AdjustmentTypeVoucher">
+                                <option value="0">請選擇</option>
+                                <option value="1">發放購物金</option>
+                                <option value="2">收回購物金</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group-message row" style="margin-top: 7px;">
+                        <label for="AdjustmentVoucher" class="col-form-label col-md-2 col-lg-2 col-xs-2 text-right" style="margin-top: 7px;">異動點數</label>
+                        <div class="col-md-5 col-lg-5 col-xs-5">
+                            <input type="text" id="AdjustmentVoucher" class="form-control" maxlength="10" />
+                            <span>(剩餘購物金:{{vm.userDetail.availableVoucher}})</span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.saveVoucherAdjustment()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<style>
+    @media (min-width: 400px) {
+        .padding-bottom-15 {
+            padding-bottom: 15px;
+        }
+    }
+
+    .btn-bonus {
+        width: 110px;
+        margin-left: 2px;
+        margin-bottom: 10px;
+        margin-top: -9px;
+    }
+</style>

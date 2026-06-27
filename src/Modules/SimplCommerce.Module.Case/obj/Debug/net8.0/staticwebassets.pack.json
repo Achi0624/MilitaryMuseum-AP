@@ -1,0 +1,69 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-category\\case-category-list.html",
+      "PackagePath": "staticwebassets\\admin\\case-category\\case-category-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-category\\case-category-list.js",
+      "PackagePath": "staticwebassets\\admin\\case-category\\case-category-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-category\\case-category-service.js",
+      "PackagePath": "staticwebassets\\admin\\case-category\\case-category-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-list\\case-detail.html",
+      "PackagePath": "staticwebassets\\admin\\case-list\\case-detail.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-list\\case-detail.js",
+      "PackagePath": "staticwebassets\\admin\\case-list\\case-detail.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-list\\case-list-list.html",
+      "PackagePath": "staticwebassets\\admin\\case-list\\case-list-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-list\\case-list-list.js",
+      "PackagePath": "staticwebassets\\admin\\case-list\\case-list-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-list\\case-list-service.js",
+      "PackagePath": "staticwebassets\\admin\\case-list\\case-list-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-predefined-message\\case-predefinedMessage-list.html",
+      "PackagePath": "staticwebassets\\admin\\case-predefined-message\\case-predefinedMessage-list.html"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-predefined-message\\case-predefinedMessage-list.js",
+      "PackagePath": "staticwebassets\\admin\\case-predefined-message\\case-predefinedMessage-list.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case-predefined-message\\case-predefinedMessage-service.js",
+      "PackagePath": "staticwebassets\\admin\\case-predefined-message\\case-predefinedMessage-service.js"
+    },
+    {
+      "Id": "D:\\CSharpDev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.Case\\wwwroot\\admin\\case.module.js",
+      "PackagePath": "staticwebassets\\admin\\case.module.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SimplCommerce.Module.Case.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SimplCommerce.Module.Case.props",
+      "PackagePath": "build\\SimplCommerce.Module.Case.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SimplCommerce.Module.Case.props",
+      "PackagePath": "buildMultiTargeting\\SimplCommerce.Module.Case.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SimplCommerce.Module.Case.props",
+      "PackagePath": "buildTransitive\\SimplCommerce.Module.Case.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

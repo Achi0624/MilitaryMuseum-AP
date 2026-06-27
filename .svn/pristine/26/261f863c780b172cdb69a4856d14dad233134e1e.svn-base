@@ -1,0 +1,302 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>量身時段設定-{{ vm.pc.pC_TypeName}}-{{ vm.pc.pC_Name}}</h2>
+        </div>
+        <div class="col-md-4 text-center">
+            <button ng-click="vm.goBack()"><h4>返回</h4></button>
+        </div>
+    </div>
+</div>
+<div id='calendar' style="max-width: 950px; margin: 0 auto;"></div>
+
+<div class="modal fade" id="createModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">批次新增</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="Startdate" class="col-form-label text-center"><strong style="color:red">*</strong>開始日期</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="StartDate" datetime-picker="yyyy/MM/dd" ng-model="vm.item.Startdate" is-open="vm.datePickerPublishStart.open" datepicker-options="vm.datePickerPublishStart.datepickerOptions" enable-time="false" button-bar="vm.datePickerPublishStart.buttonBar" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'datePickerPublishStart')"><i class="fa fa-calendar"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="Enddate" class="col-form-label text-center"><strong style="color:red">*</strong>結束日期</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="EndDate" datetime-picker="yyyy/MM/dd" ng-model="vm.item.Enddate" is-open="vm.datePickerPublishEnd.open" datepicker-options="vm.datePickerPublishEnd.datepickerOptions" enable-time="false" button-bar="vm.datePickerPublishEnd.buttonBar" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'datePickerPublishEnd')"><i class="fa fa-calendar"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="dayOfWeek" class="col-form-label"><strong style="color:red">*</strong>星期</label>
+                        <div class="checkbox">
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek[]" value="1" checked />星期一
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek[]" value="2" checked />星期二
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek[]" value="3" checked />星期三
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek[]" value="4" checked />星期四
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek[]" value="5" checked />星期五
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek[]" value="6" />星期六
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek[]" value="0" />星期日
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="startTime" class="col-form-label"><strong style="color:red">*</strong>開始時間</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="StartTime" datetime-picker="HH:mm" ng-model="vm.temp.startTime" is-open="vm.timePickerPublishStart.open" datepicker-options="vm.timePickerPublishStart.datepickerOptions" enable-date="false" button-bar="vm.timePickerPublishStart.buttonBar" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'timePickerPublishStart')"><i class="fa fa-clock-o "></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="endTime" class="col-form-label"><strong style="color:red">*</strong>結束時間</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="EndTime" datetime-picker="HH:mm" ng-model="vm.temp.endTime" is-open="vm.timePickerPublishEnd.open" timepicker-options="vm.timePickerPublishEnd.timepickerOptions" enable-date="false" button-bar="vm.timePickerPublishEnd.buttonBar" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'timePickerPublishEnd')"><i class="fa fa-clock-o"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group" id="location">
+                        <label for="pC_MMId" class="col-form-label"><strong style="color:red">*</strong>服務地點</label>
+                        <select id="pC_MMId" ng-model="vm.temp.location" ng-options="location.id as location.name for location in vm.pc.locations" class="form-control">
+                            <option value="">請選擇</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="maximumQty" class="col-form-label"><strong style="color:red">*</strong>預約人數上限</label>
+                                <input type="number" class="form-control" id="maximumQty" ng-model="vm.temp.maximumQty" min="0" >
+                            </div>
+                            <div class="col-md-6">
+                                <label class="col-form-label" style="height:15px; "></label>
+                                <div style="text-align:left;">
+                                    <button ng-click="vm.addTimeLocation()" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span>新增時段</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <table class="table table-striped" ng-show="vm.timeLocation.length > 0">
+                        <thead>
+                            <tr>
+                                <th class="text-center">開始時間</th>
+                                <th class="text-center">結束時間</th>
+                                <th ng-show="vm.pc.pC_Type == 3" class="text-center">服務地點</th>
+                                <th class="text-center">人數上限</th>
+                                <th class="text-center">功能</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr ng-repeat="tl in vm.timeLocation">
+                                <td class="text-center">{{ tl.StartTime }}</td>
+                                <td class="text-center">{{ tl.EndTime }}</td>
+                                <td ng-show="vm.pc.pC_Type == 3" class="text-center">{{ tl.LocationName }}</td>
+                                <td class="text-center">{{ tl.MaximumQty }}</td>
+                                <td class="text-center"><button ng-click="vm.deleteTimeLocation($index)" class="btn btn-danger btn-xs delete"> <span class="glyphicon glyphicon-remove"></span></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.saveMeasure()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="editModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">編輯</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-2">
+                                <label for="StartDate1" class="col-form-label">日期</label>
+                            </div>
+                            <div class="col-md-8">
+                                <label id="StartDate1" for="Startdate" class="col-form-label"></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="startTime" class="col-form-label">開始時間</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="StartTime1" datetime-picker="HH:mm" ng-model="vm.item.startTime" is-open="vm.timePickerPublishStart.open" timepicker-options="vm.timePickerPublishStart.timepickerOptions" enable-date="false" button-bar="vm.timePickerPublishStart.buttonBar" ng-disabled="vm.item.reservationQty > 0" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'timePickerPublishStart')" ng-disabled="vm.item.reservationQty > 0"><i class="fa fa-clock-o "></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="endTime" class="col-form-label" style="vertical-align:middle;">結束時間</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="EndTime1" datetime-picker="HH:mm" ng-model="vm.item.endTime" is-open="vm.timePickerPublishEnd.open" timepicker-options="vm.timePickerPublishEnd.timepickerOptions" enable-date="false" button-bar="vm.timePickerPublishEnd.buttonBar" ng-disabled="vm.item.reservationQty > 0" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'timePickerPublishEnd')" ng-disabled="vm.item.reservationQty > 0"><i class="fa fa-clock-o"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group" id="location" ng-show="vm.pc.pC_Type == 3">
+                        <label for="pC_MMId" class="col-form-label">服務地點</label>
+                        <select id="pC_MMId" ng-model="vm.item.pC_MMLId" ng-options="location.id as location.name for location in vm.pc.locations" class="form-control">
+                            <option value="">請選擇</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <label for="ReservationQty" class="col-form-label">已預約人數</label>
+                            </div>
+                            <div class="col-md-8">
+                                <label id="ReservationQty" for="Startdate" class="col-form-label"></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="maximumQty" class="col-form-label">預約人數上限</label>
+                        <input type="number" class="form-control" id="maximumQty1" ng-model="vm.item.maximumQty" value="{{vm.item.maximumQty}}">
+                    </div>
+                    <input type="hidden" ng-model="vm.pc.id" value="{{vm.pc.id}}" />
+                    <input type="hidden" ng-model="vm.item.id" id="rsId" value="{{vm.item.id}}" />
+                </form>
+                <div class="form-group" ng-show="vm.orderNoList.length > 0">
+                    <label for="maximumQty" class="col-form-label">相關訂單編號</label>
+                    <div ng-repeat="order in vm.orderNoList">
+                        <a target="_blank" ui-sref="order-detail({orderNo: order})">{{ order }}</a>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="row">
+                    <div class="col-md-4" style="text-align:left">
+                        <button ng-click="vm.deleteMeasure()" type="button" class="btn btn-danger" ng-disabled="vm.item.reservationQty > 0">刪除</button>
+                    </div>
+                    <div class="col-md-8 text-right">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                        <button ng-click="vm.editMeasure()" type="button" class="btn btn-primary">儲存</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">批次刪除</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="Startdate" class="col-form-label text-center"><strong style="color:red">*</strong>開始日期</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="StartDate2" datetime-picker="yyyy/MM/dd" ng-model="vm.item.Startdate" is-open="vm.datePickerPublishStart.open" datepicker-options="vm.datePickerPublishStart.datepickerOptions" enable-time="false" button-bar="vm.datePickerPublishStart.buttonBar" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'datePickerPublishStart')"><i class="fa fa-calendar"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="Enddate" class="col-form-label text-center"><strong style="color:red">*</strong>結束日期</label>
+                                <p class="input-group">
+                                    <input type="text" class="form-control" id="EndDate2" datetime-picker="yyyy/MM/dd" ng-model="vm.item.Enddate" is-open="vm.datePickerPublishEnd.open" datepicker-options="vm.datePickerPublishEnd.datepickerOptions" enable-time="false" button-bar="vm.datePickerPublishEnd.buttonBar" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'datePickerPublishEnd')"><i class="fa fa-calendar"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="dayOfWeek" class="col-form-label"><strong style="color:red">*</strong>星期</label>
+                        <div class="checkbox">
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek2" value="1" checked />星期一
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek2" value="2" checked />星期二
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek2" value="3" checked />星期三
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek2" value="4" checked />星期四
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek2" value="5" checked />星期五
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek2" value="6" />星期六
+                            </label>
+                            <label style="margin:0 5px">
+                                <input type="checkbox" name="dayOfWeek2" value="0" />星期日
+                            </label>
+                        </div>
+                    </div>
+                    <label style="margin:0 5px">注意：僅刪除未被預約的量身時段</label>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.batchDeleteMeasure()" type="button" class="btn btn-danger">刪除</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+

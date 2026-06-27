@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CasePredefinedMessage\\wwwroot\\admin\\case-predefined-message\\case-predefinedMessage-list.html",
+      "PackagePath": "staticwebassets\\admin\\case-predefined-message\\case-predefinedMessage-list.html"
+    },
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CasePredefinedMessage\\wwwroot\\admin\\case-predefined-message\\case-predefinedMessage-list.js",
+      "PackagePath": "staticwebassets\\admin\\case-predefined-message\\case-predefinedMessage-list.js"
+    },
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CasePredefinedMessage\\wwwroot\\admin\\case-predefined-message\\case-predefinedMessage-service.js",
+      "PackagePath": "staticwebassets\\admin\\case-predefined-message\\case-predefinedMessage-service.js"
+    },
+    {
+      "Id": "D:\\C#Dev\\MilitaryMus-AP\\src\\Modules\\SimplCommerce.Module.CasePredefinedMessage\\wwwroot\\admin\\casepredefinedmessage.module.js",
+      "PackagePath": "staticwebassets\\admin\\casepredefinedmessage.module.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SimplCommerce.Module.CasePredefinedMessage.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SimplCommerce.Module.CasePredefinedMessage.props",
+      "PackagePath": "build\\SimplCommerce.Module.CasePredefinedMessage.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SimplCommerce.Module.CasePredefinedMessage.props",
+      "PackagePath": "buildMultiTargeting\\SimplCommerce.Module.CasePredefinedMessage.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SimplCommerce.Module.CasePredefinedMessage.props",
+      "PackagePath": "buildTransitive\\SimplCommerce.Module.CasePredefinedMessage.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

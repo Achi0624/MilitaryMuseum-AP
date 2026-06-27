@@ -1,0 +1,19 @@
+[
+  {
+    "outputFileName": "wwwroot/admin/faq.min.js",
+    "inputFiles": [
+      "wwwroot/admin/faq.module.js",
+      "wwwroot/admin/faq-categories/faq-category-service.js",
+      "wwwroot/admin/faq-categories/faq-category-list.js",
+      "wwwroot/admin/faq-categories/faq-category-form.js",
+      "wwwroot/admin/faq-items/faq-item-service.js",
+      "wwwroot/admin/faq-items/faq-item-list.js",
+      "wwwroot/admin/faq-items/faq-item-form.js"
+    ],
+    "minify": {
+      "enabled": true,
+      "renameLocals": true
+    },
+    "sourceMap": false
+  }
+]

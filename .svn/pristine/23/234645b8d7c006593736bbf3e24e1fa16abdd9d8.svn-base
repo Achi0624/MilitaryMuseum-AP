@@ -1,0 +1,1089 @@
+﻿<div class="page-header">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <h2>訂單明細: {{vm.orderNo}}</h2>
+        </div>
+        <div class="col-md-6 d-flex text-right">
+            <button ng-if="vm.isShowReturnOrderCancelButton" class="btn btn-primary ml-2 mb-1" id="returnOrderCancelButton" ng-click="vm.cancelOrder()">取消退貨單</button>
+            <button ng-if="vm.resultData.order.transactionType == 1 && vm.resultData.order.orderSource == 1 && vm.resultData.returnList.length > 0  && vm.resultData.order.orderStatus > 110 && vm.resultData.order.orderStatus < 192"
+                    class="btn btn-primary ml-2 mb-1" id="returnOrderButton" ng-click="vm.returnOrder()">
+                建立退貨單
+            </button>
+            <button ng-if="vm.fun8 && [100,101,102,190,192,200,230,290,300,390].indexOf(vm.resultData.order.orderStatus) === -1" 
+                    class="btn btn-primary mb-1" ng-click="vm.updateLogisticsStatusCode()">
+                更新訂單狀態
+            </button>
+            <button ng-if="vm.fun4 && (vm.resultData.order.transactionType == 1 || vm.resultData.order.transactionType == 3) && vm.resultData.order.orderType == 2 && vm.isEditMeasureData == false && vm.resultData.order.isCurrentSize != true && (vm.resultData.order.orderStatus == 101 || vm.resultData.order.orderStatus == 301) && vm.resultData.order.measurementsDataConfirmStatus != 2"
+                    class="btn btn-primary ml-2 mb-1" id="updateMeasure" ng-click="vm.activeTab = 1;vm.isEditMeasureData = true ">
+                更新量身資訊
+            </button>
+            <button ng-if="vm.fun4 && (vm.resultData.order.transactionType == 1 || vm.resultData.order.transactionType == 3) && vm.resultData.order.orderType == 2 && vm.isEditMeasureData == true"
+                    class="btn btn-primary ml-2 mb-1" id="updateMeasureData" ng-click="vm.submitMeasure(); vm.activeTab = 1;vm.isEditMeasureData = true ">
+                送出量身資訊
+            </button>
+            <button ng-if="vm.fun4 && (vm.resultData.order.transactionType == 1 || vm.resultData.order.transactionType == 3) && vm.resultData.order.orderType == 2 && vm.isEditMeasureData == true"
+                    class="btn btn-default ml-2 mb-1" ng-click="vm.cancelEdit();vm.activeTab = 1;vm.isEditMeasureData = false; vm.cancelEdit(); ">
+                取消
+            </button>
+        </div>
+    </div>
+</div>
+
+<uib-tabset active="vm.activeTab">
+    <uib-tab heading="訂單資訊">
+        <div class="panel panel-default">
+            <div class="panel-body">
+                <div class="card card-header bg-white">
+                    <div class="row" style="font-size: 17px;">
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單編號</p>
+                                <p class="col-lg-7 col-xs-5" id="orderNo">{{vm.resultData.order.orderNo}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">成立時間</p>
+                                <p class="col-lg-7 col-xs-5">{{(vm.resultData.order.createdOn | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單狀態</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.orderConverter.orderStatusToMsg(vm.resultData.order.orderStatus)}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">個人代碼</p>
+                                <p class="col-lg-7 col-xs-5">
+                                    <a ng-if="vm.resultData.userInfo.militaryNumber" target="_blank" ui-sref="user-detail({id: vm.resultData.userInfo.id })">
+                                        {{ vm.resultData.userInfo.militaryNumber }}
+                                    </a>
+                                    <span ng-if="!vm.resultData.userInfo.militaryNumber">(無)</span>
+                                </p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">會員手機</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.userInfo.phoneNumber || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">Email</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.userInfo.email}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">是否VIP</p>
+                                <p class="col-lg-7 col-xs-7">{{vm.resultData.userInfo.isVip ? '是' : '否'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">是否為教育部教官</p>
+                                <p class="col-lg-7 col-xs-7">{{vm.resultData.userInfo.isInstructor ? '是' : '否'}}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單來源</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.orderConverter.orderSourceToMsg(vm.resultData.order.orderSource)}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">POS訂單門市編號</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.orderConverter.orderPhysicalChannelToMsg(vm.resultData.order.posStoreNo) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單交易類別</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.orderConverter.orderTransactionTypeToMsg(vm.resultData.order.transactionType) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">原訂單編號</p>
+                                <p class="col-lg-7 col-xs-5">
+                                    <a ng-if="vm.resultData.order.originalEcOrderNo" target="_blank" ui-sref="order-detail({orderNo: vm.resultData.order.originalEcOrderNo })">
+                                        {{ vm.resultData.order.originalEcOrderNo }}
+                                    </a>
+                                    <span ng-if="!vm.resultData.order.originalEcOrderNo">(無)</span>
+                                </p>
+
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單類別</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.orderConverter.orderTypeToMsg(vm.resultData.order.orderType) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">預購商品預計出貨日期</p>
+                                <p class="col-lg-7 col-xs-5">{{(vm.resultData.order.preOrderShippingDate | toRocTimeFormat : 'Date') || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">最後修改時間</p>
+                                <p class="col-lg-7 col-xs-5">{{(vm.resultData.order.latestUpdatedOn | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-4 col-xs-5">訂單取消時間</p>
+                                <p class="col-lg-8 col-xs-5">{{(vm.resultData.order.cancelTime | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-4 col-xs-5">訂單取消原因</p>
+                                <p class="col-lg-8 col-xs-5">{{vm.resultData.order.cancelReason || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-4 col-xs-5">訂單滿意度評分</p>
+                                <p class="col-lg-8 col-xs-5">{{vm.resultData.order.orderScore || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-4 col-xs-5">訂單滿意度留言</p>
+                                <p class="col-lg-8 col-xs-5">{{vm.resultData.order.orderScoreReason || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-4 col-xs-5">訂單備註</p>
+                                <p class="col-lg-8 col-xs-5">{{vm.resultData.order.orderNote || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12" ng-if="vm.resultData.order.transactionType == 2">
+                                <p class="col-lg-4 col-xs-5">是否同意發票或折讓單代為處理</p>
+                                <p class="col-lg-8 col-xs-5">{{ vm.resultData.order.isAgreeInvoiceHandling === true ? '是' : (vm.resultData.order.isAgreeInvoiceHandling === false ? '否' : '(無)') }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel panel-default">
+            <div class="panel-heading clearfix">
+                <h3 class="panel-title pull-left">物流資訊</h3>
+                <div class="pull-right">
+                    <button class="btn btn-primary mr-2 mb-1"
+                            ng-if="vm.fun6 && vm.resultData.order.orderSource == 1 && vm.resultData.order.transactionType == 1"
+                            ng-click="vm.updateShippingInfo()">
+                        修改配送資訊
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="panel-body">
+                <div class="panel panel-default">
+                    <div class="panel-body">
+                        <div class="card card-header bg-white">
+                            <div class="row" style="font-size: 17px;">
+                                <div class="col-sm-6 col-md-4 padding-bottom-15">
+                                    <div class="col-xs-12">
+                                        <p class="col-lg-3 col-xs-5">配送方式</p>
+                                        <p class="col-lg-9 col-xs-7">{{vm.orderConverter.orderShippingMethodToMsg(vm.resultData.order.shippingMethod)}}</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-6 col-md-4 padding-bottom-15">
+                                    <div class="col-xs-12">
+                                        <p class="col-lg-5 col-xs-5">取貨門市</p>
+                                        <p class="col-lg-7 col-xs-7">{{vm.orderConverter.orderPhysicalChannelToMsg(vm.resultData.order.storeNo) || '(無)'}}</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-6 col-md-4 padding-bottom-15">
+                                    <div class="col-xs-12">
+                                        <p class="col-lg-4 col-xs-5">收件人姓名</p>
+                                        <p class="col-lg-8 col-xs-7">{{vm.resultData.order.receiverName || '(無)'}}</p>
+                                    </div>
+                                    <div class="col-xs-12">
+                                        <p class="col-lg-4 col-xs-5">收件人手機</p>
+                                        <p class="col-lg-8 col-xs-7">{{vm.resultData.order.receiverMobile || '(無)'}}</p>
+                                    </div>
+                                    <div class="col-xs-12">
+                                        <p class="col-lg-4 col-xs-5">收件地址</p>
+                                        <p class="col-lg-8 col-xs-7">{{vm.resultData.order.receiverAddress || '(無)'}}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th class="text-center">物流狀態</th>
+                            <th class="text-center">物流狀態異動時間</th>
+                            <th class="text-center">物流追蹤單據號碼</th>
+                            <th class="text-center">部分出貨原因</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr ng-if="vm.resultData.orderLogisticsDetailList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-else ng-repeat="item in vm.resultData.orderLogisticsDetailList">
+                            <td class="text-center">{{vm.orderConverter.orderStatusToMsg(item.logisticsStatusCode)}}</td>
+                            <td class="text-center">{{item.logisticsTime | toRocTimeFormat: 'DateTime'}}</td>
+                            <td class="text-center">{{item.logisticsTrackingNumber}}</td>
+                            <td class="text-center">{{item.partDeliveryReason}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h3 class="panel-title">商品資訊</h3>
+                    </div>
+                    <div class="col-md-6 text-right">
+                        <button ng-if="vm.fun7 && vm.resultData.order.transactionType == 2 && vm.resultData.order.orderStatus == 230"
+                                class="btn btn-primary ml-2 mb-1" id="returnConfirm" ng-click="vm.returnConfirmModal()">
+                            退款退點
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="panel-body">
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th class="text-center">商品名稱</th>
+                            <th class="text-center">商品條碼</th>
+                            <th class="text-center">商品狀態</th>
+                            <th class="text-center">單一商品售價(含稅)</th>
+                            <th class="text-center">商品數量</th>
+                            <th class="text-center">商品售價(含稅)</th>
+                            <th class="text-center">自費金額(含稅)</th>
+                            <th class="text-center">明細總使用公費點數</th>
+                            <th class="text-center">明細總使用紅利點數</th>
+                            <th class="text-center">明細總使用購物金</th>
+                            <th ng-if="vm.resultData.order.transactionType == 2" class="text-center">退貨原因</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr ng-if="vm.resultData.orderProductDetailList.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                        <tr ng-else ng-repeat="item in vm.resultData.orderProductDetailList">
+                            <td class="text-center">{{item.productName}}</td>
+                            <td class="text-center">
+                                <a ng-if="item.productBarCode" target="_blank" ui-sref="product-edit({id: item.productId})">
+                                    {{ item.productBarCode}}
+                                </a>
+                            </td>
+                            <td class="text-center">{{vm.orderConverter.orderStatusToMsg(item.logisticsStatusCode)}}</td>
+                            <td class="text-center">{{item.salePrice | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{item.saleQuantity | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{item.detailTotalPrice | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{item.detailTotalPayment | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{item.detailTotalMilitaryPoints | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{item.bonus | toThousandSeparatorFormat}}</td>
+                            <td class="text-center">{{item.voucher | toThousandSeparatorFormat}}</td>
+                            <td ng-if="vm.resultData.order.transactionType == 2" class="text-center">{{item.returnReason}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">付款資訊</h3>
+            </div>
+            <div class="panel-body">
+                <div class="card card-header bg-white">
+                    <div class="row" style="font-size: 17px;">
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單商品總自費金額(含稅)</p>
+                                <p class="col-lg-5 col-xs-5">{{(vm.resultData.order.totalPayment | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單商品總使用[公費點數]</p>
+                                <p class="col-lg-5 col-xs-5">{{(vm.resultData.order.totalMilitaryPoints | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單商品總使用[紅利點數]</p>
+                                <p class="col-lg-5 col-xs-5">{{(vm.resultData.order.totalBonusDiscountPrice | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單商品總使用[購物金]</p>
+                                <p class="col-lg-5 col-xs-5">{{(vm.resultData.order.totalVoucherDiscountPrice | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">訂單商品總金額</p>
+                                <p class="col-lg-5 col-xs-5">{{(vm.resultData.order.totalProductAmount | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">運費(自費)</p>
+                                <p class="col-lg-5 col-xs-5">{{(vm.resultData.order.shippingFee | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-3 col-xs-5">付款方式</p>
+                                <p class="col-lg-9 col-xs-5">{{vm.orderConverter.orderPaymentMethodToMsg(vm.resultData.order.paymentMethod)}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-3 col-xs-5">付款時間</p>
+                                <p class="col-lg-9 col-xs-5">{{(vm.resultData.order.paymentTime | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">發票號碼</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.order.invoiceNo || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">發票金額</p>
+                                <p class="col-lg-7 col-xs-5">{{(vm.resultData.order.invoiceAmount | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">開立發票時間</p>
+                                <p class="col-lg-7 col-xs-5">{{(vm.resultData.order.invoiceTime | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">隨機碼</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.order.randomNumber || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">發票類型</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.orderConverter.orderInvoiceTypeToMsg(vm.resultData.order.invoiceType) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">手機載具號碼</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.order.invoiceMobileCarrierNumber || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">捐贈碼</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.order.invoiceDonate || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">發票狀態</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.orderConverter.orderInvoiceStatusToMsg(vm.resultData.order.invoiceStatus) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">發票作廢時間</p>
+                                <p class="col-lg-7 col-xs-5">{{(vm.resultData.order.invalidTime == null || vm.resultData.order.invalidTime === '1900-01-01T00:00:00') ? '(無)' : (vm.resultData.order.invalidTime | toRocTimeFormat: 'DateTime')}}</p>
+
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">發票折讓剩餘金額</p>
+                                <p class="col-lg-7 col-xs-5">{{(vm.resultData.order.remainAllowanceAmt | toThousandSeparatorFormat) || '(無)'}}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </uib-tab>
+
+    <uib-tab heading="量身資訊" ng-if="vm.resultData.order.orderType == 2">
+        <div class="panel panel-default">
+            <div class="panel-body">
+                <div class="card card-header bg-white">
+                    <div class="row" style="font-size: 17px;">
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">是否沿用當前身型資料</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.order.isCurrentSize ? '是' : '否'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-5 col-xs-5">是否已量身</p>
+                                <p class="col-lg-7 col-xs-5">{{vm.resultData.order.isMeasured == null ? '非量身訂單' : (vm.resultData.order.isMeasured ? '是' : '否')}}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-3 col-xs-5">量身預約門市</p>
+                                <p class="col-lg-9 col-xs-5">{{(vm.orderConverter.orderPhysicalChannelToMsg(vm.resultData.order.measurementsStoreNo)) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-3 col-xs-5">量身預約時間</p>
+                                <p class="col-lg-9 col-xs-5">{{(vm.resultData.order.reservationTime | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-3 col-xs-5">量身時間</p>
+                                <p class="col-lg-9 col-xs-5">{{(vm.resultData.order.measurementsTime | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-4 padding-bottom-15">
+                            <div class="col-xs-12">
+                                <p class="col-lg-3 col-xs-5">量身確認狀態</p>
+                                <p class="col-lg-9 col-xs-5">{{vm.orderConverter.orderMeasurementsDataConfirmStatusToMsg(vm.resultData.order.measurementsDataConfirmStatus) || '(無)'}}</p>
+                            </div>
+                            <div class="col-xs-12">
+                                <p class="col-lg-3 col-xs-5">量身確認時間</p>
+                                <p class="col-lg-9 col-xs-5">{{(vm.resultData.order.measurementsDataConfirmTime | toRocTimeFormat: 'DateTime') || '(無)'}}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel-body">
+            <div class="card card-header bg-white">
+                
+                <div class="row" style="font-size: 17px;" ">
+                    <div class="col-12" ng-if="vm.isEditMeasureData">
+                        <div class="row">
+                            <h3 class="text-center col-12">身型資料</h3>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身高</th>
+                                    <th class="text-center">體重</th>
+                                    <th class="text-center">腰圍</th>
+                                    <th class="text-center">鞋號</th>
+                                    <th class="text-center">頭圍</th>
+                                    <th class="text-center">勃圍</th>
+                                    <th class="text-center">袖長</th>
+                                    <th class="text-center">臀圍</th>
+                                    <th class="text-center">腿圍</th>
+                                    <th class="text-center">褲長</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Height" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Weight" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Waist" />
+                                    <td class="text-center"><input type="text" class="form-control" ng-model="vm.measurements.Shoe" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Head" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Neck" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Sleeve" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Hip" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Thigh" />
+                                    <td class="text-center"><input type="number" class="form-control" ng-model="vm.measurements.Inseam" />
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="col-md-6 " ng-if="!vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>外套</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 4).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 4)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="col-md-6" ng-if="vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>外套</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-repeat="field in ['套量服尺碼','肩寬','胸圍','上衣中腰','袖長','袖長位置','衣長','手臂圍','袖衫修圓','加領省','口袋高度','開衩']">
+                                    <td class="text-center col-md-2">{{ field }}</td>
+                                    <td class="text-center col-md-3"><input type="text" class="form-control" ng-model="vm.measureData.coat[field]" /></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="col-md-6" ng-if="!vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>上身</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 2).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 2)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="col-md-6" ng-if="vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>上身</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-repeat="field in ['領圍','肩寬','胸圍','上衣中腰','袖長','袖長位置','衣長','手臂圍','套量服尺碼','套量領圍','套量肩寬','套量胸圍','套量上衣中腰','套量袖長','套量袖長位置','套量衣長','套量手臂圍']">
+                                    <td class="text-center col-md-2">{{ field }}</td>
+                                    <td class="text-center col-md-3"><input type="text" class="form-control" ng-model="vm.measureData.upper[field]" /></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+   
+                </div>
+            </div>
+        </div>
+
+        <div class="panel-body">
+            <div class="card card-header bg-white">
+                <div class="row" style="font-size: 17px;">
+                    <div class="col-md-6" ng-if="!vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>下身</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 3).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 3)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="col-md-6" ng-if="vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>下身</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-repeat="field in ['褲腰圍','臀圍','直襠','腿圍','褲長','褲長位置','裙長','裙長位置','全襠','套量褲尺碼','套量褲腰圍','套量臀圍','套量直襠','套量腿圍','套量褲長','套量褲長位置','套量裙長','套量裙長位置','套量全襠']">
+                                    <td class="text-center col-md-2">{{ field }}</td>
+                                    <td class="text-center col-md-3"><input type="text" class="form-control" ng-model="vm.measureData.lower[field]" /></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="col-md-6" ng-if="!vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>其它</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-if="vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 5).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                                <tr ng-else ng-repeat="item in vm.filterMeasrueType(vm.resultData.orderClothingSizeList, 5)">
+                                    <td class="text-center">{{item.name}}</td>
+                                    <td class="text-center">{{item.value}}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="col-md-6" ng-if="vm.isEditMeasureData">
+                        <div class="row">
+                            <div class="col-md-8">
+                                <h3>其它</h3>
+                            </div>
+                        </div>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">身型類別名稱</th>
+                                    <th class="text-center">量測值</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-repeat="field in ['兵籍名條']">
+                                    <td class="text-center col-md-2">{{ field }}</td>
+                                    <td class="text-center col-md-3"><input type="text" class="form-control " ng-model="vm.measureData.other[field]" /></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div ng-if="vm.isEditMeasureData" class="form-group row vertical-center mb-4">
+                    <label class="col-form-label col-md-1 text-center "><strong style="color:red" ng-if="vm.resultData.order.transactionType == 3">*</strong>備註</label>
+                    <div class="col-md-11">
+                        <textarea class="form-control" ng-model="vm.fixMemo" maxlength="1000" required rows="2"></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-md-6 d-flex text-right">
+            </div>
+            <div class="col-md-6 d-flex text-right">
+                <button ng-if="(vm.resultData.order.transactionType == 1 || vm.resultData.order.transactionType == 3) && vm.resultData.order.orderType == 2 && vm.isEditMeasureData == true"
+                        class="btn btn-primary ml-2 mb-1" id="updateMeasureData" ng-click="vm.submitMeasure(); vm.activeTab = 1;vm.isEditMeasureData = true ">
+                    送出量身資訊
+                </button>
+                <button ng-if="(vm.resultData.order.transactionType == 1 || vm.resultData.order.transactionType == 3) && vm.resultData.order.orderType == 2 && vm.isEditMeasureData == true"
+                        class="btn btn-default ml-2 mb-1" ng-click="vm.activeTab = 1;vm.isEditMeasureData = false ">
+                    取消
+                </button>
+            </div>
+        </div>
+    </uib-tab>
+
+    <uib-tab heading="退換貨資訊" ng-if="vm.resultData.returnAndExchangeOrder.length > 0">
+        <div class="panel-body">
+            <div class="card card-header bg-white">
+                <div class="row" style="font-size: 17px;">
+                    <table class="table table-striped table-hover">
+                        <thead>
+                            <tr>
+                                <th class="text-center">交易類型</th>
+                                <th class="text-center">單號</th>
+                                <th class="text-center">建立時間</th>
+                                <th class="text-center">訂單狀態</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr ng-if="vm.resultData.returnAndExchangeOrder.length == 0">
+                                <td class="text-center" colspan="20">查詢無資料</td>
+                            </tr>
+                            <tr ng-else ng-repeat="item in vm.resultData.returnAndExchangeOrder">
+                                <td class="text-center">{{vm.orderConverter.orderTransactionTypeToMsg(item.transactionType)}}</td>
+                                <td class="text-center"><a target="_blank" ui-sref="order-detail({orderNo: item.orderNo })">{{item.orderNo}}</a></td>
+                                <td class="text-center">{{item.createdOn | toRocTimeFormat: 'DateTime'}}</td>
+                                <td class="text-center">{{vm.orderConverter.orderStatusToMsg(item.orderStatus)}}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </uib-tab>
+
+    <uib-tab heading="訂單客服案件" ng-if="vm.resultData.orderCaseList.length > 0">
+        <div class="panel-body">
+            <div class="card card-header bg-white">
+                <div class="row" style="font-size: 17px;">
+                    <table class="table table-striped table-hover">
+                        <thead>
+                            <tr>
+                                <th class="text-center">客服案件編號</th>
+                                <th class="text-center">狀態</th>
+                                <th class="text-center">建立時間</th>
+                                <th class="text-center">最後回覆時間</th>
+                                <th class="text-center">結案時間</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr ng-if="vm.resultData.orderCaseList.length == 0">
+                                <td class="text-center" colspan="20">查詢無資料</td>
+                            </tr>
+                            <tr ng-else ng-repeat="item in vm.resultData.orderCaseList">
+                                <td class="text-center"><a target="_blank" ui-sref="case-detail({caseId: item.id })">{{item.csNo}}</a></td>
+                                <td class="text-center">
+                                    <ng-container ng-if="item.status != 1 && item.status != 2 && item.status != 9">其他</ng-container>
+                                    <ng-container ng-if="item.status == 1">等待客服回覆</ng-container>
+                                    <ng-container ng-if="item.status == 2">客服已回覆</ng-container>
+                                    <ng-container ng-if="item.status == 9">案件結案</ng-container>
+                                </td>
+                                <td class="text-center">{{item.createdOn | toRocTimeFormat: 'DateTime' || '-'}}</td>
+                                <td class="text-center">{{item.latestUpdatedOn | toRocTimeFormat: 'DateTime' || '-'}}</td>
+                                <td class="text-center">{{item.closedOn | toRocTimeFormat: 'DateTime' || '-'}}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </uib-tab>
+</uib-tabset>
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">取消退貨單</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="categoryName" class="col-form-label"><strong style="color:red">*</strong>取消原因</label>
+                        <textarea class="form-control" id="cancelReason" placeholder="(請輸入取消原因)" maxlength="200" required></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click=" vm.confirm()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="shippingInfoModal" tabindex="-1" aria-labelledby="shippingInfoModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="shippingInfoModalLabel">修改配送資訊</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row">
+                        <label for="shippingMethid" class="col-form-label col-xs-3 text-center">配送方式</label>
+                        <div class="col-xs-6">
+                            <label for="shippingMethid" class="col-form-label">{{vm.orderConverter.orderShippingMethodToMsg(vm.resultData.order.shippingMethod)}}</label>
+                        </div>
+                    </div>
+                    <div class="form-group row vertical-center" ng-if="vm.resultData.order.shippingMethod == 1">
+                        <label for="shippingMethid" class="col-form-label col-xs-3 text-center "><strong style="color:red">*</strong>門市編號</label>
+                        <div class="col-xs-6">
+                            <input type="text" class="form-control" id="updateStoreNo" maxlength="10" required />
+                        </div>
+                    </div>
+                    <div class="form-group row vertical-center " ng-if="vm.resultData.order.shippingMethod == 2">
+                        <label for="shippingMethid" class="col-form-label col-xs-3 text-center "><strong style="color:red">*</strong>收件人姓名</label>
+                        <div class="col-xs-6">
+                            <input type="text" class="form-control" id="updateReceiverName" maxlength="30" required />
+                        </div>
+                    </div>
+                    <div class="form-group row vertical-center" ng-if="vm.resultData.order.shippingMethod == 2">
+                        <label for="shippingMethid" class="col-form-label col-md-3 text-center "><strong style="color:red">*</strong>收件人手機</label>
+                        <div class="col-md-6 ">
+                            <input type="text" class="form-control" id="updateReceiverMobile" maxlength="10" required />
+                        </div>
+                    </div>
+                    <div class="form-group row vertical-center" ng-if="vm.resultData.order.shippingMethod == 2">
+                        <label for="shippingMethid" class="col-form-label col-md-3 text-center "><strong style="color:red">*</strong>收件地址</label>
+                        <div class="col-md-6  ">
+                            <textarea class="form-control" id="updateReceiverAddress" maxlength="100" required></textarea>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click=" vm.confirmUpdate(vm.resultData.order.shippingMethod)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="returnModal" tabindex="-1" aria-labelledby="returnModalLabel" aria-hidden="true">
+    <div class="modal-dialog-custom">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="returnModalLabel">建立退貨單</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row vertical-center">
+                        <label for="returnOrder" class="col-form-label col-xs-3 text-center"><strong style="color:red">*</strong>退貨單編號</label>
+                        <div class="col-xs-6">
+                            <input type="text" class="form-control" ng-model="vm.returnOrderNo" id="returnOrderNo" maxlength="32" required />
+                        </div>
+                    </div>
+                    <div class="form-group row vertical-center">
+                        <label for="returnOrder" class="col-form-label col-xs-3 text-center"><strong style="color:red">*</strong>訂單備註(退貨原因)</label>
+                        <div class="col-xs-6">
+                            <textarea class="form-control" ng-model="vm.returnOrderNote" maxlength="1000" required></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-form-label col-xs-3 text-center"><strong style="color:red">*</strong>退貨方式</label>
+                        <div class="col-xs-6">
+                            <label class="radio-inline">
+                                <input type="radio" ng-model="vm.returnShippingMethod" ng-value="1" /> 門市
+                            </label>
+                            <label class="radio-inline">
+                                <input type="radio" ng-model="vm.returnShippingMethod" ng-value="2" /> 宅配
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 宅配 -->
+                    <div ng-show="vm.returnShippingMethod === 2" class="form-group">
+                        <div class="form-group row">
+                            <label class="col-xs-3 text-center col-form-label"><strong style="color:red">*</strong>收件人姓名</label>
+                            <div class="col-xs-6">
+                                <input type="text" class="form-control" ng-model="vm.returnName" />
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <label class="col-xs-3 text-center col-form-label"><strong style="color:red">*</strong>收件人手機</label>
+                            <div class="col-xs-6">
+                                <input type="text" class="form-control" ng-model="vm.returnMobile" />
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <label class="col-xs-3 text-center col-form-label"><strong style="color:red">*</strong>收件人地址</label>
+                            <div class="col-xs-6">
+                                <textarea class="form-control" ng-model="vm.returnAddress" maxlength="100" required></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 門市取貨 -->
+                    <div ng-show="vm.returnShippingMethod === 1" class="form-group">
+                        <div class="form-group row">
+                            <label class="col-xs-3 text-center col-form-label"><strong style="color:red">*</strong>門市編號</label>
+                            <div class="col-xs-6">
+                                <input type="text" class="form-control" ng-model="vm.returnStoreNo" />
+                            </div>
+                        </div>
+                    </div>
+                    <div style="max-height: 350px; overflow-y: auto;">
+                        <table class="table table-striped" ng-show="vm.resultData.returnList.length > 0">
+                            <thead>
+                                <tr>
+                                    <th class="text-center col-md-1"><input type="checkbox" ng-model="vm.selectAll" ng-change="vm.toggleAll()" /></th>
+                                    <th class="text-center col-md-5">商品名稱</th>
+                                    <th class="text-center col-md-2">商品條碼</th>
+                                    <th class="text-center col-md-2">商品數量</th>
+                                    <th class="text-center col-md-2">退貨數量</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-repeat="re in vm.resultData.returnList">
+                                    <td class="text-center vertical-align-middle col-md-1 "><input type="checkbox" ng-model="re.selected" ng-change="vm.updateSelectAll()" /></td>
+                                    <td class="text-center vertical-align-middle col-md-5 ">{{ re.productName}}</td>
+                                    <td class="text-center vertical-align-middle col-md-2">{{ re.productBarCode}}</td>
+                                    <td class="text-center vertical-align-middle col-md-2">{{ re.saleQuantity }}</td>
+                                    <td class="text-center vertical-align-middle col-md-2">
+                                        <input type="number" class="form-control col-xs-1" ng-model="re.returnQuantity" max="{{ re.saleQuantity }}" min="0" ng-change="vm.enforceMaxMin(re, 'returnQuantity', re.saleQuantity )" />
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click=" vm.confirmReturnOrder()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="returnConfirmModal" tabindex="-1" aria-labelledby="returnConfirmModalLabel" aria-hidden="true">
+    <div class="modal-dialog-custom-h">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="returnConfirmModalLabel">退貨金額及返還點數確認-{{vm.resultData.order.orderNo}}</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row vertical-center">
+                        <label for="returnConfirm" class="col-form-label col-xs-3 text-center"><strong style="color:red">*</strong>退貨備註</label>
+                        <div class="col-xs-6">
+                            <textarea class="form-control" ng-model="vm.returnMemo" maxlength="1000" required rows="1"></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group row vertical-center">
+                        <label for="returnConfirm" class="col-form-label col-xs-3 text-center"><strong style="color:red">*</strong>運費退款金額</label>
+                        <div class="col-xs-6">
+                            <input type="number" class="form-control" ng-model="vm.returnShippingfee" max="{{ vm.resultData.order.shippingFee }}" min="0" />
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-form-label col-xs-3 text-center"><strong style="color:red">*</strong>超過退款期限，<br />且已進行人工退款</label>
+                        <div class="col-xs-6">
+                            <label class="radio-inline">
+                                <input type="radio" ng-model="vm.isArtificial" ng-value="true" /> 是
+                            </label>
+                            <label class="radio-inline">
+                                <input type="radio" ng-model="vm.isArtificial" ng-value="false" /> 否
+                            </label>
+                        </div>
+                    </div>
+                    <div ng-show="vm.isArtificial" class="form-group">
+                        <div class="form-group row ">
+                            <label class="col-xs-3 text-center col-form-label"><strong style="color:red">*</strong>人工退款完成時間</label>
+                            <div class="col-xs-6 p-0">
+                                <p class="input-group">
+                                    <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm" ng-model="vm.refundTime" is-open="vm.refundTime.open" datepicker-options="vm.refundTime.datepickerOptions" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'refundTime')"><i class="fa fa-calendar"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="form-group row p-0">
+                            <label class="col-xs-3 text-center col-form-label">發票折讓時間</label>
+                            <div class="col-xs-6">
+                                <p class="input-group">
+                                    <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm" ng-model="vm.allowanceTime" is-open="vm.allowanceTime.open" datepicker-options="vm.allowanceTime.datepickerOptions" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'allowanceTime')"><i class="fa fa-calendar"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="form-group row p-0">
+                            <label class="col-xs-3 text-center col-form-label">發票作廢時間</label>
+                            <div class="col-xs-6">
+                                <p class="input-group">
+                                    <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm" ng-model="vm.invalidTime" is-open="vm.invalidTime.open" datepicker-options="vm.invalidTime.datepickerOptions" />
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'invalidTime')"><i class="fa fa-calendar"></i></button>
+                                    </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="max-height: 350px; overflow-y: auto;">
+                        <table class="table table-striped" ng-show="vm.returnorderProductDetailList.length > 0">
+                            <thead>
+                                <tr>
+                                    <th class="text-center col-md-4">商品名稱</th>
+                                    <th class="text-center">商品<br />條碼</th>
+                                    <th class="text-center">單一商品售價(含稅)</th>
+                                    <th class="text-center">退貨數量</th>
+                                    <th class="text-center">退款金額</th>
+                                    <th class="text-center">返還<br />核配點數</th>
+                                    <th class="text-center">返還<br />紅利點數</th>
+                                    <th class="text-center">返還<br />購物金</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr ng-repeat="re in vm.returnorderProductDetailList">
+                                    <td class="text-center vertical-align-middle col-md-4">{{ re.productName}}</td>
+                                    <td class="text-center vertical-align-middle ">{{ re.productBarCode}}</td>
+                                    <td class="text-center vertical-align-middle ">{{ re.salePrice  | toThousandSeparatorFormat}}</td>
+                                    <td class="text-center vertical-align-middle ">
+                                        <input type="number" class="form-control " ng-model="re.returnQuantity" max="{{ (re.saleQuantity > 0 ? re.saleQuantity : re.saleQuantity*-1 ) }}" min="0" ng-change="vm.enforceMaxMin(re, 'returnQuantity', re.saleQuantity)" />
+                                    </td>
+                                    <td class="text-center vertical-align-middle">
+                                        <input type="number" class="form-control" ng-model="re.returnPayment" max="{{(re.detailTotalPayment > 0 ? re.detailTotalPayment : re.detailTotalPayment*-1 )}}" min="0" ng-change="vm.enforceMaxMin(re, 'returnPayment', re.detailTotalPayment)" />
+                                    </td>
+                                    <td class="text-center vertical-align-middle">
+                                        <input type="number" class="form-control" ng-model="re.returnMilitaryPoints" max="{{ (re.detailTotalMilitaryPoints > 0 ? re.detailTotalMilitaryPoints : re.detailTotalMilitaryPoints*-1 ) }}" min="0" ng-change="vm.enforceMaxMin(re, 'returnMilitaryPoints', re.detailTotalMilitaryPoints)" />
+                                    </td>
+                                    <td class="text-center vertical-align-middle">
+                                        <input type="number" class="form-control" ng-model="re.returnBonus" max="{{  (re.bonus > 0 ? re.bonus : re.bonus*-1 )}}" min="0" ng-change="vm.enforceMaxMin(re, 'returnBonus', re.bonus)" />
+                                    </td>
+                                    <td class="text-center vertical-align-middle ">
+                                        <input type="number" class="form-control " ng-model="re.returnVoucher" max="{{ (re.voucher > 0 ? re.voucher : re.voucher*-1 ) }}" min="0" ng-change="vm.enforceMaxMin(re, 'returnVoucher', re.voucher)" />
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click=" vm.returnConfirm()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="updateLogisticsModal" tabindex="-1" aria-labelledby="updateLogisticsModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="updateLogisticsModalLabel">更新訂單狀態-(當前狀態:{{vm.orderConverter.orderStatusToMsg(vm.resultData.order.orderStatus)}})</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row vertical-center">
+                        <label for="updateLogistics" class="col-form-label col-md-2 text-center "><strong style="color:red">*</strong>物流狀態</label>
+                        <div class="col-md-8">
+                            <select class="form-control" id="logistics" ng-model="vm.selectedOrderStatus">
+                                <option ng-value="0">請選擇</option>
+                                <option ng-repeat="orderStatus in vm.filteredOrderStatusList" value="{{orderStatus.id}}">{{orderStatus.name}}</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click=" vm.changecode()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="ng-scope text-right mb-2">
+    <button ui-sref="order-list" class="btn btn-default ">返回</button>
+</div>
+
+
+<style>
+    /**置中*/
+    .vertical-center {
+        display: flex;
+        align-items: center; /**垂直置中*/
+    }
+
+    .vertical-align-middle {
+        vertical-align: middle !important;
+    }
+
+    .modal-dialog-custom {
+        width: 800px;
+        margin: 30px auto;
+    }
+
+    .modal-dialog-custom-h {
+        width: 900px;
+        margin: 30px auto;
+    }
+
+    .modal-content {
+        max-height: 600px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .modal-body {
+        overflow-y: auto;
+        flex: 1 1 auto;
+    }
+</style>

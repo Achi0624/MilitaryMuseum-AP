@@ -1,0 +1,336 @@
+﻿<div class="page-header">
+    <div class="row" style=" align-items: center; display: flex;">
+        <div class="col-md-8">
+            <h3><b>首頁圖檔設定</b></h3>
+        </div>
+
+        <div class="col-md-4 text-right" style="margin-top: 0px;">
+            <div class="btn-group">
+                <button type="button" class="btn btn-primary float-right" ng-click="vm.openWidgetFilesSortModal()">
+                    <span class="glyphicon glyphicon-sort"></span> 排序
+                </button>
+            </div>
+            <div class="btn-group">
+                <button type="button" class="btn btn-primary float-right" ng-click="vm.openAddModal()">
+                    <span class="glyphicon glyphicon-plus"></span> 新增
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<uib-tabset active="activeTab">
+    <uib-tab ng-repeat="wi in vm.widgetInstances" index="$index + 1" heading="{{wi.name}}">
+        <table class="table table-striped table-hover" id="query-list">
+            <thead>
+                <tr>
+                    <th class="col-md text-center">排序</th>
+                    <th class="col-md text-center">圖片名稱</th>
+                    <th class="col-md-1 text-center">圖片</th>
+                    <th class="col-md-2 text-center">超連結</th>
+                    <th class="col-md-1 text-center">未登入是否可見</th>
+                    <th class="col-md text-center">開始時間</th>
+                    <th class="col-md text-center">結束時間</th>
+                    <th class="col-md text-center">
+                        功能
+                        <!--<button class="btn btn-outline-success fa fa-sort" ng-click="vm.sortable()" title="排序">&nbsp;排序</button>
+                        <div class="sort-button-group" style="display:none">
+                            <button type="button" class="btn btn-outline-success" ng-click="vm.saveSortable()">儲存</button>
+                            <button type="button" class="btn  btn-outline-secondary" ng-click="vm.cancelSortable()">取消</button>
+                        </div>-->
+                    </th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr ng-if="(vm.widgetFiles | filter:{'widgetId':wi.widgetType}).length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+                <tr ng-repeat="widgetFile in (vm.widgetFiles | filter:{'widgetId':wi.widgetType})">
+                    <td class="col-md text-center">{{widgetFile.sort}}</td>
+                    <td class="col-md text-center">{{widgetFile.image}}</td>
+                    <td class="col-md-1 text-center"><img ng-src="{{widgetFile.imageUrl}}" alt="Image" style="width: 100px"></td>
+                    <td class="col-md-2 text-center" style="word-break: break-all;" ng-bind-html="htmlContent(convertToInternalLinkDescription(widgetFile.linkUrl))"></td>
+                    <td class="col-md-1 text-center">{{widgetFile.isPublicShow ? '是' : '否'}}</td>
+                    <td class="col-md text-center">{{widgetFile.publishStartTime | toRocTimeFormat: 'DateTime'}}</td>
+                    <td class="col-md text-center">{{widgetFile.publishEndTime | toRocTimeFormat: 'DateTime'}}</td>
+                    <td class="col-md text-center">
+                        <button id="openEditModalBtn" title="Edit" class="btn btn-primary btn-md" ng-click="vm.openEditModal(widgetFile)">
+                            <span class="glyphicon glyphicon-pencil"></span>
+                        </button>
+                        <button ng-click="vm.deleteWidgetFile(widgetFile)" class="btn btn-danger btn-md delete">
+                            <span class="glyphicon glyphicon-remove"></span>
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </uib-tab>
+</uib-tabset>
+
+<div class="modal fade" id="editModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h2 class="modal-title" id="messageModalLabel">編輯</h2>
+            </div>
+
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row">
+                        <label class="col-md-3 col-form-label text-center">是否更換圖片</label>
+                        <div class="col-md-8">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isChangeImg" id="isChangeImg" />
+                        </div>
+                    </div>
+                    <div class="form-group row" ng-if="vm.isChangeImg">
+                        <label class="col-md-3 col-form-label text-center">圖片</label>
+                        <div class="col-md-8">
+                            <p>
+                                <input class="form-control" type="file" ngf-select ng-model="vm.imageFile" ngf-multiple="false" name="ImageFile" ngf-accept="'.png, .jpg, .jpge'">
+                            </p>
+                            <p>尺寸提示：此圖片寬{{vm.fileWidth}}px、高{{vm.fileHeight}}px。</p>
+
+                            <!--如需移除檔案，另外找時間研究 catalog-->
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-md-3 col-form-label text-center">超連結</label>
+                        <div class="col-md-6">
+                            <input type="text" class="form-control" ng-model="vm.linkUrl" />
+                        </div>
+                        <div>
+                            <button type="button" class="btn btn-primary" data-toggle="modal" data-target=".modal-lg-internal-link" ng-click="vm.openInternalLinkModal()">內部連結</button>
+                        </div>
+                    </div>
+                    <!--<div class="form-group row">
+        <label class="col-md-3 col-form-label text-center">排序</label>
+        <div class="col-md-8">
+            <input type="text" class="form-control" ng-model="vm.sort" />
+        </div>
+    </div>-->
+                    <div class="form-group row">
+                        <label class="col-md-3 control-label text-center">開始時間</label>
+                        <div class="col-md-8">
+                            <p class="input-group">
+                                <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm" ng-model="vm.publishStart" is-open="vm.pickPublishStart.open" datepicker-options="vm.pickPublishStart.datepickerOptions" />
+                                <span class="input-group-btn">
+                                    <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'pickPublishStart')"><i class="fa fa-calendar"></i></button>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-md-3 control-label text-center">結束時間</label>
+                        <div class="col-md-8">
+                            <p class="input-group">
+                                <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm" ng-model="vm.publishEnd" is-open="vm.pickPublishEnd.open" datepicker-options="vm.pickPublishEnd.datepickerOptions" />
+                                <span class="input-group-btn">
+                                    <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'pickPublishEnd')"><i class="fa fa-calendar"></i></button>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-md-3 control-label text-center">未登入是否可看見</label>
+                        <div class="col-md-8">
+                            <input type="checkbox" class="form-check-input"ng-model="vm.isPublicShow" />
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="modal-footer" style="border-top: 0px">
+                <div class="form-group row">
+                    <div class="text-right col-md-11">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                        <button ng-click="vm.editWidgetFile()" type="button" class="btn btn-primary">儲存</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="AddModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h2 class="modal-title" id="messageModalLabel">新增</h2>
+            </div>
+
+            <div class="modal-body">
+                <form>
+                    <div class="form-group row">
+                        <label class="col-md-3 col-form-label text-center">圖片</label>
+                        <div class="col-md-8">
+                            <p>
+                                <input class="form-control" type="file" ngf-select ng-model="vm.imageFile" ngf-multiple="false" name="ImageFile" ngf-accept="'.png, .jpg, .jpge'">
+                            </p>
+                            <p>尺寸提示：此圖片寬{{vm.fileWidth}}px、高{{vm.fileHeight}}px。</p>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-md-3 col-form-label text-center">超連結</label>
+                        <div class="col-md-6">
+                            <input type="text" class="form-control" ng-model="vm.linkUrl" />
+                        </div>
+                        <div>
+                            <button type="button" class="btn btn-primary" data-toggle="modal" data-target=".modal-lg-internal-link" ng-click="vm.openInternalLinkModal()">內部連結</button>
+                        </div>
+                    </div>
+                    <!--<div class="form-group row">
+        <label class="col-md-3 col-form-label text-center">排序</label>
+        <div class="col-md-8">
+            <input type="text" class="form-control" ng-model="vm.sort" />
+        </div>
+    </div>-->
+                    <div class="form-group row">
+                        <label class="col-md-3 col-form-label text-center">開始時間</label>
+                        <div class="col-md-8">
+                            <p class="input-group">
+                                <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm" ng-model="vm.publishStart" is-open="vm.pickPublishStart.open" datepicker-options="vm.pickPublishStart.datepickerOptions" />
+                                <span class="input-group-btn">
+                                    <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'pickPublishStart')"><i class="fa fa-calendar"></i></button>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-md-3 col-form-label text-center">結束時間</label>
+                        <div class="col-md-8">
+                            <p class="input-group">
+                                <input type="text" class="form-control" datetime-picker="yyyy-MM-dd HH:mm" ng-model="vm.publishEnd" is-open="vm.pickPublishEnd.open" datepicker-options="vm.pickPublishEnd.datepickerOptions" />
+                                <span class="input-group-btn">
+                                    <button type="button" class="btn btn-default" ng-click="vm.openCalendar($event, 'pickPublishEnd')"><i class="fa fa-calendar"></i></button>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-md-3 control-label text-center">未登入是否可看見</label>
+                        <div class="col-md-8">
+                            <input type="checkbox" class="form-check-input" ng-model="vm.isPublicShow" />
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="modal-footer" style="border-top: 0px">
+                <div class="form-group row">
+                    <div class="text-right col-md-11">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                        <button ng-click="vm.AddWidgetFile()" type="button" class="btn btn-primary">儲存</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="pickInternalLinkModal" class="modal fade modal-lg-internal-link" tabindex="-1" role="dialog" aria-labelledby="pickInternalLinkModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h2 class="modal-title" id="pickInternalLinkModalLabel">請選擇內部連結</h2>
+            </div>
+
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-2 text-center">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="groupRadios" value="product" ng-change="onRadioChange()" ng-model="selectedTargetType">
+                            <label class="form-check-label" for="productRadio">產品</label>
+                        </div>
+                    </div>
+                    <div class="col-md-2 text-center">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="groupRadios" value="category" ng-change="onRadioChange()" ng-model="selectedTargetType">
+                            <label class="form-check-label" for="categoryRadio">館別</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <div class="col-md-12">
+                        <input type="text" class="form-control" ng-model="filterKeyword" placeholder="{{placeholder()}}" />
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <div class="col-md-12 col-9">
+                        <select class="form-control" id="target-data" style="height:500px;" ng-model="selectedTargetItem" multiple>
+                            <option ng-if="selectedTargetType == 'product'" ng-repeat="item in vm.releasedProductList | filter:productFilter" value="{{item.id}}">{{item.barCode}}, {{item.metaTitle || item.name}}</option>
+                            <option ng-if="selectedTargetType == 'category'" ng-repeat="item in vm.releasedCatalogMenuList| filter:catalogMenuFilter" value="{{item.menuId}}">{{item.menuName}}</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                    <button type="button" class="btn btn-primary" ng-click="vm.getSelectedTargetItem()">確認</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="widgetFileSortModal" tabindex="-1" aria-labelledby="widgetFileSortModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h2 class="modal-title" id="widgetFileSortModalLabel">圖檔排序</h2>
+            </div>
+
+            <div class="modal-body">
+
+                <script type="text/ng-template" id="nodes_renderer.html">
+                    <div class="tree-node" ui-tree-handle>
+                        <div class="pull-left tree-handle">
+                            <span class="glyphicon glyphicon-sort"></span>
+                        </div>
+                        <div class="tree-node-content" style="color:black;">
+                            <!--<span class="glyphicon" ng-class="{ 'glyphicon-ok-sign text-success': node.isPublished, 'glyphicon-ban-circle text-danger': !node.isPublished }"></span>-->
+                            {{node.image}}
+                            <!--<a class="btn btn-dark btn-xs" ng-if="node.children && node.children.length > 0" data-nodrag ng-click="vm.toggle(this)">
+                                <span class="glyphicon" ng-class="{ 'glyphicon-chevron-right': collapsed, 'glyphicon-chevron-down': !collapsed }"></span>
+                            </a>-->
+                        </div>
+                    </div>
+                    <!--<ol ui-tree-nodes ng-model="node.children" ng-class="{hidden: collapsed}">
+                        <li ng-repeat="node in node.children" ui-tree-node collapsed="true" ng-include="'nodes_renderer.html'">
+                        </li>
+                    </ol>-->
+                </script>
+
+                <div>
+                    <div ui-tree>
+                        <div ui-tree id="tree-root">
+                            <ol ui-tree-nodes ng-model="vm.originalAllCatalogMenuItemTree">
+                                <li ng-repeat="node in vm.originalAllCatalogMenuItemTree" ui-tree-node collapsed="true" ng-include="'nodes_renderer.html'"></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.saveMenuSort()" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>

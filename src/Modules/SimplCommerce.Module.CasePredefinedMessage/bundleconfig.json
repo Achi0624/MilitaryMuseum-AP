@@ -1,0 +1,15 @@
+[
+  {
+    "outputFileName": "wwwroot/admin/casepredefinedmessage.min.js",
+    "inputFiles": [
+      "wwwroot/admin/casepredefinedmessage.module.js",
+      "wwwroot/admin/case-predefined-message/case-predefinedMessage-service.js",
+      "wwwroot/admin/case-predefined-message/case-predefinedMessage-list.js"
+    ],
+    "minify": {
+      "enabled": true,
+      "renameLocals": true
+    },
+    "sourceMap": false
+  }
+]

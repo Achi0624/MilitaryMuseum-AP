@@ -1,0 +1,6 @@
+{
+  "id": "SimplCommerce.Module.PhysicalChannel",
+  "name": "PhysicalChannel",
+  "isBundledWithHost": true,
+  "version": "1.0.0"
+}

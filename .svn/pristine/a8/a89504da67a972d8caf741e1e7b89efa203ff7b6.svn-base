@@ -1,0 +1,6 @@
+{
+  "id": "SimplCommerce.Module.CaseCategory",
+  "name": "CaseCategory",
+  "isBundledWithHost": true,
+  "version": "1.0.0"
+}

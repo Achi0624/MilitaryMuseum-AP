@@ -1,0 +1,16 @@
+[
+  {
+    "outputFileName": "wwwroot/admin/channel.min.js",
+    "inputFiles": [
+      "wwwroot/admin/channel.module.js",
+      "wwwroot/admin/channel/channel-service.js",
+      "wwwroot/admin/channel/channel-list.js",
+      "wwwroot/admin/channel/channel-form.js"
+    ],
+    "minify": {
+      "enabled": true,
+      "renameLocals": true
+    },
+    "sourceMap": false
+  }
+]

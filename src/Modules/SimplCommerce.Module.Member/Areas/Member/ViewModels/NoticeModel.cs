@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SimplCommerce.Module.Member.Areas.Member.ViewModels
+{
+    public class NoticeModel
+    {
+        public long Id { get; set; }
+        public string Name { get; set; }
+        public string Content { get; set; }
+        public bool IsPublished { get; set; }
+        public DateTime? LatestUpdatedOn { get; set; }
+        public long? LatestUpdatedById { get; set; }
+    }
+}

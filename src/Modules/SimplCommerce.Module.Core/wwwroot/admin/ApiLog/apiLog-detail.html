@@ -1,0 +1,100 @@
+﻿<div class="page-header">
+    <div class="row" style="align-items: center; display: flex;">
+        <div class="col-md-8">
+            <h2>API呼叫及接收明細</h2>
+        </div>
+    </div>
+</div>
+
+<uib-tabset active="activeTab">
+    <uib-tab heading="呼叫資訊">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center">呼叫方系統別</th>
+                    <th class="text-center">API序號</th>
+                    <th class="text-center">呼叫方IP</th>
+                    <th class="text-center">呼叫時間</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ng-if="vm.apiLogDetail == null"><td class="text-center" colspan="4">查詢無資料</td></tr>
+                <tr>
+                    <td ng-if="vm.apiLogDetail.requestSystem == 1" class="text-center">EC平台</td>
+                    <td ng-if="vm.apiLogDetail.requestSystem == 2" class="text-center">生活ERP</td>
+                    <td ng-if="vm.apiLogDetail.requestSystem == 3" class="text-center">POS</td>
+                    <td class="text-center">{{vm.apiLogDetail.apiId}}</td>
+                    <td class="text-center">{{vm.apiLogDetail.requestIp}}</td>
+                    <td class="text-center">{{(vm.apiLogDetail.requestTime | toRocTimeFormat: 'DateTime') || '(無)'}}</td>
+                </tr>
+            </tbody>
+        </table>
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center" style="max-width:60px;">呼叫header</th>
+                    <th class="text-center" style="max-width:60px;">呼叫body</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ng-if="vm.apiLogDetail == null">
+                    <td class="text-center" colspan="2">查詢無資料</td>
+                </tr>
+                <tr>
+                    <td class="text-left text-wrap" >{{vm.apiLogDetail.requestHeader}}</td>
+                    <td class="text-left text-wrap" >{{vm.apiLogDetail.requestBody}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </uib-tab>
+</uib-tabset>
+<uib-tabset active="activeTab">
+    <uib-tab heading="回應資訊">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center">回應方系統別</th>
+                    <th class="text-center">API序號</th>
+                    <th class="text-center">回應方IP</th>
+                    <th class="text-center">回應時間</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ng-if="vm.apiLogDetail == null"><td class="text-center" colspan="4">查詢無資料</td></tr>
+                <tr>
+                    <td ng-if="vm.apiLogDetail.responseSystem == 1" class="text-center">EC平台</td>
+                    <td ng-if="vm.apiLogDetail.responseSystem == 2" class="text-center">生活ERP</td>
+                    <td ng-if="vm.apiLogDetail.responseSystem == 3" class="text-center">POS</td>
+                    <td class="text-center">{{vm.apiLogDetail.apiId}}</td>
+                    <td class="text-center">{{vm.apiLogDetail.responseIp}}</td>
+                    <td class="text-center">{{(vm.apiLogDetail.responseTime | toRocTimeFormat: 'DateTime') || '(無)'}}</td>
+                </tr>
+            </tbody>
+        </table>
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="text-center" style="max-width:60px;">回應header</th>
+                    <th class="text-center" style="max-width:60px;">回應body</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ng-if="vm.apiLogDetail == null"><td class="text-center" colspan="4">查詢無資料</td></tr>
+                <tr>
+                    <td class="text-left text-wrap">{{vm.apiLogDetail.responseHeader}}</td>
+                    <td class="text-left text-wrap">{{vm.apiLogDetail.responseBody}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </uib-tab>
+</uib-tabset>
+<style>
+    .text-wrap {
+        max-width: 100px;
+        white-space: break-spaces;
+        overflow-x: auto;
+        overflow-y: auto;
+        word-wrap: break-word;
+        width: 50%;
+    }
+</style>

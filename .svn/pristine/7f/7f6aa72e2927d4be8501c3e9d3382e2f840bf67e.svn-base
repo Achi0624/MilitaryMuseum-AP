@@ -1,0 +1,48 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>{{vm.normalizedName + '權限管理'}}</h2>
+        </div>
+        <div class="col-md-4 text-right">
+            <button ng-click="vm.goBack()" class="btn btn-info"><span class="glyphicon glyphicon-backward"></span>返回</button>
+            <button ng-click="vm.edit()" class="btn btn-primary"><span class="glyphicon glyphicon-file"></span>儲存</button>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center"><input type="checkbox" style="margin-right:10px" ng-model="vm.checkAll" ng-change="vm.checkBoxAll()" />全選</th>
+            <th class="text-center">模組名稱</th>
+            <th class="text-center">功能名稱</th>
+            <th class="text-center">連結</th>
+        </tr>
+    </thead>
+    <tbody id="functionCheckBox">
+        <tr ng-if=" vm.privilegeList.length == 0"><td class="text-center" colspan="4">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="(key, item) in vm.privilegeList" >
+            <td class="text-center"><input type="checkbox" ng-checked="item.isVisble" ng-model="item.isVisble" value="{{item.funcitonId}}" /></td>
+            <td class="text-center">{{item.moduleName}}</td>
+            <td class="text-center">{{item.functionName}}</td>
+            <td class="text-center">{{item.functionUrl}}</td>
+        </tr>
+    </tbody>
+</table>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center"><input type="checkbox" style="margin-right:10px" ng-model="vm.checkDetailAll" ng-change="vm.checkBoxDetailAll()" />全選</th>
+            <th class="text-center">功能名稱</th>
+            <th class="text-center">功能明細說明</th>
+        </tr>
+    </thead>
+    <tbody id="functionCheckBox">
+        <tr ng-if=" vm.privilegeDetailList.length == 0"><td class="text-center" colspan="4">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="(key, item) in vm.privilegeDetailList">
+            <td class="text-center"><input type="checkbox" ng-checked="item.isVisble" ng-model="item.isVisble" value="{{item.functionDetailId}}" /></td>
+            <td class="text-center">{{vm.functionIdMap[item.functionId]}}</td>
+            <td class="text-center">{{item.functionDetailDescription}}</td>
+        </tr>
+    </tbody>
+</table>

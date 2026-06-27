@@ -1,0 +1,68 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>類別設定</h2>
+        </div>
+        <div class="col-md-4 text-right">
+            <button ng-click="vm.create()" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span>新增類別</button>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center">類別名稱</th>
+            <th class="text-center">建立人</th>
+            <th class="text-center">建立時間</th>
+            <th class="text-center">已發布</th>
+            <th class="text-center">功能</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-if=" vm.categories.length == 0"><td class="text-center" colspan="3">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="category in vm.categories">
+            <td class="text-center"><a ui-sref='case-predefinedMessagies({categoryId: category.id})'>{{category.name}}</a></td>
+            <td class="text-center">{{category.createdBy.fullName}}</td>
+            <td class="text-center">{{category.createdOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+            <td class="text-center"><i ng-attr-class="{{category.isPublished && 'fa fa-circle' || 'fa fa-circle-o'}}"></i></td>
+            <td class="text-center">
+                <button ng-click="vm.queryCaseCategory(category.id)" title="Edit" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-pencil"></span></button>
+                <button ng-click="vm.delete(category)" title="Delete" class="btn btn-danger btn-xs delete"> <span class="glyphicon glyphicon-remove"></span></button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">{{vm.isCreate?'新增':'編輯'}}館別</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="categoryName" class="col-form-label"><strong style="color:red">*</strong>館別名稱</label>
+                        <input type="text" class="form-control" id="categoryName" value="{{vm.category.name}}">
+                    </div>
+                    <div class="form-group">
+                        <label for="categoryIsPublished" class="col-form-label"><strong style="color:red">*</strong>已發布</label>
+                        <div class="checkbox">
+                            <label>
+                                <input type="checkbox" id="categoryIsPublished" ng-model="vm.category.isPublished" value="true">
+                            </label>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.edit(vm.category.id)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>

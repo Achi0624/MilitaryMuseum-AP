@@ -1,0 +1,271 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>客服案件列表</h2>
+        </div>
+        <!--<div class="col-md-4 text-right">
+            <button ng-click="vm.create()" class="btn btn-primary"><span class="glyphicon glyphicon-plus"></span>新增案件</button>
+        </div>-->
+    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-body bg-gray">
+        <div class="card card-header ">
+            <fieldset>
+                <div class="form-group row">
+                    <!-- 客服類別選擇 -->
+                    <label for="CS_CCId" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">客服類別</label>
+                    <div class="col-md-1 ">
+                        <select class="form-control" id="CS_CCId">
+                            <option value="0">全部</option>
+                            <option value="1">訂購問題</option>
+                            <option value="2">會員問題</option>
+                            <option value="3">點數問題</option>
+                            <option value="4">量身問題</option>
+                            <option value="5">配送問題</option>
+                            <option value="6">其他問題</option>
+                        </select>
+                    </div>
+
+                    <!-- 案件代碼輸入 -->
+                    <label for="CaseNo" class="col-form-label col-md-1 text-center " style="margin-top: 7px;">案件代碼</label>
+                    <div class="col-md-1 ">
+                        <input type="text" id="CaseNo" class="form-control" />
+                    </div>
+
+                    <!-- 客戶個人代碼輸入 -->
+                    <label for="CustomerId" class="col-form-label col-md-1 text-center " style="margin-top: 7px;">個人代碼</label>
+                    <div class="col-md-1 ">
+                        <input type="text" id="CustomerId" class="form-control" />
+                    </div>
+
+                    <!-- 狀態選擇 -->
+                    <label for="Status" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">狀態</label>
+                    <div class="col-md-1">
+                        <select class="form-control" id="Status">
+                            <option value="99">案件未結案</option>
+                            <option value="0">全部</option>
+                            <option value="1">等待客服回覆</option>
+                            <option value="2">客服已回覆</option>
+                            <option value="9">案件結案</option>
+                        </select>
+                    </div>
+
+                    <!-- 提問日期選擇 -->
+                    <label for="CaseTime" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">提問時間起迄</label>
+                    <div class="col-md-1 col-6">
+                        <input type="date" id="CaseTimeStart" class="form-control">
+                    </div>
+                    <div class="col-md-1 col-6">
+                        <input type="date" id="CaseTimeEnd" class="form-control">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <!-- 客服類別選擇 -->
+                    <label for="Customer" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">客戶暱稱</label>
+                    <div class="col-md-1 ">
+                        <input type="text" id="Customer" class="form-control" />
+                    </div>
+
+                    <!-- 客戶手機號碼輸入 -->
+                    <label for="CellPhone" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">客戶手機號碼</label>
+                    <div class="col-md-1">
+                        <input type="text" id="CellPhone" class="form-control" />
+                    </div>
+
+                    <!-- 客戶身分選擇 -->
+                    <label for="Identity" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">客戶身分</label>
+                    <div class="col-md-1">
+                        <select class="form-control" id="Identity">
+                            <option value="0">全部</option>
+                            <option ng-repeat="item in vm.memberTypeList" value="{{item.key}}">{{item.value}}</option>
+                        </select>
+                    </div>
+
+                    <!-- 訂單編號輸入 -->
+                    <label for="RelatedOrderNo" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">訂單編號</label>
+                    <div class="col-md-1">
+                        <input type="text" id="RelatedOrderNo" class="form-control" />
+                    </div>
+
+                    <!-- 結案日期起迄輸入 -->
+                    <label for="ClosedOn" class="col-form-label col-md-1 text-center" style="margin-top: 7px;">結案日期起迄</label>
+                    <div class="col-md-1 col-6">
+                        <input type="date" id="ClosedOnStart" class="form-control">
+                    </div>
+                    <div class="col-md-1 col-6">
+                        <input type="date" id="ClosedOnEnd" class="form-control">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label for="sex" class="col-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">性別</label>
+                    <div class="col-md-1 col-9">
+                        <select class="form-control" id="sex">
+                            <option value="0">全部</option>
+                            <option value="1">男</option>
+                            <option value="2">女</option>
+                        </select>
+                    </div>
+
+                    <label for="isInstructor" class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">是否為教育部教官</label>
+                    <div class="col-md-1 col-9">
+                        <select class="form-control" id="isInstructor">
+                            <option value="0">全部</option>
+                            <option value="1">是</option>
+                            <option value="2">否</option>
+                        </select>
+                    </div>
+
+                    <label for="isVip" class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">是否為VIP</label>
+                    <div class="col-md-1 col-9">
+                        <select class="form-control" id="isVip">
+                            <option value="0">全部</option>
+                            <option value="1">是</option>
+                            <option value="2">否</option>
+                        </select>
+                    </div>
+
+                    <!-- 關鍵字查詢(模糊搜尋) -->
+                    <label for="Keyword" class="col-form-label col-md-1 text-center " style="margin-top: 7px;">關鍵字</label>
+                    <div class="col-md-2 ">
+                        <input type="text" id="Keyword" class="form-control" />
+                    </div>
+
+                    <!-- 查詢按鈕 -->
+                    <div class="col-md-2 ">
+                        <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.queryList()">查詢</button>
+                        <button ng-if=" vm.caselist.length != 0" id="exportBtn" class="btn btn-info mr-2" ng-click="vm.export()">匯出</button>
+                    </div>
+                </div>
+            </fieldset>
+        </div>
+    </div>
+</div>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center col-md">No</th>
+            <th class="text-center col-md-1">案件代碼</th>
+            <th class="text-center col-md-1">問題類別</th>
+            <th class="text-center col-md-1">個人代碼</th>
+            <th class="text-center col-md">是否為VIP</th>
+            <th class="text-center col-md-1">客戶身分</th>
+            <th class="text-center col-md-1">手機號碼</th>
+            <th class="text-center col-md-2">案件標題</th>
+            <th class="text-center col-md-1">狀態</th>
+            <th class="text-center col-md-1">提問時間</th>
+            <th class="text-center col-md-1">最後回覆時間</th>
+            <th class="text-center col-md-1">詳細資訊</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr ng-if=" vm.caselist.length == 0"><td class="text-center" colspan="20">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="caseitem in vm.caselist">
+            <td class="text-center ">{{vm.Index[$index]}}</td>
+            <td class="text-center col-md-1">{{caseitem.csNo}}</td>
+            <td class="text-center col-md-1">{{caseitem.name}}</td>
+            <td class="text-center col-md-1">{{caseitem.militaryNumber}}</td>
+            <td class="text-center col-md" ng-style="{'color': (caseitem.isVip ? 'red' : 'black')}">{{caseitem.isVip ? '是' : '否'}}</td>
+            <td class="text-center">{{ caseitem.identity != null ? caseitem.identity : vm.userConverter.userMemberTypeToMsg(caseitem.memberType) }}</td>
+            <td class="text-center col-md-1">{{caseitem.cellPhone}}</td>
+            <td class="text-left col-md-2">{{ caseitem.replyContent}} </td>
+            <td class="text-center col-md-1">
+                <ng-container ng-if="caseitem.status != 1 && caseitem.status != 2 && caseitem.status != 9">其他</ng-container>
+                <ng-container ng-if="caseitem.status == 1">等待客服回覆</ng-container>
+                <ng-container ng-if="caseitem.status == 2">客服已回覆</ng-container>
+                <ng-container ng-if="caseitem.status == 9">案件結案</ng-container>
+            </td>
+            <td class="text-center col-md-1">{{caseitem.caseTime | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+            <td class="text-center col-md-1">{{caseitem.latestUpdatedOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+            <td class="text-center col-md-1">
+                <a target="_blank" ui-sref="case-detail({caseId: caseitem.caseId})" title="Detail" class="btn btn-primary btn-xs">
+                    <span class="glyphicon glyphicon-search"></span>
+                </a><!--可以叫做檢視或者客服案件回覆-->
+                <!--<button ng-click="vm.queryCaseItem(caseitem.id)" title="Edit" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-pencil"></span></button>-->
+                <!--<button ng-click="vm.queryCaseItem2(caseitem.caseId)" title="案件結案" class="btn btn-primary btn-xs"><span class="glyphicon glyphicon-ok"></span></button>-->
+                <!--<button ng-click="vm.delete(caseitem)" title="Delete" class="btn btn-danger btn-xs delete"> <span class="glyphicon glyphicon-remove"></span></button>-->
+            </td>
+        </tr>
+    </tbody>
+    <tfoot ng-show="vm.caselist.length > 0">
+        <tr>
+            <!-- 顯示分頁控制按鈕 -->
+            <td class="text-center" colspan="20">
+                <nav>
+                    查詢結果共 {{vm.totalRecords}} 筆，共 {{vm.totalPages}} 頁 &nbsp;&nbsp;&nbsp;
+                    <ul uib-pagination
+                        boundary-links="true"
+                        boundary-link-numbers="true"
+                        total-items="vm.totalRecords"
+                        max-size="10"
+                        ng-model="vm.page"
+                        items-per-page="vm.pageSize"
+                        class="pagination-m"
+                        previous-text="&lsaquo;"
+                        next-text="&rsaquo;"
+                        first-text="&laquo;"
+                        last-text="&raquo;"
+                        ng-change="vm.pageChanged()">
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+    </tfoot>
+</table>
+
+<div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabel">{{vm.isCreate?'新增':'編輯'}}案件</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="caseItemCustomer" class="col-form-label"><strong style="color:red">*</strong>客戶名稱</label>
+                        <input type="text" class="form-control" id="caseItemCustomer" value="{{vm.caseitem.customer}}">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.edit(vm.caseitem.id)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="messageModal2" tabindex="-1" aria-labelledby="messageModalLabel2" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h5 class="modal-title" id="messageModalLabe2">{{vm.isCreate?'新增':'編輯'}}狀態</h5>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="caseItemCustomer" class="col-form-label"><strong style="color:red">*</strong>案件結案</label>
+                        <select class="form-control" id="caseItemStatus" ng-model="vm.caseitem.status" disabled>
+                            <option value="9">案件結案</option>
+                        </select>
+                        <label for="ClosedNote" class="col-form-label"><strong style="color:red">*</strong>結案原因</label>
+                        <input type="text" id="ClosedNote" class="form-control" ng-model="vm.caseitem.ClosedNote" />
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">關閉</button>
+                <button ng-click="vm.editStatus(vm.caseitem.id)" type="button" class="btn btn-primary">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+

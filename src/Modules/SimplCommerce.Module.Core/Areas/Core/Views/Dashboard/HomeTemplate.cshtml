@@ -1,0 +1,118 @@
+﻿@model DashboardViewModel
+
+@{
+    Layout = null;
+}
+
+@if (Model.IsPasswordExpiry)
+{
+    <div class="modal fade" id="messageModal" tabindex="-1" aria-labelledby="messageModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <h4 class="modal-title" id="messageModalLabel"><b>安全提醒：變更密碼</b></h4>
+                </div>
+                <div class="modal-body">
+                    為了提升您的帳戶安全，我們建議您每90天變更一次密碼。您的密碼已經超過90天沒有更新了。建議您現在變更密碼。
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary " data-dismiss="modal" onclick="extendPassword()">稍後再說</button>
+                    <button type="button" class="btn btn-primary" onclick="changePassword()">立即變更密碼</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<script>
+    function extendPassword() {
+        $.post('@Url.Action("ExtendPasswordExpiry", "UserApi")', function (response) {
+            $('#messageModal').modal('hide');
+        });
+    }
+
+    function changePassword() {
+        $('#messageModal').modal('hide');
+        setTimeout(function () {
+            window.location.href = '/admin#!/ResetPassword';
+        }, 500);
+    }
+
+    $(document).ready(function () {
+        if (@Model.IsPasswordExpiry.ToString().ToLower()) {
+            $('#messageModal').modal('show');
+        }
+    });
+</script>
+
+<h1>後台首頁</h1>
+
+@* <div class="row">
+    <div class="col-md-6">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">@Localizer["Latest orders"]</h3>
+            </div>
+            <div class="panel-body">
+                <order-widget status="0" num-records="5"></order-widget>
+            </div>
+        </div>
+    </div>
+    @if (User.IsInRole("admin"))
+    {
+    <div class="col-md-6">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">@Localizer["Pending reviews"]</h3>
+            </div>
+            <div class="panel-body">
+                <review-widget status="1" num-records="5"></review-widget>
+            </div>
+        </div>
+    </div>
+    }
+</div>
+@if (User.IsInRole("admin"))
+{
+<div class="row">
+    <div class="col-md-6">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">@Localizer["Pending review replies"]</h3>
+            </div>
+            <div class="panel-body">
+                <review-reply-widget status="1" num-records="5"></review-reply-widget>
+            </div>
+        </div>
+    </div>
+</div>
+}
+@if (User.IsInRole("admin"))
+{
+<div class="row">
+    <div class="col-md-6">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">@Localizer["Most searched keywords"]</h3>
+            </div>
+            <div class="panel-body">
+                <most-search-keyword></most-search-keyword>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h3 class="panel-title">@Localizer["Most viewed products"]</h3>
+            </div>
+            <div class="panel-body">
+                <most-viewed-products></most-viewed-products>
+            </div>
+        </div>
+    </div>
+</div>
+}
+ *@

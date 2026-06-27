@@ -1,0 +1,140 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>{{vm.title}}</h2>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-6">
+        <div class="form-group row">
+            <label for="pcType" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>通路名稱</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="pcName" class="form-control" ng-model="vm.data.pC_Name" />
+            </div>
+            <label for="pcType" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>通路類型</label>
+            <div class="col-md-4 col-9">
+                <select class="form-control" id="pcType" ng-model="vm.data.pC_Type">
+                    <option ng-repeat="item in vm.pcTypes" value="{{item.value}}">{{item.name}}</option>
+                </select>
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="area" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>地區</label>
+            <div class="col-md-4 col-9">
+                <select class="form-control" id="area" ng-model="vm.data.area">
+                    <option ng-repeat="item in vm.areas" value="{{item.value}}">{{item.name}}</option>
+                </select>
+            </div>
+            <label for="address" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">連絡地址</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="address" class="form-control" ng-model="vm.data.address" />
+            </div>
+        </div>
+        <div class="form-group row">
+            <label for="phone" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">市話</label>
+            <div class="col-md-4 col-9">
+                <input type="text" id="phone" class="form-control" ng-model="vm.data.phone" />
+            </div>
+            <label for="phone" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>狀態</label>
+            <div class="col-md-4 col-9" style="margin-top: 5px;">
+                <label><input type="radio" ng-model="vm.data.status" ng-value="true">啟用</label>
+                <label style="margin-left: 10px;"><input type="radio" ng-model="vm.data.status" ng-value="false">停用</label>
+            </div>
+        </div>
+        <fieldset>
+            <legend>聯絡人資訊</legend>
+            <div class="form-group row">
+                <label for="contactPerson" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">姓名</label>
+                <div class="col-md-4 col-9">
+                    <input type="text" id="contactPerson" class="form-control" ng-model="vm.data.contactPerson" />
+                </div>
+                <label for="contactCellPhone" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">手機</label>
+                <div class="col-md-4 col-9">
+                    <input type="text" id="contactCellPhone" class="form-control" ng-model="vm.data.contactCellPhone" />
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="contactEmail" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">Email</label>
+                <div class="col-md-4 col-9">
+                    <input type="text" id="contactEmail" class="form-control" ng-model="vm.data.contactEmail" />
+                </div>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>服務項目</legend>
+            <div class="form-group row" id="serviceItems">
+                <div class="col-md-1" ng-repeat="(key, item) in vm.serviceItems">
+                    <input type="checkbox" id="{{item.value}}" ng-model="item.id" ng-checked="vm.data[item.value]"  ng-change="vm.showMeasureData(item)" />
+                    <label for="{{item.value}}">{{item.name}}</label>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset ng-if="vm.measureDataShow">
+            <legend>量身資訊</legend>
+            <div class="form-group row">
+                <label for="contactPerson1" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>聯絡人姓名</label>
+                <div class="col-md-4 col-9">
+                    <input type="text" id="contactPerson1" class="form-control" ng-model="vm.measureData.contactPerson" />
+                </div>
+                <label for="contactCellPhone1" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>聯絡人手機</label>
+                <div class="col-md-4 col-9">
+                    <input type="text" id="contactCellPhone1" class="form-control" ng-model="vm.measureData.contactCellPhone" />
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="contactEmail1" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>聯絡人Email</label>
+                <div class="col-md-4 col-9">
+                    <input type="text" id="contactEmail1" class="form-control" ng-model="vm.measureData.contactEmail" />
+                </div>
+            </div>
+            <fieldset>
+                <legend>量身地點 </legend>
+                <button ng-click="vm.addLocation()" class="btn btn-primary ml-2"><span class="glyphicon glyphicon-plus"></span>新增</button>
+                <div class="form-group row" ng-repeat="(key, item) in vm.locations">
+                    <label for="openWeek" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;">項次</label>
+                    <div class="col-md-1">
+                        <input type="text" id="{{'locationIdx'+key}}" class="form-control" value="{{key+1}}" readonly="readonly" />
+                    </div>
+                    <label for="locationName" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>別名</label>
+                    <div class="col-md-2 col-9">
+                        <input type="text" id="locationName" class="form-control" ng-model="item.name" />
+                    </div>
+                    <label for="locationAddress" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;"><strong style="color:red">*</strong>聯絡地址</label>
+                    <div class="col-md-4 col-9">
+                        <input type="text" id="locationAddress" class="form-control" ng-model="item.address" />
+                    </div>
+                    <button ng-click="vm.delLocation(key)" class="btn btn-danger"><span class="glyphicon glyphicon-remove"></span>刪除</button>
+                </div>
+            </fieldset>
+         </fieldset>
+    </div>
+    <div class="col-md-6">
+        <fieldset id="openingSetting">
+            <legend>營業時間</legend>
+            <div class="form-group row" ng-repeat="(key, item) in vm.opens">
+                <label for="openWeek" class="ccol-form-label col-md-1 col-3 text-right" style="margin-top: 7px;">營業日</label>
+                <div class="col-md-1">
+                    <input type="text" id="openWeek" class="form-control" ng-model="item.openWeek" readonly="readonly" />
+                </div>
+                <label for="openingTime" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">開始時間</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="openingTime" class="form-control" ng-model="item.openingTime" />
+                </div>
+                <label for="closingTime" class="ccol-form-label col-md-2 col-3 text-right" style="margin-top: 7px;">結束時間</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="closingTime" class="form-control" ng-model="item.closingTime" />
+                </div>
+                <div class="col-md-2">
+                    <input type="checkbox" id="{{'weekStatus_'+key}}" ng-model="item.status" ng-checked="item.status" />
+                    <label for="{{'weekStatus_'+key}}">是否啟用</label>
+                </div>
+            </div>
+        </fieldset>
+    </div>
+    <div class="text-center col-md-12">
+        <button ng-click="vm.goBack()" class="btn btn-info"><span class="glyphicon glyphicon-backward"></span>返回</button>
+        <button ng-click="vm.save()" class="btn btn-primary"><span class="glyphicon glyphicon-save"></span>儲存</button>
+    </div>
+</div>
+

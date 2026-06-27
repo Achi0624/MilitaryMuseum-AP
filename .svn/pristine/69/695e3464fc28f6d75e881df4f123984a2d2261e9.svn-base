@@ -1,0 +1,131 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h3><b>EC庫存異動</b></h3>
+        </div>
+    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-body bg-gray">
+        <div class="card card-header ">
+            <div class="form-group row">
+                <label for="ProductName" class="ccol-form-label col-md-1 col-3 text-left" style="margin-top: 7px;">商品名稱</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="ProductName" class="form-control" />
+                </div>            
+                <label for="Barcode" class="ccol-form-label col-md-1 col-3" style="margin-top: 7px;">商品條碼</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="Barcode" class="form-control" />
+                </div>  
+                <label for="MovmentNo" class="ccol-form-label col-md-1 col-3 text-left" style="margin-top: 7px;">異動編號</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="MovmentNo" class="form-control" />
+                </div>
+                <label for="OrderNo" class="ccol-form-label col-md-1 col-3 text-left" style="margin-top: 7px;">訂單編號</label>
+                <div class="col-md-2 col-9">
+                    <input type="text" id="OrderNo" class="form-control" />
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="QuantityAdjustment" class="ccol-form-label col-md-1 col-3 text-left" style="margin-top: 7px;">是否增加</label>
+                <div class="col-md-2 col-9">
+                    <select id="QuantityAdjustment" class="form-control">
+                        <option value="">全部</option>
+                        <option value="true">是</option>
+                        <option value="false">否</option>
+                    </select>
+                </div>          
+                <label for="MovmentTime" class="ccol-form-label col-md-1 col-3" style="margin-top: 7px;">庫存異動時間</label>
+                <div class="col-md-2 col-9">
+                    <input type="date" id="StartTime" />
+                    <input type="date" id="EndTime">
+                </div>            
+                <div class="col-md-2 col-12 text-right">
+                    <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.query(1)">查詢</button>
+                    <button ng-if=" vm.ecStockMovement.length != 0" class="btn btn-info mr-2" ng-click="vm.export()">匯出</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th class="text-center col-md">商品條碼</th>
+            <th class="text-center col-md">商品名稱</th>
+            <th class="text-center col-md">異動編號</th>
+            <th class="text-center col-md">訂單編號</th>
+            <th class="text-center col-md">異動原因</th>
+            <th class="text-center col-md">異動來源</th>
+            <th class="text-center col-md">異動數量</th>
+            <th class="text-center col-md">異動前數量</th>
+            <th class="text-center col-md">異動後數量</th>
+            <th class="text-center col-md">ERP更新數量</th>
+            <th class="text-center col-md">API序號</th>
+            <th class="text-center col-md">庫存異動時間</th>
+        </tr>
+    </thead>
+
+    <tbody ng-show="vm.isLoading">
+        <tr>
+            <td colspan="20" class="text-center">載入中 ... </td>
+        </tr>
+    </tbody>
+
+    <tbody ng-show="!vm.isLoading">
+        <tr ng-if=" vm.ecStockMovement.length == 0"><td class="text-center" colspan="12">查詢無資料</td></tr>
+        <tr ng-else ng-repeat="ECSaleable in vm.ecStockMovement ">
+            <td class="text-center col-md">{{ECSaleable.barCode}}</td>
+            <td class="text-center col-md">{{ECSaleable.productName}}</td>
+            <td class="text-center col-md">{{ECSaleable.movmentNo}}</td>
+            <td class="text-center col-md">{{ECSaleable.orderNo}}</td>
+            <td class="text-center col-md">{{ECSaleable.movmentReason}}</td>
+            <td class="text-center col-md">
+                <ng-container ng-if="ECSaleable.movmentSource == 1">EC平台</ng-container>
+                <ng-container ng-if="ECSaleable.movmentSource == 2">生活ERP</ng-container>
+            </td>
+            <td class="text-center col-md">{{ECSaleable.quantityAdjustment ? '+' : '-'}}{{ECSaleable.movmentQuantity}}</td>
+            <!--<td class="text-center col-md-1"><i ng-attr-class="{{ECSaleable.quantityAdjustment && 'fa fa-circle' || 'fa fa-circle-o'}}"></i></td>-->
+            <td class="text-center col-md">{{ECSaleable.originalQuantity}}</td>
+            <td class="text-center col-md">{{ECSaleable.resultQuantity}}</td>
+            <td class="text-center col-md">
+                <ng-container ng-if="ECSaleable.movmentSource == 1">-</ng-container>
+                <ng-container ng-if="ECSaleable.movmentSource == 2">{{ECSaleable.resultQuantity}}</ng-container>
+            </td>
+
+            <td class="text-center col-md">{{ECSaleable.apiId}}</td>
+            <td class="text-center col-md">{{ECSaleable.movmentTime | toRocDateFormat: 'DateTime' || '-'}}<br>{{ ECSaleable.movmentTime | date:'HH:mm:ss' || ''}}</td>
+        </tr>
+    </tbody>
+    <tfoot ng-show="vm.ecStockMovement.length > 0">
+        <tr>
+            <!-- 顯示分頁控制按鈕 -->
+            <td class="text-right" colspan="20">
+                <nav>
+                    查詢結果共 {{vm.totalRecords}} 筆，共 {{vm.totalPages}} 頁 &nbsp;&nbsp;&nbsp;
+                    <ul uib-pagination
+                        boundary-links="true"
+                        boundary-link-numbers="true"
+                        total-items="vm.totalRecords"
+                        max-size="10"
+                        ng-model="vm.currentPage"
+                        items-per-page="vm.pageSize"
+                        class="pagination-m"
+                        previous-text="&lsaquo;"
+                        next-text="&rsaquo;"
+                        first-text="&laquo;"
+                        last-text="&raquo;"
+                        ng-change="vm.pageChanged()">
+                    </ul>
+                </nav>
+            </td>
+        </tr>
+    </tfoot>
+</table>
+
+        <!--<div class="text-center">
+            <button class="btn btn-primary" ng-click="vm.previousPage()" ng-disabled="vm.currentPage === 1">上一頁</button>
+            <span class="mx-2">第 {{vm.currentPage}} 頁</span>
+            <button class="btn btn-primary" ng-click="vm.nextPage()" ng-disabled="vm.ecStockMovement.length < vm.pageSize">下一頁</button>
+        </div>-->

@@ -1,0 +1,16 @@
+[
+  {
+    "outputFileName": "wwwroot/admin/caselist.min.js",
+    "inputFiles": [
+      "wwwroot/admin/caselist.module.js",
+      "wwwroot/admin/case-list/case-list-service.js",
+      "wwwroot/admin/case-list/case-list-list.js",
+      "wwwroot/admin/case-list/case-detail.js"
+    ],
+    "minify": {
+      "enabled": true,
+      "renameLocals": true
+    },
+    "sourceMap": false
+  }
+]

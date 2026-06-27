@@ -1,0 +1,136 @@
+﻿<div class="panel panel-default">
+    <div class="panel-heading">
+        <h2>物流狀態</h2>
+        <label class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">訂單編號</label>
+        <div class="form-group row ">
+            <div class="col-md-2 col-9 text-center">
+                <input type="text" id="codeorderNo" class="form-control" />
+            </div>
+            <div class="form-group" style="margin-top: 7px;">
+                <label style="margin:0 5px">
+                    <input type="radio" name="code" value="115" /> 揀貨中
+                </label>
+                <label style="margin:0 5px">
+                    <input type="radio" name="code" value="120" /> 出貨中
+                </label>
+                <label style="margin:0 5px">
+                    <input type="radio" name="code" value="130" /> 送達門市
+                </label>
+                <label style="margin:0 5px">
+                    <input type="radio" name="code" value="190" /> 門市領貨
+                </label>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="190" /> 宅配-送達
+                </label>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="315" /> 返修/換貨- 訂製中/揀貨中
+                </label>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="320" /> 返修/換貨 - 出貨中
+                </label>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="330" /> 返修/換貨 - 送達門市
+                </label>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="390" /> 返修/換貨 - 門市領貨
+                </label>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="390" /> 返修/換貨 - 宅配到貨
+                </label>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="396" /> 返修/換貨 - 換貨回收
+                </label>
+                </br>
+                </br>
+                <label style="margin:10px 150px">
+                    <input type="radio" name="code" value="230" /> 退貨 - 退貨商品已返回倉庫
+                </label>
+                </br>
+            </div>
+            <div class="text-center" style="margin-top: 7px;">
+                <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.changecode()">送出</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel-heading">
+        <h2>量身資料</h2>
+        <label class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">訂單編號</label>
+        <div class="form-group row justify-content-center">
+            <div class="col-md-2 col-9">
+                <input type="text" id="orderNo" class="form-control" />
+            </div>
+            <div class="form-group" style="margin-top: 7px;">
+                <label style="margin:0 5px">
+                    <input type="radio" name="data" value="1" />資料A
+                </label>
+                <label style="margin:0 5px">
+                    <input type="radio" name="data" value="2" /> 資料B
+                </label>
+            </div>
+            </br>
+            <div class="text-center" style="margin-top: 7px;">
+                <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.updatemeasure()">送出</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="panel-heading">
+        <h2>補開發票</h2>
+        <label class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">訂單編號</label>
+        <div class="form-group row justify-content-center">
+            <div class="col-md-2 col-9">
+                <input type="text" id="invoiceorderNo" class="form-control" />
+            </div>
+            </br>
+            </br>
+            <div class="text-center" style="margin-top: 7px;">
+                <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.testInvoice()">送出</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel-heading">
+        <h2>訊息通知</h2>
+        <label class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">訂單編號</label>
+        <div class="form-group row justify-content-center">
+            <div class="col-md-2 col-9">
+                <input type="text" id="noticeorderNo" class="form-control" />
+            </div>
+            <div class="form-group" style="margin-top: 7px;">
+                <label style="margin:0 5px">
+                    <input type="radio" name="notice" value="1" />未取貨通知
+                </label>
+                <label style="margin:0 5px">
+                    <input type="radio" name="notice" value="2" /> 量身預約提醒
+                </label>
+            </div>
+            </br>
+            <div class="text-center" style="margin-top: 7px;">
+                <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.sendNotice()">送出</button>
+            </div>
+
+        </div>
+    </div>
+    <div class="panel-heading">
+        <h2>更新簡訊發送狀態</h2>
+        <label class="ccol-form-label col-md-1 col-3 text-center" style="margin-top: 7px;">MessageSendLogId</label>
+        <div class="form-group row justify-content-center">
+            <div class="col-md-2 col-9">
+                <input type="text" id="messageSendLogId" class="form-control" />
+            </div>
+            <div>
+                <button id="queryBtn" class="btn btn-info mr-2" ng-click="vm.updatesss()">送出</button>
+            </div>
+
+        </div>
+    </div>
+</div>

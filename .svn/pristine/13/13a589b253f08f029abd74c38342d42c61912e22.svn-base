@@ -1,0 +1,92 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>報表</h2>
+        </div>
+    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-body bg-gray">
+        <div class="card card-header ">
+            <div class="form-group row">
+                <label for="point" class="ccol-form-label col-md-2 text-left" style="margin-top: 7px;">點數異常報表</label>
+                <div class="col-md-2 col-9">
+                    <form action="/api/report/query/DLPointsError" method="post">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </form>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="ccol-form-label col-md-2 text-left" style="margin-top: 7px;">查詢註冊會員數</label>
+                <div class="col-md-2 col-9">
+                    <form action="/api/report/query/DLRegisterUser" method="post">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </form>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="ccol-form-label col-md-2 text-left" style="margin-top: 7px;">查詢未退貨/取消訂單總數</label>
+                <div class="col-md-2 col-9">
+                    <form action="/api/report/query/DLNotCancelOrder" method="post">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </form>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="ccol-form-label col-md-2 text-left" style="margin-top: 7px;">查詢未退貨/取消訂單的品項總數</label>
+                <div class="col-md-2 col-9">
+                    <form action="/api/report/query/DLNotCancelOrderProductDetail" method="post">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </form>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="ccol-form-label col-md-2 text-left" style="margin-top: 7px;">查詢訂單與明細的點數/自費/總金額不符合的資料</label>
+                <div class="col-md-2 col-9">
+                    <form action="/api/report/query/DLOrderComparePayment" method="post">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </form>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="ccol-form-label col-md-2 text-left" style="margin-top: 7px;">查詢訂單應開立而未開立發票的資料</label>
+                <div class="col-md-2 col-9">
+                    <form action="/api/report/query/DLOrderNoInvoice" method="post">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </form>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="ccol-form-label col-md-2 text-left" style="margin-top: 7px;">查詢銷售/退貨單報表</label>
+                <div class="col-md-2 col-9">
+                    <form action="/api/report/query/DLSalesAndReturnOrderReport" method="post">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </form>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="col-form-label col-md-2 text-left" style="margin-top: 7px;">每月10日，給軍方請款用的對帳單</label>
+                <form action="/api/public/orders/bankStatement" method="post">
+                    <div class="col-md-1">
+                        <input type="month" id="dateTime" name="dateTime" style="margin-bottom: 7px;" />
+                    </div>
+                    <div class="col-md-1">
+                        <button class="btn btn-primary" ng-click="vm.DLclick()">下載報表</button>
+                    </div>
+                </form>
+            </div>
+            <div class="form-group row">
+                <label for="point" class="col-form-label col-md-2 text-left" style="margin-top: 7px;">請款還原日期</label>
+                    <div class="col-md-1">
+                        <input type="month" id="CleanTime" name="CleanTime" style="margin-bottom: 7px;" />
+                    </div>
+                    <div class="col-md-1">
+                        <button class="btn btn-primary" ng-click="vm.clean()">還原日期</button>
+                    </div>
+            </div>
+
+
+
+        </div>
+    </div>
+</div>

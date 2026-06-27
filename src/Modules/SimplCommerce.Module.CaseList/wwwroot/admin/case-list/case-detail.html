@@ -1,0 +1,170 @@
+﻿<div class="page-header">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>客服案件: #{{vm.caseItem.id}}</h2>
+        </div>
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <div class="panel-heading">
+        <h3 class="panel-title">客戶資料與案件回覆訊息</h3>
+    </div>
+    <div class="panel-body">
+        <div class="row">
+            <div class="col-md-6">
+                <table class="table table-striped">
+                    <tr>
+                        <td>案件成立時間</td>
+                        <td class="text-right">{{vm.caseItem.caseTime | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                    </tr>
+                    <tr>
+                        <!--考慮用 ng-if -->
+                        <td>非EC來源管道</td>
+                        <td class="text-right">{{vm.caseItem.cS_NonEcSource}}</td>
+                    </tr>
+                    <tr>
+                        <td>問題類別</td>
+                        <td class="text-right">{{vm.caseItem.cS_CCId}}</td>
+                    </tr>
+                    <tr>
+                        <td>關聯訂單號碼</td>
+                        <td class="text-right">{{vm.caseItem.relatedOrderNo}}</td>
+                    </tr>
+                    <tr>
+                        <td>會員編號</td>
+                        <td class="text-right">{{vm.caseItem.customerId}}</td>
+                    </tr>
+                    <tr>
+                        <td>客戶姓名</td>
+                        <td class="text-right">{{vm.caseItem.customer}}</td>
+                    </tr>
+                    <tr>
+                        <td>客戶身分</td>
+                        <td class="text-right">{{vm.caseItem.identity}}</td>
+                    </tr>
+                    <tr>
+                        <td>客戶性別</td>
+                        <td class="text-right">{{vm.caseItem.sex}}</td>
+                    </tr>
+                    <tr>
+                        <td>客戶手機</td>
+                        <td class="text-right">{{vm.caseItem.cellPhone}}</td>
+                    </tr>
+                    <tr>
+                        <td>客戶Email</td>
+                        <td class="text-right">{{vm.caseItem.email}}</td>
+                    </tr>
+                    <tr>
+                        <td>客戶所在縣市</td>
+                        <td class="text-right">{{vm.caseItem.country}}</td>
+                    </tr>
+                    <tr>
+                        <td>狀態</td>
+                        <td class="text-right">{{vm.caseItem.status}}</td>
+                    </tr>
+                    <tr>
+                        <td>客服開始處理時間</td>
+                        <td class="text-right">{{vm.caseItem.dealTime | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                    </tr>
+                    <tr>
+                        <td>客服回覆時間</td>
+                        <td class="text-right">{{vm.caseItem.repliedTime | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                    </tr>
+                    <tr>
+                        <td>建立人</td>
+                        <td class="text-right">{{vm.caseItem.createdById}}</td>
+                    </tr>
+                    <tr>
+                        <td>建立時間</td>
+                        <td class="text-right">{{vm.caseItem.createdOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                    </tr>
+                    <tr>
+                        <td>最後修改人</td>
+                        <td class="text-right">{{vm.caseItem.latestUpdatedById}}</td>
+                    </tr>
+                    <tr>
+                        <td>最後修改時間</td>
+                        <td class="text-right">{{vm.caseItem.latestUpdatedOn | date:'yyyy-MM-dd HH:mm:ss'}}</td>
+                    </tr>
+                    <tr>
+                        <td>結案人</td>
+                        <td class="text-right">{{vm.caseItem.closedById}}</td>
+                    </tr>
+                    <tr>
+                        <td>結案時間</td>
+                        <td class="text-right">{{vm.caseItem.closedOn | date:'yyyy-MM-dd HH:mm:ss' }}</td>
+                    </tr>
+                    <tr>
+                        <td>結案備註</td>
+                        <td class="text-right">{{vm.caseItem.closedNote}}</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="col-md-6">
+                <h5>案件回覆訊息</h5>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th class="col-md-2">發信人</th>
+                            <th class="col-md-10">訊息內容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr ng-repeat="reply in vm.caseReplies">
+                            <td ng-if="reply.reply.role === 1">客戶</td>
+                            <td ng-if="reply.reply.role === 2">客服</td>
+                            <td>
+                                <p style="white-space: pre-line;">{{reply.reply.content}}</p>
+                                <p ng-repeat="attach in reply.attachList">
+                                    <a ng-href="{{attach.fileUrl}}">{{attach.attach.fileName}}</a>
+                                </p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <form name="orderReplyForm" class="form-horizontal">
+                    <div class="col-sm-offset-2 bg-danger" ng-show="vm.validationErrors">
+                        <ul>
+                            <li ng-repeat="error in vm.validationErrors">{{error}}</li>
+                        </ul>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">罐頭訊息類別</label>
+                        <div class="col-sm-10">
+                            <select class="form-control" ng-model="vm.caseCategory" ng-change="vm.getPreMessages()" ng-options="c.name for c in vm.caseCategories"></select>
+                        </div>
+                    </div>
+                    <div class="form-group" ng-if="vm.pMessages.length">
+                        <label class="col-sm-2 control-label">罐頭訊息名稱</label>
+                        <div class="col-sm-10">
+                            <select class="form-control" ng-model="vm.pMessage" ng-change="vm.getContent()" ng-options="m.name for m in vm.pMessages"></select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">訊息</label>
+                        <div class="col-sm-10">
+                            <textarea name="Content" ng-model="vm.Contetnt" rows="3" class="form-control" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-2 control-label">附加檔案</label>
+                        <div class="col-sm-10">
+                            <input class="form-control" type="file" ngf-select ng-model="vm.AttachFiles" ngf-multiple="true" name="AttachFiles" ngf-accept="'.pdf'">
+                            <!--如需移除檔案，另外找時間研究 catalog-->
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="col-sm-offset-2 col-sm-10">
+                            <button class="btn btn-primary" ng-click="vm.sendCaseReply()"><span class="glyphicon glyphicon-ok"></span> 送出</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div>
+    <button ui-sref="order" class="btn btn-default">返回</button>
+</div>
